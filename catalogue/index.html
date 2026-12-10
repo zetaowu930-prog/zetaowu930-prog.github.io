@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全馆目录与搜索｜吴泽涛AI戏剧图书馆</title>
+<meta name="description" content="吴泽涛AI戏剧图书馆已开放栏目的同一份公开索引：人物、方法、作品与条目，可搜索并直达各栏。">
+<style>
+:root{--ink:#1d2a33;--muted:#5b6b74;--paper:#fbfaf6;--card:#fff;--line:#dfe5e2;--teal:#14665c;--gold:#b07d2b}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif SC","Songti SC",Georgia,serif;line-height:1.8}
+a{color:var(--teal);text-underline-offset:3px}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header{padding:34px 0 10px}h1{font-size:clamp(28px,5vw,42px);margin:8px 0}
+.lang{float:right}.note{color:var(--muted);max-width:860px}
+form{display:flex;gap:8px;margin:22px 0 6px}input[type=search]{flex:1;font:inherit;font-size:17px;padding:11px 16px;border:1px solid var(--line);border-radius:12px;background:#fff}
+button{font:inherit;font-weight:700;border:0;background:var(--teal);color:#fff;border-radius:12px;padding:10px 24px;cursor:pointer}
+h2{font-size:23px;margin:38px 0 12px;padding-bottom:8px;border-bottom:2px solid #e8f1ef}
+.chips{display:flex;flex-wrap:wrap;gap:9px}.chips a{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 17px;text-decoration:none;color:var(--ink)}
+.chips a:hover{border-color:var(--teal)}h3{font-size:17px;margin:20px 0 6px;color:var(--gold)}
+ul{list-style:none;margin:0;padding:0}li{padding:7px 2px;border-bottom:1px solid #eee9dd}
+.where{color:var(--muted);font-size:14px;margin-left:10px}.count{color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:52px;padding:26px 0 42px;color:var(--muted);font-size:14.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<p><a id="home" href="/">吴泽涛AI戏剧图书馆</a><span class="lang"><a href="/catalogue/">中文</a> · <a href="/catalogue/?lang=en">English</a></span></p>
+<h1 id="t"></h1>
+<p class="note" id="scope"></p>
+<form id="f"><input type="search" id="q"><button id="go" type="submit"></button></form>
+<p class="count" id="count"></p>
+</header>
+<main>
+<section id="results"></section>
+<section><h2 id="h-stations"></h2><div class="chips" id="stations"></div></section>
+<section><h2 id="h-persons"></h2><p class="note" id="persons-note"></p><div class="chips" id="persons"></div></section>
+<section><h2 id="h-methods"></h2><div id="methods"></div></section>
+</main>
+<footer><p id="foot"></p></footer>
+</div>
+<script src="/library-index.js"></script>
+<script>
+(function(){
+var X=window.WU_LIBRARY_INDEX, P=new URLSearchParams(location.search);
+var en=P.get('lang')==='en', L=en?'?lang=en':'';
+var S=en?{
+ t:'Catalogue and Search',home:'Zetao Wu AI Theatre Library',
+ scope:'One public index for the sections now open: their names, sub-sections, methods, and the titles of works and entries, with markers, by the words in each public entry, for the people and methods it mentions. It does not contain sections not yet open, nor the full text of books or course lessons — for full text, use the search inside each section.',
+ ph:'A person, a method, a work, a title…',go:'Search',stations:'Open sections',persons:'People',
+ personsNote:'Each name leads to everything in the open sections that belongs to or mentions that person, and from there back into any section.',
+ methods:'Methods',results:'Results',none:'Nothing in the open sections matches. Sections not yet open have no entrance here.',
+ shown:function(n,total){return n<total?('Showing '+n+' of '+total+'.'):total+' entries.'},
+ all:function(n){return 'The index now holds '+n+' public titles.'},
+ foot:'Zetao Wu AI Theatre Library · catalogue of open sections, 10 December 2026. Sections open in batches; until a section opens, there is no entrance to it here.',
+ station:'section',section:'sub-section',method:'method',entry:'entry'}:{
+ t:'全馆目录与搜索',home:'吴泽涛AI戏剧图书馆',
+ scope:'已开放栏目共用同一份公开索引：各栏名称、栏目、方法、作品与条目标题，并按条目公开文字中的用词标明提到的人物与方法。未开放的栏目不在内，书刊与课程正文不在内——查正文请用各栏自己的站内检索。',
+ ph:'人物、方法、作品、标题……',go:'搜索',stations:'现已开放',persons:'人物',
+ personsNote:'点一个名字，见已开放各栏中属于他或提到他的全部条目，并可从那里走回任何一栏。',
+ methods:'方法',results:'结果',none:'已开放栏目中没有相符的。未开放的栏目在这里没有入口。',
+ shown:function(n,total){return n<total?('共 '+total+' 条，先列 '+n+' 条。'):'共 '+total+' 条。'},
+ all:function(n){return '索引现收公开标题 '+n+' 条。'},
+ foot:'吴泽涛AI戏剧图书馆 · 已开放栏目目录，2026年12月10日。各栏分批开放；一栏未开放之前，这里没有它的入口。',
+ station:'栏目',section:'分栏',method:'方法',entry:'条目'};
+document.documentElement.lang=en?'en':'zh-CN';
+document.title=S.t+'｜'+S.home;
+function set(id,v){document.getElementById(id).textContent=v}
+set('t',S.t);set('scope',S.scope);set('go',S.go);set('h-stations',S.stations);
+set('h-persons',S.persons);set('persons-note',S.personsNote);set('h-methods',S.methods);set('foot',S.foot);
+var home=document.getElementById('home');home.textContent=S.home;home.href='/'+L;
+var q=document.getElementById('q');q.placeholder=S.ph;q.setAttribute('aria-label',S.ph);
+var st={};X.stations.forEach(function(s){st[s.id]=s});
+function name(o){return en?(o.en||o.zh):o.zh}
+function chip(parent,href,text){var a=document.createElement('a');a.href=href;a.textContent=text;parent.appendChild(a);return a}
+X.stations.forEach(function(s){chip(document.getElementById('stations'),s.url,name(s))});
+X.persons.forEach(function(p){chip(document.getElementById('persons'),'/catalogue/?person='+p.id+(en?'&lang=en':''),name(p))});
+var mbox=document.getElementById('methods');
+X.stations.forEach(function(s){
+ var ms=X.methods.filter(function(m){return m.station===s.id});if(!ms.length)return;
+ var h=document.createElement('h3');h.textContent=name(s);mbox.appendChild(h);
+ var c=document.createElement('div');c.className='chips';mbox.appendChild(c);
+ ms.forEach(function(m){chip(c,'/catalogue/?method='+m.id+(en?'&lang=en':''),name(m))});
+});
+/* entries: [station,kind,secZh,secEn,zh,en,url,persons,methods] */
+function render(list,heading){
+ var box=document.getElementById('results');box.innerHTML='';
+ var h=document.createElement('h2');h.textContent=heading;box.appendChild(h);
+ if(!list.length){var p=document.createElement('p');p.textContent=S.none;box.appendChild(p);set('count','');return}
+ var shown=list.slice(0,2000);set('count',S.shown(shown.length,list.length));
+ X.stations.forEach(function(s){
+  var rows=shown.filter(function(e){return e[0]===s.id});if(!rows.length)return;
+  var h3=document.createElement('h3');var a=document.createElement('a');a.href=s.url;a.textContent=name(s);
+  h3.appendChild(a);box.appendChild(h3);
+  var ul=document.createElement('ul');
+  rows.forEach(function(e){
+   var li=document.createElement('li'),link=document.createElement('a');
+   link.href=e[6];link.textContent=en?(e[5]||e[4]):e[4];li.appendChild(link);
+   var w=document.createElement('span');w.className='where';
+   w.textContent=(S[e[1]]||e[1])+((en?e[3]:e[2])&&e[1]!=='section'?' · '+(en?e[3]:e[2]):'');
+   li.appendChild(w);ul.appendChild(li);
+  });
+  box.appendChild(ul);
+ });
+}
+var person=P.get('person'),method=P.get('method'),query=(P.get('q')||'').trim();
+if(person){
+ var p=X.persons.filter(function(x){return x.id===person})[0];
+ if(p)render(X.entries.filter(function(e){return (','+e[7]+',').indexOf(','+person+',')>=0}),name(p));
+}else if(method){
+ var m=X.methods.filter(function(x){return x.id===method})[0];
+ if(m)render(X.entries.filter(function(e){return (','+e[8]+',').indexOf(','+method+',')>=0||e[6]===m.url}),name(m)+' · '+name(st[m.station]));
+}else if(query){
+ q.value=query;
+ var terms=query.toLowerCase().split(/\s+/);
+ render(X.entries.filter(function(e){
+   var hay=(st[e[0]].zh+' '+st[e[0]].en+' '+e[2]+' '+e[3]+' '+e[4]+' '+e[5]+' '+e[7]).toLowerCase();
+   /* 人物名也算命中：条目提到他，即使标题里没有他的名字 */
+   X.persons.forEach(function(p){if((','+e[7]+',').indexOf(','+p.id+',')>=0)hay+=' '+p.zh+' '+p.en.toLowerCase()+' '+p.aliases.join(' ').toLowerCase()});
+   return terms.every(function(t){return hay.indexOf(t)>=0});
+ }),S.results+'：'+query);
+}else set('count',S.all(X.entries.length));
+document.getElementById('f').addEventListener('submit',function(ev){
+ ev.preventDefault();location.href='/catalogue/?q='+encodeURIComponent(q.value.trim())+(en?'&lang=en':'');
+});
+})();
+</script>
+</body>
+</html>
