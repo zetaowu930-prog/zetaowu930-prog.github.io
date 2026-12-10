@@ -108,6 +108,10 @@
         max-width: 760px; margin: 26px 0 0; font-size: 15.5px; color: #dbe5f0;
       }
       .hero .creed p { margin: 0 0 12px; }
+      .hero .visit-line {
+        margin: 20px 0 0; font-size: 13px; letter-spacing: .08em; color: #8fa6c0;
+      }
+      .hero .visit-line .visit-n { color: #c8d6e6; font-weight: 700; }
       .lang-switch {
         display: inline-flex; border: 1px solid rgba(255,255,255,.35); border-radius: 999px; overflow: hidden; flex: none;
       }
@@ -335,6 +339,7 @@
           <p class="zh">分层是本站的规矩，也是老实话：已经进入公共领域、或有开放授权的原典，本站给出全文的阅读路径；在版、付费、仅借阅或须申请的，只作目录与线索，逐件写明藏在哪里、怎样去找。他的声音存世几乎为零、影像极少——这一栏如实写明存世状况，不虚构可听可看。查不到的，标「未核到」，不填空。</p>
           <p class="en">Layering is this site's rule, and its honesty. Works that have entered the public domain, or carry an open licence, are given a path to the full text. Works in print, paid, borrow-only or by application appear as catalogue entries and research leads, each stating where the material is held and how to reach it. His voice survives in almost nothing, and footage of him is rare — this site states the facts of survival plainly and invents no listening or viewing that does not exist. Where something could not be verified, the card says “not yet verified” — nothing is filled in by guesswork.</p>
         </div>
+        <p class="visit-line" id="visit-line" hidden><span class="zh">累计访问 <span class="visit-n"></span> 次</span><span class="en"><span class="visit-n"></span> visits</span></p>
       </div>
     </header>
 
@@ -844,6 +849,68 @@ if (mwrap) {
     a.addEventListener('click', function (e) { e.preventDefault(); hideGuide(); history.replaceState(null, '', '#index'); window.scrollTo(0, 0); });
   });
   if (location.hash === '#guide') showGuide();
+})();
+</script>
+<script>
+/* ---------- Studio visit counter (site=stanislavski) ---------- */
+(function () {
+  var BASE = 'https://script.google.com/macros/s/AKfycbz0GhPynl1KnY9L-mlOsRWzMgy-LCHM1k0L2clAAt8ilDRjbt0AnHldhIfGfQXSPdY/exec';
+  function hit(kind, unit) {
+    try {
+      var u = BASE + '?action=hit&site=stanislavski&kind=' + kind;
+      if (unit) u += '&unit=' + encodeURIComponent(unit);
+      new Image().src = u;
+    } catch (e) {}
+  }
+  /* one view beacon per page open */
+  hit('view');
+  /* one open beacon per content item the reader opens */
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var a = (t && t.closest) ? t.closest('a') : null;
+    if (!a) return;
+    var unit = null;
+    var href = a.getAttribute('href') || '';
+    if (href.indexOf('#item-') === 0) { unit = href.slice(6); }
+    else {
+      var card = a.closest ? a.closest('article.card') : null;
+      if (card && card.id && card.id.indexOf('item-') === 0) unit = card.id.slice(5);
+    }
+    if (unit) hit('open', unit);
+  }, true);
+  /* cumulative visits, read by JSONP; the line stays hidden on any failure */
+  var line = document.getElementById('visit-line');
+  if (!line) return;
+  var cbName = '__stStats' + Date.now();
+  var settled = false;
+  var s = document.createElement('script');
+  function cleanup() {
+    if (s.parentNode) s.parentNode.removeChild(s);
+    try { delete window[cbName]; } catch (e) { window[cbName] = undefined; }
+  }
+  window[cbName] = function (data) {
+    settled = true;
+    try {
+      var n = null;
+      if (data) {
+        if (typeof data.visits === 'number') n = data.visits;
+        else if (typeof data.total === 'number') n = data.total;
+        else if (typeof data.views === 'number') n = data.views;
+        else if (typeof data.view === 'number') n = data.view;
+        else if (data.counts && typeof data.counts.view === 'number') n = data.counts.view;
+      }
+      if (n !== null && isFinite(n)) {
+        var nums = line.querySelectorAll('.visit-n');
+        for (var i = 0; i < nums.length; i++) nums[i].textContent = n.toLocaleString('en-US');
+        line.hidden = false;
+      }
+    } catch (e) {}
+    cleanup();
+  };
+  s.src = BASE + '?action=stats&site=stanislavski&callback=' + cbName;
+  s.onerror = function () { cleanup(); };
+  setTimeout(function () { if (!settled) cleanup(); }, 8000);
+  (document.head || document.documentElement).appendChild(s);
 })();
 </script>
 </body>

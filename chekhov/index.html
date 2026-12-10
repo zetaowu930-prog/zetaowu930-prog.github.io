@@ -109,6 +109,10 @@
         max-width: 760px; margin: 26px 0 0; font-size: 15.5px; color: #dbe5f0;
       }
       .hero .creed p { margin: 0 0 12px; }
+      .hero .visit-line {
+        margin: 24px 0 0; font-size: 13px; color: #8fa6bf; letter-spacing: .05em;
+      }
+      .hero .visit-line .visit-n { color: #c8d6e6; font-weight: 700; }
       .lang-switch {
         display: inline-flex; border: 1px solid rgba(255,255,255,.35); border-radius: 999px; overflow: hidden; flex: none;
       }
@@ -332,6 +336,7 @@
           <p class="zh">说到底，本站是在为契诃夫造像：以他本人为轴心，他的文字与声音在中央，学生的记述与后学的讲授环绕其外，理论、实践、影响、传承与新的发展再向外展开。这个像不是立完便封存的——结构留着生长的余地，新的材料查实一件，便归入它应在的位置，像也随之长大一分。</p>
           <p class="en">In the end, this site is making a portrait of Chekhov, with the man himself at its centre: his words and his voice in the middle, his students' records and his successors' teaching around them, and theory, practice, influence, transmission and new development unfolding outward. Nor is the portrait sealed once made — the structure is left open to grow, so that each newly verified piece of material takes the place where it belongs, and the portrait grows with it.</p>
         </div>
+        <p class="visit-line" id="visit-line" hidden><span class="zh">累计访问 <span class="visit-n"></span> 次</span><span class="en"><span class="visit-n"></span> visits</span></p>
       </div>
     </header>
 
@@ -759,6 +764,73 @@ if (mwrap) {
   }).join('');
 }
 </script>
+</script>
+<script>
+/* ---------- Studio visit counter (site=chekhov) ---------- */
+(function () {
+  var BASE = 'https://script.google.com/macros/s/AKfycbz0GhPynl1KnY9L-mlOsRWzMgy-LCHM1k0L2clAAt8ilDRjbt0AnHldhIfGfQXSPdY/exec';
+  function hit(params) {
+    try {
+      var img = new Image();
+      img.src = BASE + '?' + params;
+    } catch (e) {}
+  }
+  /* One view beacon per page open */
+  hit('action=hit&site=chekhov&kind=view');
+  /* One open beacon per content item opened (card source link, or a method-map chip to that item) */
+  document.addEventListener('click', function (ev) {
+    var t = ev.target;
+    if (!t || !t.closest) return;
+    var unit = null;
+    var go = t.closest('.card a.go');
+    if (go) {
+      var art = go.closest('article.card');
+      if (art && art.id && art.id.indexOf('item-') === 0) unit = art.id.slice(5);
+    } else {
+      var chip = t.closest('.chips a[href^="#item-"]');
+      if (chip) unit = chip.getAttribute('href').slice(6);
+    }
+    if (unit) hit('action=hit&site=chekhov&kind=open&unit=' + encodeURIComponent(unit));
+  });
+  /* Visit total via JSONP; the line stays hidden unless a number comes back */
+  var CB = '__chekhovStatsCb';
+  var settled = false;
+  var tag = document.createElement('script');
+  function cleanup() {
+    if (settled) return;
+    settled = true;
+    clearTimeout(timer);
+    try { delete window[CB]; } catch (e) { window[CB] = undefined; }
+    if (tag.parentNode) tag.parentNode.removeChild(tag);
+  }
+  var timer = setTimeout(cleanup, 9000);
+  window[CB] = function (data) {
+    try {
+      var n = null;
+      if (data) {
+        var cands = [data.visits, data.views, data.total, data.count, data.view];
+        if (data.counts) cands = cands.concat([data.counts.view, data.counts.views, data.counts.total]);
+        for (var i = 0; i < cands.length; i++) {
+          var v = cands[i];
+          if (typeof v === 'number' && isFinite(v)) { n = v; break; }
+          if (typeof v === 'string' && /^\d+$/.test(v)) { n = parseInt(v, 10); break; }
+        }
+      }
+      if (n !== null) {
+        var line = document.getElementById('visit-line');
+        if (line) {
+          var nums = line.querySelectorAll('.visit-n');
+          for (var j = 0; j < nums.length; j++) nums[j].textContent = n.toLocaleString('en-US');
+          line.hidden = false;
+        }
+      }
+    } catch (e) {}
+    cleanup();
+  };
+  tag.onerror = function () { cleanup(); };
+  tag.src = BASE + '?action=stats&site=chekhov&callback=' + CB;
+  document.head.appendChild(tag);
+})();
 </script>
 </body>
 </html>
