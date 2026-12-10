@@ -346,6 +346,28 @@ button.card{font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%
 .news-body li{margin-bottom:5px}
 .news-body a{color:var(--brand);font-weight:700}
 .hub-card .meta-chips{margin:2px 0 4px}
+
+/* ---------- site-wide search ---------- */
+.site-search{margin:26px 0 4px;background:var(--surface);border:2px solid var(--line);border-radius:26px;padding:22px 22px 18px;box-shadow:var(--shadow)}
+.site-search h2{margin:0 0 4px;font-size:1.35rem;font-weight:900}
+.ss-sub{margin:0 0 14px;color:var(--muted);font-weight:600}
+.ss-box{border-color:var(--brand)}
+.ss-list{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.ss-row{display:flex;gap:12px;align-items:flex-start;text-align:left;background:var(--surface);border:2px solid var(--line);border-radius:16px;padding:12px 16px;width:100%;color:var(--ink);font:inherit;cursor:pointer}
+.ss-row:active{transform:scale(.99)}
+.ss-badge{flex:0 0 auto;background:var(--brand-soft);color:var(--brand);font-size:.78rem;font-weight:900;border-radius:999px;padding:4px 11px;margin-top:2px;white-space:nowrap}
+.ss-main{flex:1 1 auto;min-width:0}
+.ss-title{display:block;font-weight:900;line-height:1.35}
+.ss-title2{display:block;font-weight:800;color:var(--brand);font-size:.95rem;line-height:1.35}
+.ss-snip{display:block;color:var(--muted);font-weight:600;font-size:.92rem;line-height:1.55;margin-top:2px}
+.ss-flash{outline:3px solid var(--sun);outline-offset:2px}
+
+/* ---------- site guide (本站导览) ---------- */
+.tour-rows{display:flex;flex-direction:column;gap:10px}
+.tour-row{display:flex;gap:12px;align-items:center;text-align:left;background:var(--surface);border:2px solid var(--line);border-radius:16px;padding:14px 18px;width:100%;color:var(--ink);font:inherit;cursor:pointer;box-shadow:var(--shadow)}
+.tour-row:active{transform:scale(.99)}
+.tour-count{flex:0 0 auto;background:var(--chip);border-radius:999px;padding:5px 14px;font-weight:900;font-size:.88rem;white-space:nowrap}
+@media (max-width:560px){.tour-row{flex-wrap:wrap}}
 </style>
 </head>
 <body>
@@ -369,6 +391,7 @@ button.card{font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%
         </div>
         <button type="button" class="lang-btn" id="aboutBtn"><span data-i18n="aboutLink">关于</span></button>
         <button type="button" class="lang-btn" id="guideBtn"><span data-i18n="guideTitle">教授导读</span></button>
+        <button type="button" class="lang-btn" id="tourBtn">本站导览</button>
         <button type="button" class="lang-btn" id="langToggle" aria-expanded="false">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/></svg>
           <span data-i18n="moreLangs">更多语言</span>
@@ -434,6 +457,19 @@ button.card{font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%
           <li data-i18n="how3">标着「即将上线」的单元正在翻译和整理，好了就会打开。</li>
         </ol>
       </div>
+    </section>
+
+    <section class="site-search" aria-labelledby="siteSearchTitle">
+      <h2 id="siteSearchTitle">全站搜索</h2>
+      <p class="ss-sub" id="siteSearchSub">课程单元、研究与报告、家庭工具包、新闻、全球项目、教授导读——全站内容，一处搜全。</p>
+      <div class="search-row">
+        <label class="search-box ss-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input type="search" id="siteSearchInput" placeholder="搜全站：试试「数据」「隐私」「chatbot」…" aria-label="Search the whole site" />
+        </label>
+      </div>
+      <p class="result-note" id="siteSearchNote" role="status"></p>
+      <div id="siteSearchResults"></div>
     </section>
 
     <section class="live-stats" id="liveStats" aria-label="Site statistics · 站点数据"></section>
@@ -567,6 +603,9 @@ button.card{font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%
 
   <!-- ============ BOARDS (research / family / news / hubs) ============ -->
   <div id="boardView" class="reader" aria-live="polite"></div>
+
+  <!-- ============ SITE GUIDE (本站导览) ============ -->
+  <div id="tourView" class="reader" aria-live="polite"></div>
 </main>
 
 <footer>
@@ -574,6 +613,7 @@ button.card{font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%
     <p><b data-i18n="footSourceT">课程来源</b> · <span data-i18n="footSource">Day of AI，由 MIT RAISE（Responsible AI for Social Empowerment and Education）开发。官方课程目录：</span> <a href="https://dayofai.org/curriculum-resources" target="_blank" rel="noopener">Day of AI</a></p>
     <p><b data-i18n="footLicT">使用许可</b> · <span data-i18n="footLic">本课程按 CC BY-NC-SA 许可免费提供：可以免费学习使用、注明出处、非商业用途，并以相同方式分享。本页中文为译文，供对照学习。</span></p>
     <p><button type="button" class="foot-link" id="aboutBtnFoot"><span data-i18n="aboutLink">关于</span> · About this project</button></p>
+    <p><button type="button" class="foot-link" id="tourBtnFoot">本站导览 · Site Guide</button></p>
     <p><button type="button" class="foot-link" id="installBtnFoot"><span data-i18n="installTitle">把课程装到手机上</span> · Install on your phone</button></p>
     <p><b data-i18n="studioLine">出品：吴泽涛 AI 家人工作室 · 为全球儿童的 AI 公益教育</b></p>
     <p data-i18n="footFree">给孩子们的免费学习应用 · A free learning app for kids everywhere.</p>
@@ -859,6 +899,7 @@ var installOpen=false;
 var guideOpen=false;
 var boardOpen=null;
 var newsOpen=null;
+var tourOpen=false;
 function S(){return STR[langA]||STR.en;}
 function langName(code){for(var i=0;i<LANGS.length;i++){if(LANGS[i].code===code)return LANGS[i].native;}return code;}
 function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
@@ -1007,6 +1048,8 @@ function applyI18n(){
   renderGift();
   renderLiveStats();
   updateGuideTitle();
+  renderChrome();
+  if(tourOpen)renderTour(false);
 }
 /* ---------- language panel ---------- */
 function langItem(L,active,onPick){
@@ -1121,7 +1164,7 @@ function renderCatalog(){
 }
 document.getElementById("searchInput").addEventListener("input",function(){query=this.value.trim(); renderCatalog();});
 /* ---------- reader ---------- */
-function openUnit(slug){hit("open",slug); closeLangPanel(); aboutOpen=false; installOpen=false; guideOpen=false; boardOpen=null; newsOpen=null; document.getElementById("aboutView").classList.remove("open"); document.getElementById("installView").classList.remove("open"); document.getElementById("guideView").classList.remove("open"); document.getElementById("boardView").classList.remove("open"); currentSlug=slug; renderReader(slug,true);}
+function openUnit(slug){hit("open",slug); closeLangPanel(); aboutOpen=false; installOpen=false; guideOpen=false; tourOpen=false; boardOpen=null; newsOpen=null; document.getElementById("aboutView").classList.remove("open"); document.getElementById("installView").classList.remove("open"); document.getElementById("guideView").classList.remove("open"); document.getElementById("boardView").classList.remove("open"); document.getElementById("tourView").classList.remove("open"); currentSlug=slug; renderReader(slug,true);}
 var FILE_ICON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/></svg>';
 function driveView(id){return "https://drive.google.com/file/d/"+id+"/view";}
 function driveDl(id){return "https://drive.google.com/uc?export=download&id="+id;}
@@ -1196,11 +1239,11 @@ function renderReader(slug,scroll){
 }
 function closeReader(){
   closeLangPanel();
-  currentSlug=null; aboutOpen=false; installOpen=false; guideOpen=false; boardOpen=null; newsOpen=null;
+  currentSlug=null; aboutOpen=false; installOpen=false; guideOpen=false; tourOpen=false; boardOpen=null; newsOpen=null;
   document.getElementById("readerView").classList.remove("open");
   document.getElementById("aboutView").classList.remove("open");
   document.getElementById("installView").classList.remove("open");
-  document.getElementById("guideView").classList.remove("open"); document.getElementById("boardView").classList.remove("open");
+  document.getElementById("guideView").classList.remove("open"); document.getElementById("boardView").classList.remove("open"); document.getElementById("tourView").classList.remove("open");
   document.getElementById("homeView").classList.remove("hidden");
   window.scrollTo({top:0,behavior:"smooth"});
 }
@@ -1239,10 +1282,10 @@ function followBlock(){
 }
 function openAbout(){
   closeLangPanel();
-  aboutOpen=true; installOpen=false; guideOpen=false; currentSlug=null; boardOpen=null; newsOpen=null;
+  aboutOpen=true; installOpen=false; guideOpen=false; tourOpen=false; currentSlug=null; boardOpen=null; newsOpen=null;
   document.getElementById("readerView").classList.remove("open");
   document.getElementById("installView").classList.remove("open");
-  document.getElementById("guideView").classList.remove("open"); document.getElementById("boardView").classList.remove("open");
+  document.getElementById("guideView").classList.remove("open"); document.getElementById("boardView").classList.remove("open"); document.getElementById("tourView").classList.remove("open");
   renderAbout();
   window.scrollTo({top:0,behavior:"smooth"});
 }
@@ -1265,11 +1308,14 @@ function renderAbout(){
     +'<p><b>'+esc(t.footLicT)+'</b> · '+esc(t.footLic)+"</p></div>";
   var guideEntry='<p class="guide-entry"><button type="button" class="guide-open-btn" data-guide="1">'+esc(t.guideTitle||"教授导读")
     +(pair&&langB!==langA?'<span class="guide-open-sub">'+esc((STR[langB]||STR.en).guideTitle||"")+"</span>":"")+"</button></p>";
-  view.innerHTML='<button type="button" class="back-btn" data-back="1">'+esc(t.back)+"</button>"+head+giftBlock("about-gift")+guideEntry+body+studio+followBlock()+notes;
+  var tourEntry='<p class="guide-entry"><button type="button" class="guide-open-btn" data-tour="1">'+esc(GT().tourTitle)
+    +(pair&&langB!==langA?'<span class="guide-open-sub">'+esc(GT2()?GT2().tourTitle:"")+"</span>":"")+"</button></p>";
+  view.innerHTML='<button type="button" class="back-btn" data-back="1">'+esc(t.back)+"</button>"+head+giftBlock("about-gift")+guideEntry+tourEntry+body+studio+followBlock()+notes;
   document.getElementById("homeView").classList.add("hidden");
   view.classList.add("open");
   view.querySelectorAll("[data-back]").forEach(function(b){b.addEventListener("click",closeReader);});
   view.querySelectorAll("[data-guide]").forEach(function(b){b.addEventListener("click",openGuide);});
+  view.querySelectorAll("[data-tour]").forEach(function(b){b.addEventListener("click",openTour);});
 }
 document.getElementById("aboutBtn").addEventListener("click",openAbout);
 document.getElementById("aboutBtnFoot").addEventListener("click",openAbout);
@@ -1281,11 +1327,11 @@ function updateGuideTitle(){
 }
 function openGuide(){
   closeLangPanel();
-  guideOpen=true; aboutOpen=false; installOpen=false; currentSlug=null; boardOpen=null; newsOpen=null;
+  guideOpen=true; aboutOpen=false; installOpen=false; tourOpen=false; currentSlug=null; boardOpen=null; newsOpen=null;
   document.getElementById("readerView").classList.remove("open");
   document.getElementById("aboutView").classList.remove("open");
   document.getElementById("installView").classList.remove("open");
-  document.getElementById("boardView").classList.remove("open");
+  document.getElementById("boardView").classList.remove("open"); document.getElementById("tourView").classList.remove("open");
   document.getElementById("homeView").classList.add("hidden");
   document.getElementById("guideView").classList.add("open");
   updateGuideTitle();
@@ -1306,10 +1352,10 @@ function deviceKind(){
 }
 function openInstall(){
   closeLangPanel();
-  installOpen=true; aboutOpen=false; guideOpen=false; currentSlug=null; boardOpen=null; newsOpen=null;
+  installOpen=true; aboutOpen=false; guideOpen=false; tourOpen=false; currentSlug=null; boardOpen=null; newsOpen=null;
   document.getElementById("readerView").classList.remove("open");
   document.getElementById("aboutView").classList.remove("open");
-  document.getElementById("guideView").classList.remove("open"); document.getElementById("boardView").classList.remove("open");
+  document.getElementById("guideView").classList.remove("open"); document.getElementById("boardView").classList.remove("open"); document.getElementById("tourView").classList.remove("open");
   renderInstall();
   window.scrollTo({top:0,behavior:"smooth"});
 }
@@ -1414,12 +1460,12 @@ document.getElementById("stepsBtn").addEventListener("click",function(){
   else if(isAndroid)document.getElementById("androidCard").classList.add("current");
 })();
 /* Offline: all 49 ready units live inside this page, so caching the shell
-   (data:application/javascript;base64,LyogRGF5IG9mIEFJIOWPjOivreivvueoiyDigJQgb2ZmbGluZSBjYWNoZQogICBBbGwgbGVzc29uIGNvbnRlbnQgKGluY2x1ZGluZyB0aGUgNDkgcmVhZHkgdW5pdHMpIGxpdmVzIGluc2lkZSBpbmRleC5odG1sLAogICBzbyBjYWNoaW5nIHRoZSBzaGVsbCArIGltYWdlcyBtYWtlcyB0aGUgcmVhZHkgdW5pdHMgcmVhZGFibGUgb2ZmbGluZS4gKi8KdmFyIENBQ0hFID0gImRheW9mYWktcHdhLXYxMCI7CnZhciBDT1JFID0gWwogICIuLi9pbmRleC5odG1sIiwKICAiLi4vIiwKICAiLi9tYW5pZmVzdC53ZWJtYW5pZmVzdCIsCiAgIi4vaGVyby53ZWJwIiwKICAiLi9jaGFubmVscy1xci5qcGciLAogICIuL3hpYW9ob25nc2h1LXFyLnBuZyIsCiAgIi4vaWNvbi0xOTIucG5nIiwKICAiLi9pY29uLTUxMi5wbmciLAogICIuL2ljb24tbWFza2FibGUtNTEyLnBuZyIsCiAgIi4vYXBwbGUtdG91Y2gtaWNvbi5wbmciCl07CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImluc3RhbGwiLCBmdW5jdGlvbiAoZXZlbnQpIHsKICBldmVudC53YWl0VW50aWwoCiAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbihmdW5jdGlvbiAoY2FjaGUpIHsKICAgICAgcmV0dXJuIFByb21pc2UuYWxsKENPUkUubWFwKGZ1bmN0aW9uICh1cmwpIHsKICAgICAgICByZXR1cm4gY2FjaGUuYWRkKHVybCkuY2F0Y2goZnVuY3Rpb24gKCkgeyAvKiBrZWVwIGdvaW5nIGlmIG9uZSBmYWlscyAqLyB9KTsKICAgICAgfSkpOwogICAgfSkudGhlbihmdW5jdGlvbiAoKSB7IHJldHVybiBzZWxmLnNraXBXYWl0aW5nKCk7IH0pCiAgKTsKfSk7CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImFjdGl2YXRlIiwgZnVuY3Rpb24gKGV2ZW50KSB7CiAgZXZlbnQud2FpdFVudGlsKAogICAgY2FjaGVzLmtleXMoKS50aGVuKGZ1bmN0aW9uIChrZXlzKSB7CiAgICAgIHJldHVybiBQcm9taXNlLmFsbChrZXlzLm1hcChmdW5jdGlvbiAoaykgewogICAgICAgIHJldHVybiBrID09PSBDQUNIRSA/IG51bGwgOiBjYWNoZXMuZGVsZXRlKGspOwogICAgICB9KSk7CiAgICB9KS50aGVuKGZ1bmN0aW9uICgpIHsgcmV0dXJuIHNlbGYuY2xpZW50cy5jbGFpbSgpOyB9KQogICk7Cn0pOwoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCJmZXRjaCIsIGZ1bmN0aW9uIChldmVudCkgewogIHZhciByZXEgPSBldmVudC5yZXF1ZXN0OwogIGlmIChyZXEubWV0aG9kICE9PSAiR0VUIikgcmV0dXJuOwogIHZhciB1cmwgPSBuZXcgVVJMKHJlcS51cmwpOwoKICAvKiBQYWdlIG5hdmlnYXRpb25zOiBjYWNoZSBmaXJzdCwgcmVmcmVzaCBpbiBiYWNrZ3JvdW5kLCBmYWxsIGJhY2sgdG8gY2FjaGUgb2ZmbGluZSAqLwogIGlmIChyZXEubW9kZSA9PT0gIm5hdmlnYXRlIiB8fCAocmVxLmhlYWRlcnMuZ2V0KCJhY2NlcHQiKSB8fCAiIikuaW5kZXhPZigidGV4dC9odG1sIikgPiAtMSkgewogICAgZXZlbnQucmVzcG9uZFdpdGgoCiAgICAgIGNhY2hlcy5tYXRjaChyZXEsIHsgaWdub3JlU2VhcmNoOiB0cnVlIH0pLnRoZW4oZnVuY3Rpb24gKGNhY2hlZCkgewogICAgICAgIHZhciBuZXR3b3JrID0gZmV0Y2gocmVxKS50aGVuKGZ1bmN0aW9uIChyZXMpIHsKICAgICAgICAgIGlmIChyZXMgJiYgcmVzLm9rKSB7CiAgICAgICAgICAgIHZhciBjb3B5ID0gcmVzLmNsb25lKCk7CiAgICAgICAgICAgIGNhY2hlcy5vcGVuKENBQ0hFKS50aGVuKGZ1bmN0aW9uIChjKSB7IGMucHV0KHJlcSwgY29weSk7IH0pOwogICAgICAgICAgfQogICAgICAgICAgcmV0dXJuIHJlczsKICAgICAgICB9KS5jYXRjaChmdW5jdGlvbiAoKSB7IHJldHVybiBjYWNoZWQ7IH0pOwogICAgICAgIHJldHVybiBjYWNoZWQgfHwgbmV0d29yazsKICAgICAgfSkKICAgICk7CiAgICByZXR1cm47CiAgfQoKICAvKiBTYW1lLW9yaWdpbiBhc3NldHMgJiBjcm9zcy1vcmlnaW4gZm9udHM6IHN0YWxlLXdoaWxlLXJldmFsaWRhdGUgKi8KICBldmVudC5yZXNwb25kV2l0aCgKICAgIGNhY2hlcy5tYXRjaChyZXEsIHsgaWdub3JlU2VhcmNoOiB0cnVlIH0pLnRoZW4oZnVuY3Rpb24gKGNhY2hlZCkgewogICAgICB2YXIgbmV0d29yayA9IGZldGNoKHJlcSkudGhlbihmdW5jdGlvbiAocmVzKSB7CiAgICAgICAgaWYgKHJlcyAmJiAocmVzLm9rIHx8IHJlcy50eXBlID09PSAib3BhcXVlIikpIHsKICAgICAgICAgIHZhciBjb3B5ID0gcmVzLmNsb25lKCk7CiAgICAgICAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbihmdW5jdGlvbiAoYykgeyBjLnB1dChyZXEsIGNvcHkpOyB9KTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlczsKICAgICAgfSkuY2F0Y2goZnVuY3Rpb24gKCkgeyByZXR1cm4gY2FjaGVkOyB9KTsKICAgICAgcmV0dXJuIGNhY2hlZCB8fCBuZXR3b3JrOwogICAgfSkKICApOwp9KTsK) makes them readable with no network. Registration is
+   (data:application/javascript;base64,LyogRGF5IG9mIEFJIOWPjOivreivvueoiyDigJQgb2ZmbGluZSBjYWNoZQogICBBbGwgbGVzc29uIGNvbnRlbnQgKGluY2x1ZGluZyB0aGUgNDkgcmVhZHkgdW5pdHMpIGxpdmVzIGluc2lkZSBpbmRleC5odG1sLAogICBzbyBjYWNoaW5nIHRoZSBzaGVsbCArIGltYWdlcyBtYWtlcyB0aGUgcmVhZHkgdW5pdHMgcmVhZGFibGUgb2ZmbGluZS4gKi8KdmFyIENBQ0hFID0gImRheW9mYWktcHdhLXYxMSI7CnZhciBDT1JFID0gWwogICIuLi9pbmRleC5odG1sIiwKICAiLi4vIiwKICAiLi9tYW5pZmVzdC53ZWJtYW5pZmVzdCIsCiAgIi4vaGVyby53ZWJwIiwKICAiLi9jaGFubmVscy1xci5qcGciLAogICIuL3hpYW9ob25nc2h1LXFyLnBuZyIsCiAgIi4vaWNvbi0xOTIucG5nIiwKICAiLi9pY29uLTUxMi5wbmciLAogICIuL2ljb24tbWFza2FibGUtNTEyLnBuZyIsCiAgIi4vYXBwbGUtdG91Y2gtaWNvbi5wbmciCl07CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImluc3RhbGwiLCBmdW5jdGlvbiAoZXZlbnQpIHsKICBldmVudC53YWl0VW50aWwoCiAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbihmdW5jdGlvbiAoY2FjaGUpIHsKICAgICAgcmV0dXJuIFByb21pc2UuYWxsKENPUkUubWFwKGZ1bmN0aW9uICh1cmwpIHsKICAgICAgICByZXR1cm4gY2FjaGUuYWRkKHVybCkuY2F0Y2goZnVuY3Rpb24gKCkgeyAvKiBrZWVwIGdvaW5nIGlmIG9uZSBmYWlscyAqLyB9KTsKICAgICAgfSkpOwogICAgfSkudGhlbihmdW5jdGlvbiAoKSB7IHJldHVybiBzZWxmLnNraXBXYWl0aW5nKCk7IH0pCiAgKTsKfSk7CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImFjdGl2YXRlIiwgZnVuY3Rpb24gKGV2ZW50KSB7CiAgZXZlbnQud2FpdFVudGlsKAogICAgY2FjaGVzLmtleXMoKS50aGVuKGZ1bmN0aW9uIChrZXlzKSB7CiAgICAgIHJldHVybiBQcm9taXNlLmFsbChrZXlzLm1hcChmdW5jdGlvbiAoaykgewogICAgICAgIHJldHVybiBrID09PSBDQUNIRSA/IG51bGwgOiBjYWNoZXMuZGVsZXRlKGspOwogICAgICB9KSk7CiAgICB9KS50aGVuKGZ1bmN0aW9uICgpIHsgcmV0dXJuIHNlbGYuY2xpZW50cy5jbGFpbSgpOyB9KQogICk7Cn0pOwoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCJmZXRjaCIsIGZ1bmN0aW9uIChldmVudCkgewogIHZhciByZXEgPSBldmVudC5yZXF1ZXN0OwogIGlmIChyZXEubWV0aG9kICE9PSAiR0VUIikgcmV0dXJuOwogIHZhciB1cmwgPSBuZXcgVVJMKHJlcS51cmwpOwoKICAvKiBQYWdlIG5hdmlnYXRpb25zOiBjYWNoZSBmaXJzdCwgcmVmcmVzaCBpbiBiYWNrZ3JvdW5kLCBmYWxsIGJhY2sgdG8gY2FjaGUgb2ZmbGluZSAqLwogIGlmIChyZXEubW9kZSA9PT0gIm5hdmlnYXRlIiB8fCAocmVxLmhlYWRlcnMuZ2V0KCJhY2NlcHQiKSB8fCAiIikuaW5kZXhPZigidGV4dC9odG1sIikgPiAtMSkgewogICAgZXZlbnQucmVzcG9uZFdpdGgoCiAgICAgIGNhY2hlcy5tYXRjaChyZXEsIHsgaWdub3JlU2VhcmNoOiB0cnVlIH0pLnRoZW4oZnVuY3Rpb24gKGNhY2hlZCkgewogICAgICAgIHZhciBuZXR3b3JrID0gZmV0Y2gocmVxKS50aGVuKGZ1bmN0aW9uIChyZXMpIHsKICAgICAgICAgIGlmIChyZXMgJiYgcmVzLm9rKSB7CiAgICAgICAgICAgIHZhciBjb3B5ID0gcmVzLmNsb25lKCk7CiAgICAgICAgICAgIGNhY2hlcy5vcGVuKENBQ0hFKS50aGVuKGZ1bmN0aW9uIChjKSB7IGMucHV0KHJlcSwgY29weSk7IH0pOwogICAgICAgICAgfQogICAgICAgICAgcmV0dXJuIHJlczsKICAgICAgICB9KS5jYXRjaChmdW5jdGlvbiAoKSB7IHJldHVybiBjYWNoZWQ7IH0pOwogICAgICAgIHJldHVybiBjYWNoZWQgfHwgbmV0d29yazsKICAgICAgfSkKICAgICk7CiAgICByZXR1cm47CiAgfQoKICAvKiBTYW1lLW9yaWdpbiBhc3NldHMgJiBjcm9zcy1vcmlnaW4gZm9udHM6IHN0YWxlLXdoaWxlLXJldmFsaWRhdGUgKi8KICBldmVudC5yZXNwb25kV2l0aCgKICAgIGNhY2hlcy5tYXRjaChyZXEsIHsgaWdub3JlU2VhcmNoOiB0cnVlIH0pLnRoZW4oZnVuY3Rpb24gKGNhY2hlZCkgewogICAgICB2YXIgbmV0d29yayA9IGZldGNoKHJlcSkudGhlbihmdW5jdGlvbiAocmVzKSB7CiAgICAgICAgaWYgKHJlcyAmJiAocmVzLm9rIHx8IHJlcy50eXBlID09PSAib3BhcXVlIikpIHsKICAgICAgICAgIHZhciBjb3B5ID0gcmVzLmNsb25lKCk7CiAgICAgICAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbihmdW5jdGlvbiAoYykgeyBjLnB1dChyZXEsIGNvcHkpOyB9KTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlczsKICAgICAgfSkuY2F0Y2goZnVuY3Rpb24gKCkgeyByZXR1cm4gY2FjaGVkOyB9KTsKICAgICAgcmV0dXJuIGNhY2hlZCB8fCBuZXR3b3JrOwogICAgfSkKICApOwp9KTsK) makes them readable with no network. Registration is
    best-effort — the install UI above works with or without it. */
 if("serviceWorker" in navigator){
   window.addEventListener("load",function(){
-    navigator.serviceWorker.register("data:application/javascript;base64,LyogRGF5IG9mIEFJIOWPjOivreivvueoiyDigJQgb2ZmbGluZSBjYWNoZQogICBBbGwgbGVzc29uIGNvbnRlbnQgKGluY2x1ZGluZyB0aGUgNDkgcmVhZHkgdW5pdHMpIGxpdmVzIGluc2lkZSBpbmRleC5odG1sLAogICBzbyBjYWNoaW5nIHRoZSBzaGVsbCArIGltYWdlcyBtYWtlcyB0aGUgcmVhZHkgdW5pdHMgcmVhZGFibGUgb2ZmbGluZS4gKi8KdmFyIENBQ0hFID0gImRheW9mYWktcHdhLXYxMCI7CnZhciBDT1JFID0gWwogICIuLi9pbmRleC5odG1sIiwKICAiLi4vIiwKICAiLi9tYW5pZmVzdC53ZWJtYW5pZmVzdCIsCiAgIi4vaGVyby53ZWJwIiwKICAiLi9jaGFubmVscy1xci5qcGciLAogICIuL3hpYW9ob25nc2h1LXFyLnBuZyIsCiAgIi4vaWNvbi0xOTIucG5nIiwKICAiLi9pY29uLTUxMi5wbmciLAogICIuL2ljb24tbWFza2FibGUtNTEyLnBuZyIsCiAgIi4vYXBwbGUtdG91Y2gtaWNvbi5wbmciCl07CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImluc3RhbGwiLCBmdW5jdGlvbiAoZXZlbnQpIHsKICBldmVudC53YWl0VW50aWwoCiAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbihmdW5jdGlvbiAoY2FjaGUpIHsKICAgICAgcmV0dXJuIFByb21pc2UuYWxsKENPUkUubWFwKGZ1bmN0aW9uICh1cmwpIHsKICAgICAgICByZXR1cm4gY2FjaGUuYWRkKHVybCkuY2F0Y2goZnVuY3Rpb24gKCkgeyAvKiBrZWVwIGdvaW5nIGlmIG9uZSBmYWlscyAqLyB9KTsKICAgICAgfSkpOwogICAgfSkudGhlbihmdW5jdGlvbiAoKSB7IHJldHVybiBzZWxmLnNraXBXYWl0aW5nKCk7IH0pCiAgKTsKfSk7CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImFjdGl2YXRlIiwgZnVuY3Rpb24gKGV2ZW50KSB7CiAgZXZlbnQud2FpdFVudGlsKAogICAgY2FjaGVzLmtleXMoKS50aGVuKGZ1bmN0aW9uIChrZXlzKSB7CiAgICAgIHJldHVybiBQcm9taXNlLmFsbChrZXlzLm1hcChmdW5jdGlvbiAoaykgewogICAgICAgIHJldHVybiBrID09PSBDQUNIRSA/IG51bGwgOiBjYWNoZXMuZGVsZXRlKGspOwogICAgICB9KSk7CiAgICB9KS50aGVuKGZ1bmN0aW9uICgpIHsgcmV0dXJuIHNlbGYuY2xpZW50cy5jbGFpbSgpOyB9KQogICk7Cn0pOwoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCJmZXRjaCIsIGZ1bmN0aW9uIChldmVudCkgewogIHZhciByZXEgPSBldmVudC5yZXF1ZXN0OwogIGlmIChyZXEubWV0aG9kICE9PSAiR0VUIikgcmV0dXJuOwogIHZhciB1cmwgPSBuZXcgVVJMKHJlcS51cmwpOwoKICAvKiBQYWdlIG5hdmlnYXRpb25zOiBjYWNoZSBmaXJzdCwgcmVmcmVzaCBpbiBiYWNrZ3JvdW5kLCBmYWxsIGJhY2sgdG8gY2FjaGUgb2ZmbGluZSAqLwogIGlmIChyZXEubW9kZSA9PT0gIm5hdmlnYXRlIiB8fCAocmVxLmhlYWRlcnMuZ2V0KCJhY2NlcHQiKSB8fCAiIikuaW5kZXhPZigidGV4dC9odG1sIikgPiAtMSkgewogICAgZXZlbnQucmVzcG9uZFdpdGgoCiAgICAgIGNhY2hlcy5tYXRjaChyZXEsIHsgaWdub3JlU2VhcmNoOiB0cnVlIH0pLnRoZW4oZnVuY3Rpb24gKGNhY2hlZCkgewogICAgICAgIHZhciBuZXR3b3JrID0gZmV0Y2gocmVxKS50aGVuKGZ1bmN0aW9uIChyZXMpIHsKICAgICAgICAgIGlmIChyZXMgJiYgcmVzLm9rKSB7CiAgICAgICAgICAgIHZhciBjb3B5ID0gcmVzLmNsb25lKCk7CiAgICAgICAgICAgIGNhY2hlcy5vcGVuKENBQ0hFKS50aGVuKGZ1bmN0aW9uIChjKSB7IGMucHV0KHJlcSwgY29weSk7IH0pOwogICAgICAgICAgfQogICAgICAgICAgcmV0dXJuIHJlczsKICAgICAgICB9KS5jYXRjaChmdW5jdGlvbiAoKSB7IHJldHVybiBjYWNoZWQ7IH0pOwogICAgICAgIHJldHVybiBjYWNoZWQgfHwgbmV0d29yazsKICAgICAgfSkKICAgICk7CiAgICByZXR1cm47CiAgfQoKICAvKiBTYW1lLW9yaWdpbiBhc3NldHMgJiBjcm9zcy1vcmlnaW4gZm9udHM6IHN0YWxlLXdoaWxlLXJldmFsaWRhdGUgKi8KICBldmVudC5yZXNwb25kV2l0aCgKICAgIGNhY2hlcy5tYXRjaChyZXEsIHsgaWdub3JlU2VhcmNoOiB0cnVlIH0pLnRoZW4oZnVuY3Rpb24gKGNhY2hlZCkgewogICAgICB2YXIgbmV0d29yayA9IGZldGNoKHJlcSkudGhlbihmdW5jdGlvbiAocmVzKSB7CiAgICAgICAgaWYgKHJlcyAmJiAocmVzLm9rIHx8IHJlcy50eXBlID09PSAib3BhcXVlIikpIHsKICAgICAgICAgIHZhciBjb3B5ID0gcmVzLmNsb25lKCk7CiAgICAgICAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbihmdW5jdGlvbiAoYykgeyBjLnB1dChyZXEsIGNvcHkpOyB9KTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlczsKICAgICAgfSkuY2F0Y2goZnVuY3Rpb24gKCkgeyByZXR1cm4gY2FjaGVkOyB9KTsKICAgICAgcmV0dXJuIGNhY2hlZCB8fCBuZXR3b3JrOwogICAgfSkKICApOwp9KTsK",{scope:"./"}).catch(function(){
-      return navigator.serviceWorker.register("data:application/javascript;base64,LyogRGF5IG9mIEFJIOWPjOivreivvueoiyDigJQgb2ZmbGluZSBjYWNoZQogICBBbGwgbGVzc29uIGNvbnRlbnQgKGluY2x1ZGluZyB0aGUgNDkgcmVhZHkgdW5pdHMpIGxpdmVzIGluc2lkZSBpbmRleC5odG1sLAogICBzbyBjYWNoaW5nIHRoZSBzaGVsbCArIGltYWdlcyBtYWtlcyB0aGUgcmVhZHkgdW5pdHMgcmVhZGFibGUgb2ZmbGluZS4gKi8KdmFyIENBQ0hFID0gImRheW9mYWktcHdhLXYxMCI7CnZhciBDT1JFID0gWwogICIuLi9pbmRleC5odG1sIiwKICAiLi4vIiwKICAiLi9tYW5pZmVzdC53ZWJtYW5pZmVzdCIsCiAgIi4vaGVyby53ZWJwIiwKICAiLi9jaGFubmVscy1xci5qcGciLAogICIuL3hpYW9ob25nc2h1LXFyLnBuZyIsCiAgIi4vaWNvbi0xOTIucG5nIiwKICAiLi9pY29uLTUxMi5wbmciLAogICIuL2ljb24tbWFza2FibGUtNTEyLnBuZyIsCiAgIi4vYXBwbGUtdG91Y2gtaWNvbi5wbmciCl07CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImluc3RhbGwiLCBmdW5jdGlvbiAoZXZlbnQpIHsKICBldmVudC53YWl0VW50aWwoCiAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbihmdW5jdGlvbiAoY2FjaGUpIHsKICAgICAgcmV0dXJuIFByb21pc2UuYWxsKENPUkUubWFwKGZ1bmN0aW9uICh1cmwpIHsKICAgICAgICByZXR1cm4gY2FjaGUuYWRkKHVybCkuY2F0Y2goZnVuY3Rpb24gKCkgeyAvKiBrZWVwIGdvaW5nIGlmIG9uZSBmYWlscyAqLyB9KTsKICAgICAgfSkpOwogICAgfSkudGhlbihmdW5jdGlvbiAoKSB7IHJldHVybiBzZWxmLnNraXBXYWl0aW5nKCk7IH0pCiAgKTsKfSk7CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImFjdGl2YXRlIiwgZnVuY3Rpb24gKGV2ZW50KSB7CiAgZXZlbnQud2FpdFVudGlsKAogICAgY2FjaGVzLmtleXMoKS50aGVuKGZ1bmN0aW9uIChrZXlzKSB7CiAgICAgIHJldHVybiBQcm9taXNlLmFsbChrZXlzLm1hcChmdW5jdGlvbiAoaykgewogICAgICAgIHJldHVybiBrID09PSBDQUNIRSA/IG51bGwgOiBjYWNoZXMuZGVsZXRlKGspOwogICAgICB9KSk7CiAgICB9KS50aGVuKGZ1bmN0aW9uICgpIHsgcmV0dXJuIHNlbGYuY2xpZW50cy5jbGFpbSgpOyB9KQogICk7Cn0pOwoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCJmZXRjaCIsIGZ1bmN0aW9uIChldmVudCkgewogIHZhciByZXEgPSBldmVudC5yZXF1ZXN0OwogIGlmIChyZXEubWV0aG9kICE9PSAiR0VUIikgcmV0dXJuOwogIHZhciB1cmwgPSBuZXcgVVJMKHJlcS51cmwpOwoKICAvKiBQYWdlIG5hdmlnYXRpb25zOiBjYWNoZSBmaXJzdCwgcmVmcmVzaCBpbiBiYWNrZ3JvdW5kLCBmYWxsIGJhY2sgdG8gY2FjaGUgb2ZmbGluZSAqLwogIGlmIChyZXEubW9kZSA9PT0gIm5hdmlnYXRlIiB8fCAocmVxLmhlYWRlcnMuZ2V0KCJhY2NlcHQiKSB8fCAiIikuaW5kZXhPZigidGV4dC9odG1sIikgPiAtMSkgewogICAgZXZlbnQucmVzcG9uZFdpdGgoCiAgICAgIGNhY2hlcy5tYXRjaChyZXEsIHsgaWdub3JlU2VhcmNoOiB0cnVlIH0pLnRoZW4oZnVuY3Rpb24gKGNhY2hlZCkgewogICAgICAgIHZhciBuZXR3b3JrID0gZmV0Y2gocmVxKS50aGVuKGZ1bmN0aW9uIChyZXMpIHsKICAgICAgICAgIGlmIChyZXMgJiYgcmVzLm9rKSB7CiAgICAgICAgICAgIHZhciBjb3B5ID0gcmVzLmNsb25lKCk7CiAgICAgICAgICAgIGNhY2hlcy5vcGVuKENBQ0hFKS50aGVuKGZ1bmN0aW9uIChjKSB7IGMucHV0KHJlcSwgY29weSk7IH0pOwogICAgICAgICAgfQogICAgICAgICAgcmV0dXJuIHJlczsKICAgICAgICB9KS5jYXRjaChmdW5jdGlvbiAoKSB7IHJldHVybiBjYWNoZWQ7IH0pOwogICAgICAgIHJldHVybiBjYWNoZWQgfHwgbmV0d29yazsKICAgICAgfSkKICAgICk7CiAgICByZXR1cm47CiAgfQoKICAvKiBTYW1lLW9yaWdpbiBhc3NldHMgJiBjcm9zcy1vcmlnaW4gZm9udHM6IHN0YWxlLXdoaWxlLXJldmFsaWRhdGUgKi8KICBldmVudC5yZXNwb25kV2l0aCgKICAgIGNhY2hlcy5tYXRjaChyZXEsIHsgaWdub3JlU2VhcmNoOiB0cnVlIH0pLnRoZW4oZnVuY3Rpb24gKGNhY2hlZCkgewogICAgICB2YXIgbmV0d29yayA9IGZldGNoKHJlcSkudGhlbihmdW5jdGlvbiAocmVzKSB7CiAgICAgICAgaWYgKHJlcyAmJiAocmVzLm9rIHx8IHJlcy50eXBlID09PSAib3BhcXVlIikpIHsKICAgICAgICAgIHZhciBjb3B5ID0gcmVzLmNsb25lKCk7CiAgICAgICAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbihmdW5jdGlvbiAoYykgeyBjLnB1dChyZXEsIGNvcHkpOyB9KTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlczsKICAgICAgfSkuY2F0Y2goZnVuY3Rpb24gKCkgeyByZXR1cm4gY2FjaGVkOyB9KTsKICAgICAgcmV0dXJuIGNhY2hlZCB8fCBuZXR3b3JrOwogICAgfSkKICApOwp9KTsK");
+    navigator.serviceWorker.register("data:application/javascript;base64,LyogRGF5IG9mIEFJIOWPjOivreivvueoiyDigJQgb2ZmbGluZSBjYWNoZQogICBBbGwgbGVzc29uIGNvbnRlbnQgKGluY2x1ZGluZyB0aGUgNDkgcmVhZHkgdW5pdHMpIGxpdmVzIGluc2lkZSBpbmRleC5odG1sLAogICBzbyBjYWNoaW5nIHRoZSBzaGVsbCArIGltYWdlcyBtYWtlcyB0aGUgcmVhZHkgdW5pdHMgcmVhZGFibGUgb2ZmbGluZS4gKi8KdmFyIENBQ0hFID0gImRheW9mYWktcHdhLXYxMSI7CnZhciBDT1JFID0gWwogICIuLi9pbmRleC5odG1sIiwKICAiLi4vIiwKICAiLi9tYW5pZmVzdC53ZWJtYW5pZmVzdCIsCiAgIi4vaGVyby53ZWJwIiwKICAiLi9jaGFubmVscy1xci5qcGciLAogICIuL3hpYW9ob25nc2h1LXFyLnBuZyIsCiAgIi4vaWNvbi0xOTIucG5nIiwKICAiLi9pY29uLTUxMi5wbmciLAogICIuL2ljb24tbWFza2FibGUtNTEyLnBuZyIsCiAgIi4vYXBwbGUtdG91Y2gtaWNvbi5wbmciCl07CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImluc3RhbGwiLCBmdW5jdGlvbiAoZXZlbnQpIHsKICBldmVudC53YWl0VW50aWwoCiAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbihmdW5jdGlvbiAoY2FjaGUpIHsKICAgICAgcmV0dXJuIFByb21pc2UuYWxsKENPUkUubWFwKGZ1bmN0aW9uICh1cmwpIHsKICAgICAgICByZXR1cm4gY2FjaGUuYWRkKHVybCkuY2F0Y2goZnVuY3Rpb24gKCkgeyAvKiBrZWVwIGdvaW5nIGlmIG9uZSBmYWlscyAqLyB9KTsKICAgICAgfSkpOwogICAgfSkudGhlbihmdW5jdGlvbiAoKSB7IHJldHVybiBzZWxmLnNraXBXYWl0aW5nKCk7IH0pCiAgKTsKfSk7CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImFjdGl2YXRlIiwgZnVuY3Rpb24gKGV2ZW50KSB7CiAgZXZlbnQud2FpdFVudGlsKAogICAgY2FjaGVzLmtleXMoKS50aGVuKGZ1bmN0aW9uIChrZXlzKSB7CiAgICAgIHJldHVybiBQcm9taXNlLmFsbChrZXlzLm1hcChmdW5jdGlvbiAoaykgewogICAgICAgIHJldHVybiBrID09PSBDQUNIRSA/IG51bGwgOiBjYWNoZXMuZGVsZXRlKGspOwogICAgICB9KSk7CiAgICB9KS50aGVuKGZ1bmN0aW9uICgpIHsgcmV0dXJuIHNlbGYuY2xpZW50cy5jbGFpbSgpOyB9KQogICk7Cn0pOwoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCJmZXRjaCIsIGZ1bmN0aW9uIChldmVudCkgewogIHZhciByZXEgPSBldmVudC5yZXF1ZXN0OwogIGlmIChyZXEubWV0aG9kICE9PSAiR0VUIikgcmV0dXJuOwogIHZhciB1cmwgPSBuZXcgVVJMKHJlcS51cmwpOwoKICAvKiBQYWdlIG5hdmlnYXRpb25zOiBjYWNoZSBmaXJzdCwgcmVmcmVzaCBpbiBiYWNrZ3JvdW5kLCBmYWxsIGJhY2sgdG8gY2FjaGUgb2ZmbGluZSAqLwogIGlmIChyZXEubW9kZSA9PT0gIm5hdmlnYXRlIiB8fCAocmVxLmhlYWRlcnMuZ2V0KCJhY2NlcHQiKSB8fCAiIikuaW5kZXhPZigidGV4dC9odG1sIikgPiAtMSkgewogICAgZXZlbnQucmVzcG9uZFdpdGgoCiAgICAgIGNhY2hlcy5tYXRjaChyZXEsIHsgaWdub3JlU2VhcmNoOiB0cnVlIH0pLnRoZW4oZnVuY3Rpb24gKGNhY2hlZCkgewogICAgICAgIHZhciBuZXR3b3JrID0gZmV0Y2gocmVxKS50aGVuKGZ1bmN0aW9uIChyZXMpIHsKICAgICAgICAgIGlmIChyZXMgJiYgcmVzLm9rKSB7CiAgICAgICAgICAgIHZhciBjb3B5ID0gcmVzLmNsb25lKCk7CiAgICAgICAgICAgIGNhY2hlcy5vcGVuKENBQ0hFKS50aGVuKGZ1bmN0aW9uIChjKSB7IGMucHV0KHJlcSwgY29weSk7IH0pOwogICAgICAgICAgfQogICAgICAgICAgcmV0dXJuIHJlczsKICAgICAgICB9KS5jYXRjaChmdW5jdGlvbiAoKSB7IHJldHVybiBjYWNoZWQ7IH0pOwogICAgICAgIHJldHVybiBjYWNoZWQgfHwgbmV0d29yazsKICAgICAgfSkKICAgICk7CiAgICByZXR1cm47CiAgfQoKICAvKiBTYW1lLW9yaWdpbiBhc3NldHMgJiBjcm9zcy1vcmlnaW4gZm9udHM6IHN0YWxlLXdoaWxlLXJldmFsaWRhdGUgKi8KICBldmVudC5yZXNwb25kV2l0aCgKICAgIGNhY2hlcy5tYXRjaChyZXEsIHsgaWdub3JlU2VhcmNoOiB0cnVlIH0pLnRoZW4oZnVuY3Rpb24gKGNhY2hlZCkgewogICAgICB2YXIgbmV0d29yayA9IGZldGNoKHJlcSkudGhlbihmdW5jdGlvbiAocmVzKSB7CiAgICAgICAgaWYgKHJlcyAmJiAocmVzLm9rIHx8IHJlcy50eXBlID09PSAib3BhcXVlIikpIHsKICAgICAgICAgIHZhciBjb3B5ID0gcmVzLmNsb25lKCk7CiAgICAgICAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbihmdW5jdGlvbiAoYykgeyBjLnB1dChyZXEsIGNvcHkpOyB9KTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlczsKICAgICAgfSkuY2F0Y2goZnVuY3Rpb24gKCkgeyByZXR1cm4gY2FjaGVkOyB9KTsKICAgICAgcmV0dXJuIGNhY2hlZCB8fCBuZXR3b3JrOwogICAgfSkKICApOwp9KTsK",{scope:"./"}).catch(function(){
+      return navigator.serviceWorker.register("data:application/javascript;base64,LyogRGF5IG9mIEFJIOWPjOivreivvueoiyDigJQgb2ZmbGluZSBjYWNoZQogICBBbGwgbGVzc29uIGNvbnRlbnQgKGluY2x1ZGluZyB0aGUgNDkgcmVhZHkgdW5pdHMpIGxpdmVzIGluc2lkZSBpbmRleC5odG1sLAogICBzbyBjYWNoaW5nIHRoZSBzaGVsbCArIGltYWdlcyBtYWtlcyB0aGUgcmVhZHkgdW5pdHMgcmVhZGFibGUgb2ZmbGluZS4gKi8KdmFyIENBQ0hFID0gImRheW9mYWktcHdhLXYxMSI7CnZhciBDT1JFID0gWwogICIuLi9pbmRleC5odG1sIiwKICAiLi4vIiwKICAiLi9tYW5pZmVzdC53ZWJtYW5pZmVzdCIsCiAgIi4vaGVyby53ZWJwIiwKICAiLi9jaGFubmVscy1xci5qcGciLAogICIuL3hpYW9ob25nc2h1LXFyLnBuZyIsCiAgIi4vaWNvbi0xOTIucG5nIiwKICAiLi9pY29uLTUxMi5wbmciLAogICIuL2ljb24tbWFza2FibGUtNTEyLnBuZyIsCiAgIi4vYXBwbGUtdG91Y2gtaWNvbi5wbmciCl07CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImluc3RhbGwiLCBmdW5jdGlvbiAoZXZlbnQpIHsKICBldmVudC53YWl0VW50aWwoCiAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbihmdW5jdGlvbiAoY2FjaGUpIHsKICAgICAgcmV0dXJuIFByb21pc2UuYWxsKENPUkUubWFwKGZ1bmN0aW9uICh1cmwpIHsKICAgICAgICByZXR1cm4gY2FjaGUuYWRkKHVybCkuY2F0Y2goZnVuY3Rpb24gKCkgeyAvKiBrZWVwIGdvaW5nIGlmIG9uZSBmYWlscyAqLyB9KTsKICAgICAgfSkpOwogICAgfSkudGhlbihmdW5jdGlvbiAoKSB7IHJldHVybiBzZWxmLnNraXBXYWl0aW5nKCk7IH0pCiAgKTsKfSk7CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImFjdGl2YXRlIiwgZnVuY3Rpb24gKGV2ZW50KSB7CiAgZXZlbnQud2FpdFVudGlsKAogICAgY2FjaGVzLmtleXMoKS50aGVuKGZ1bmN0aW9uIChrZXlzKSB7CiAgICAgIHJldHVybiBQcm9taXNlLmFsbChrZXlzLm1hcChmdW5jdGlvbiAoaykgewogICAgICAgIHJldHVybiBrID09PSBDQUNIRSA/IG51bGwgOiBjYWNoZXMuZGVsZXRlKGspOwogICAgICB9KSk7CiAgICB9KS50aGVuKGZ1bmN0aW9uICgpIHsgcmV0dXJuIHNlbGYuY2xpZW50cy5jbGFpbSgpOyB9KQogICk7Cn0pOwoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCJmZXRjaCIsIGZ1bmN0aW9uIChldmVudCkgewogIHZhciByZXEgPSBldmVudC5yZXF1ZXN0OwogIGlmIChyZXEubWV0aG9kICE9PSAiR0VUIikgcmV0dXJuOwogIHZhciB1cmwgPSBuZXcgVVJMKHJlcS51cmwpOwoKICAvKiBQYWdlIG5hdmlnYXRpb25zOiBjYWNoZSBmaXJzdCwgcmVmcmVzaCBpbiBiYWNrZ3JvdW5kLCBmYWxsIGJhY2sgdG8gY2FjaGUgb2ZmbGluZSAqLwogIGlmIChyZXEubW9kZSA9PT0gIm5hdmlnYXRlIiB8fCAocmVxLmhlYWRlcnMuZ2V0KCJhY2NlcHQiKSB8fCAiIikuaW5kZXhPZigidGV4dC9odG1sIikgPiAtMSkgewogICAgZXZlbnQucmVzcG9uZFdpdGgoCiAgICAgIGNhY2hlcy5tYXRjaChyZXEsIHsgaWdub3JlU2VhcmNoOiB0cnVlIH0pLnRoZW4oZnVuY3Rpb24gKGNhY2hlZCkgewogICAgICAgIHZhciBuZXR3b3JrID0gZmV0Y2gocmVxKS50aGVuKGZ1bmN0aW9uIChyZXMpIHsKICAgICAgICAgIGlmIChyZXMgJiYgcmVzLm9rKSB7CiAgICAgICAgICAgIHZhciBjb3B5ID0gcmVzLmNsb25lKCk7CiAgICAgICAgICAgIGNhY2hlcy5vcGVuKENBQ0hFKS50aGVuKGZ1bmN0aW9uIChjKSB7IGMucHV0KHJlcSwgY29weSk7IH0pOwogICAgICAgICAgfQogICAgICAgICAgcmV0dXJuIHJlczsKICAgICAgICB9KS5jYXRjaChmdW5jdGlvbiAoKSB7IHJldHVybiBjYWNoZWQ7IH0pOwogICAgICAgIHJldHVybiBjYWNoZWQgfHwgbmV0d29yazsKICAgICAgfSkKICAgICk7CiAgICByZXR1cm47CiAgfQoKICAvKiBTYW1lLW9yaWdpbiBhc3NldHMgJiBjcm9zcy1vcmlnaW4gZm9udHM6IHN0YWxlLXdoaWxlLXJldmFsaWRhdGUgKi8KICBldmVudC5yZXNwb25kV2l0aCgKICAgIGNhY2hlcy5tYXRjaChyZXEsIHsgaWdub3JlU2VhcmNoOiB0cnVlIH0pLnRoZW4oZnVuY3Rpb24gKGNhY2hlZCkgewogICAgICB2YXIgbmV0d29yayA9IGZldGNoKHJlcSkudGhlbihmdW5jdGlvbiAocmVzKSB7CiAgICAgICAgaWYgKHJlcyAmJiAocmVzLm9rIHx8IHJlcy50eXBlID09PSAib3BhcXVlIikpIHsKICAgICAgICAgIHZhciBjb3B5ID0gcmVzLmNsb25lKCk7CiAgICAgICAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbihmdW5jdGlvbiAoYykgeyBjLnB1dChyZXEsIGNvcHkpOyB9KTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlczsKICAgICAgfSkuY2F0Y2goZnVuY3Rpb24gKCkgeyByZXR1cm4gY2FjaGVkOyB9KTsKICAgICAgcmV0dXJuIGNhY2hlZCB8fCBuZXR3b3JrOwogICAgfSkKICApOwp9KTsK");
     }).catch(function(){ /* host does not allow a worker here — page still installs via Add to Home Screen */ });
   });
 }
@@ -1503,7 +1549,7 @@ function renderBoardNav(){
 }
 function docCard(o){
   var t=BT();
-  var h='<article class="card doc-card"><span class="bar" style="background:var(--brand)"></span><h3>'+esc(pickL(o,"title"))+'</h3>';
+  var h='<article class="card doc-card" id="item-'+esc(o.key)+'"><span class="bar" style="background:var(--brand)"></span><h3>'+esc(pickL(o,"title"))+'</h3>';
   var sub=pickL2(o,"title");
   if(sub)h+='<p class="zh-title">'+esc(sub)+'</p>';
   h+='<p class="meta">'+esc(pickL(o,"desc"))+'</p>';
@@ -1522,7 +1568,7 @@ function docCard(o){
 }
 function videoCard(v){
   var t=BT();
-  var h='<article class="card doc-card"><span class="bar" style="background:var(--brand)"></span><h3>'+esc(pickL(v,"title"))+'</h3>';
+  var h='<article class="card doc-card" id="item-'+esc(v.key)+'"><span class="bar" style="background:var(--brand)"></span><h3>'+esc(pickL(v,"title"))+'</h3>';
   var sub=pickL2(v,"title");
   if(sub)h+='<p class="zh-title">'+esc(sub)+'</p>';
   h+='<p><a class="mat-btn" href="'+PLAYLIST_URL+'" target="_blank" rel="noopener" data-hit="open" data-key="'+v.key+'">'+esc(t.watch)+'</a></p>';
@@ -1555,14 +1601,14 @@ function newsListHtml(){
   return boardHead("newsT","newsD",NEWS.length)+'<div class="cards">'+cards+'</div>';
 }
 function hubsHtml(){
-  var cards=HUBS.map(function(hb){
+  var cards=HUBS.map(function(hb,hi){
     var chips="";
     if(hb.stats&&hb.stats.length){
       chips='<div class="meta-chips">'+hb.stats.map(function(s){
         return '<span class="chip">'+esc(s[0])+': '+esc(s[1])+'</span>';
       }).join("")+'</div>';
     }
-    return '<article class="card hub-card"><span class="bar" style="background:var(--brand)"></span><h3>'+esc(hb.name)+'</h3>'
+    return '<article class="card hub-card" id="hub-'+hi+'"><span class="bar" style="background:var(--brand)"></span><h3>'+esc(hb.name)+'</h3>'
       +chips+'<p class="meta">'+esc(hb.summary)+'</p></article>';
   }).join("");
   return boardHead("hubsT","hubsD",HUBS.length)+'<div class="cards">'+cards+'</div>';
@@ -1589,11 +1635,12 @@ function renderBoard(key,scroll){
 function openBoard(key){
   hit("open","board-"+key);
   closeLangPanel();
-  aboutOpen=false; installOpen=false; guideOpen=false; currentSlug=null; newsOpen=null;
+  aboutOpen=false; installOpen=false; guideOpen=false; tourOpen=false; currentSlug=null; newsOpen=null;
   document.getElementById("readerView").classList.remove("open");
   document.getElementById("aboutView").classList.remove("open");
   document.getElementById("installView").classList.remove("open");
   document.getElementById("guideView").classList.remove("open");
+  document.getElementById("tourView").classList.remove("open");
   document.getElementById("homeView").classList.add("hidden");
   renderBoard(key,true);
 }
@@ -1619,6 +1666,293 @@ function renderNewsPost(slug,scroll){
   });
   if(scroll!==false)window.scrollTo({top:0,behavior:"smooth"});
 }
+
+/* ---------- site-wide search & site guide (全站检索 · 本站导览) ---------- */
+var GST={
+zh:{tourTitle:"本站导览",unitsT:"课程单元",secUnit:"课程单元",secGift:"发心",searchTitle:"全站搜索",searchSub:"课程单元、研究与报告、家庭工具包、新闻、全球项目、教授导读——全站内容，一处搜全。",searchPhSite:"搜全站：试试「数据」「隐私」「chatbot」…",searchFound:"条结果",searchNone:"全站都没有找到。换个词试试，中英文都可以。",searchMore:"结果较多，只显示前 40 条",tourIntro:"这个网站都有什么、各有多少、怎么用——这一页一目了然。",tourSectionsH:"本站内容",tourHowH:"使用说明",unitsDesc:"MIT RAISE 的 Day of AI 课程：从学前班到高中，按学段排列",guideDesc:"吴泽涛教授写给大人读的长文：为什么要认真读一套给孩子的 AI 课",aboutDesc:"这个公益项目的来历、发心与出品说明",installDesc:"把本站加到手机主屏幕，离线也能学",itemsWord:"条",unitsWord:"个单元",liveWord:"已上线",essayWord:"篇长文",pageWord:"页",goSearch:"去搜索 →",how1T:"怎么读课",how1D:"在首页选一个学段，点开标着「可以学」的单元；每个单元都有课件可以打开或下载。",how2T:"怎么切换语言",how2D:"点页面右上角：可以只看一种语言，也可以两种语言并排对照；点「更多语言」能换法语、德语、日语、韩语、西班牙语、俄语。",how3T:"怎么装到手机",how3D:"打开「把课程装到手机上」一页，按图示把本站加到主屏幕；装好后没有网络也能读已上线的课。",how4T:"怎么检索",how4D:"用首页的「全站搜索」：输入中文或英文关键词，课程、研究、新闻、全球项目都能一次找到，点结果直接到达。"},
+en:{tourTitle:"Site Guide",unitsT:"Course units",secUnit:"Course unit",secGift:"Our founding wish",searchTitle:"Search the whole site",searchSub:"Course units, research & reports, the family toolkit, news, global hubs and the Professor's Guide — everything, in one search.",searchPhSite:"Search everything: try “data”, “privacy”, “聊天机器人”…",searchFound:"results",searchNone:"Nothing found anywhere on the site. Try another word — Chinese or English both work.",searchMore:"Many matches — showing the first 40",tourIntro:"What this site holds, how much of it, and how to use it — all on one page.",tourSectionsH:"What's on this site",tourHowH:"How to use this site",unitsDesc:"MIT RAISE's Day of AI curriculum, from pre-kindergarten to high school, arranged by grade band",guideDesc:"Professor Wu Zetao's long essay for grown-ups: why adults should read a children's AI course closely",aboutDesc:"Where this public-interest project came from, and who made it",installDesc:"Add this site to your phone's home screen and learn offline",itemsWord:"items",unitsWord:"units",liveWord:"live",essayWord:"essay",pageWord:"page",goSearch:"Go to search →",how1T:"How to read a lesson",how1D:"On the home page, pick a grade band and open a unit marked “ready to learn”; every unit has slides you can open or download.",how2T:"How to switch languages",how2D:"Use the buttons at the top right: read in one language, or two side by side; “More languages” offers French, German, Japanese, Korean, Spanish and Russian.",how3T:"How to install it on your phone",how3D:"Open the “Install on your phone” page and follow the pictures to add the site to your home screen; once installed, live units open even with no network.",how4T:"How to search",how4D:"Use “Search the whole site” on the home page: type a keyword in Chinese or English and find units, research, news and hubs at once — tap a result to go straight there."},
+fr:{tourTitle:"Guide du site",unitsT:"Unités de cours",secUnit:"Unité de cours",secGift:"Notre intention",searchTitle:"Rechercher dans tout le site",searchSub:"Unités de cours, recherche et rapports, boîte à outils familiale, actualités, centres mondiaux et guide du professeur — tout, en une seule recherche.",searchPhSite:"Tout rechercher : essayez « données », « privacy », « 聊天机器人 »…",searchFound:"résultats",searchNone:"Rien trouvé sur tout le site. Essayez un autre mot — en chinois ou en anglais.",searchMore:"Beaucoup de résultats — voici les 40 premiers",tourIntro:"Ce que contient ce site, en quelle quantité, et comment l'utiliser — tout sur une page.",tourSectionsH:"Le contenu du site",tourHowH:"Mode d'emploi",unitsDesc:"Le programme Day of AI du MIT RAISE, de la maternelle au lycée, classé par niveau",guideDesc:"Le long texte du professeur Wu Zetao pour les adultes : pourquoi lire attentivement un cours d'IA pour enfants",aboutDesc:"L'origine de ce projet d'intérêt public et ses auteurs",installDesc:"Ajoutez ce site à l'écran d'accueil de votre téléphone et apprenez hors ligne",itemsWord:"éléments",unitsWord:"unités",liveWord:"en ligne",essayWord:"texte",pageWord:"page",goSearch:"Aller à la recherche →",how1T:"Comment lire une leçon",how1D:"Sur la page d'accueil, choisissez un niveau et ouvrez une unité marquée « prêt à apprendre » ; chaque unité propose des diapositives à ouvrir ou télécharger.",how2T:"Comment changer de langue",how2D:"Utilisez les boutons en haut à droite : une seule langue, ou deux côte à côte ; « Plus de langues » propose le français, l'allemand, le japonais, le coréen, l'espagnol et le russe.",how3T:"Comment l'installer sur votre téléphone",how3D:"Ouvrez la page « Installer sur votre téléphone » et suivez les images pour ajouter le site à l'écran d'accueil ; ensuite, les unités en ligne s'ouvrent même sans réseau.",how4T:"Comment chercher",how4D:"Utilisez « Rechercher dans tout le site » sur la page d'accueil : tapez un mot-clé en chinois ou en anglais pour trouver unités, recherches, actualités et centres en une fois — touchez un résultat pour y aller directement."},
+de:{tourTitle:"Wegweiser",unitsT:"Kurseinheiten",secUnit:"Kurseinheit",secGift:"Unser Anliegen",searchTitle:"Die ganze Website durchsuchen",searchSub:"Kurseinheiten, Forschung & Berichte, Familien-Toolkit, Nachrichten, globale Zentren und der Professoren-Guide — alles in einer Suche.",searchPhSite:"Alles durchsuchen: z. B. „Daten“, „privacy“, „聊天机器人“…",searchFound:"Ergebnisse",searchNone:"Auf der ganzen Website nichts gefunden. Versuchen Sie ein anderes Wort — Chinesisch oder Englisch.",searchMore:"Viele Treffer — die ersten 40 werden gezeigt",tourIntro:"Was diese Website enthält, wie viel davon, und wie man sie nutzt — alles auf einer Seite.",tourSectionsH:"Inhalte dieser Website",tourHowH:"So geht's",unitsDesc:"Das Day-of-AI-Curriculum von MIT RAISE, vom Kindergarten bis zur Oberstufe, nach Stufen geordnet",guideDesc:"Professor Wu Zetaos langer Essay für Erwachsene: warum man einen KI-Kurs für Kinder aufmerksam lesen sollte",aboutDesc:"Woher dieses gemeinnützige Projekt kommt und wer es gemacht hat",installDesc:"Diese Website zum Startbildschirm Ihres Telefons hinzufügen und offline lernen",itemsWord:"Einträge",unitsWord:"Einheiten",liveWord:"online",essayWord:"Essay",pageWord:"Seite",goSearch:"Zur Suche →",how1T:"So lesen Sie eine Lektion",how1D:"Wählen Sie auf der Startseite eine Stufe und öffnen Sie eine Einheit mit der Markierung „lernbereit“; zu jeder Einheit gibt es Folien zum Öffnen oder Herunterladen.",how2T:"So wechseln Sie die Sprache",how2D:"Mit den Schaltflächen oben rechts: eine Sprache lesen oder zwei nebeneinander; „Weitere Sprachen“ bietet Französisch, Deutsch, Japanisch, Koreanisch, Spanisch und Russisch.",how3T:"So installieren Sie die Website auf Ihrem Telefon",how3D:"Öffnen Sie die Seite „Auf dem Telefon installieren“ und folgen Sie den Bildern, um die Website zum Startbildschirm hinzuzufügen; danach öffnen sich die freigeschalteten Einheiten auch ohne Netz.",how4T:"So suchen Sie",how4D:"Nutzen Sie „Die ganze Website durchsuchen“ auf der Startseite: Geben Sie ein Stichwort auf Chinesisch oder Englisch ein und finden Sie Einheiten, Forschung, Nachrichten und Zentren auf einmal — tippen Sie auf einen Treffer, um direkt dorthin zu gelangen."},
+ja:{tourTitle:"サイト案内",unitsT:"コース単元",secUnit:"コース単元",secGift:"私たちの願い",searchTitle:"サイト全体を検索",searchSub:"コース単元、研究とレポート、家庭用ツールキット、ニュース、世界の拠点、教授のガイド——すべてを一つの検索で。",searchPhSite:"全体を検索：「データ」「privacy」「聊天机器人」など…",searchFound:"件の結果",searchNone:"サイト全体で見つかりませんでした。別の言葉で試してください。中国語でも英語でも検索できます。",searchMore:"結果が多いため、最初の40件を表示しています",tourIntro:"このサイトに何がどれだけあり、どう使うか——このページで一目瞭然です。",tourSectionsH:"サイトの内容",tourHowH:"使い方",unitsDesc:"MIT RAISE の Day of AI カリキュラム。就学前から高校まで、学年帯ごとに並んでいます",guideDesc:"吴泽涛教授が大人のために書いた長文：子どものAIコースをなぜ真剣に読むべきか",aboutDesc:"この公益プロジェクトの由来と作り手について",installDesc:"このサイトをスマートフォンのホーム画面に追加して、オフラインでも学べます",itemsWord:"件",unitsWord:"単元",liveWord:"公開中",essayWord:"長文",pageWord:"ページ",goSearch:"検索へ →",how1T:"レッスンの読み方",how1D:"ホームページで学年帯を選び、「学習できます」と表示された単元を開いてください。各単元には開いたりダウンロードしたりできるスライドがあります。",how2T:"言語の切り替え方",how2D:"右上のボタンで切り替えます。一つの言語だけでも、二つの言語を並べても読めます。「その他の言語」ではフランス語、ドイツ語、日本語、韓国語、スペイン語、ロシア語が選べます。",how3T:"スマートフォンへの入れ方",how3D:"「スマートフォンに入れる」ページを開き、図の通りにサイトをホーム画面に追加してください。入れた後は、公開中の単元はネットがなくても開けます。",how4T:"検索のしかた",how4D:"ホームページの「サイト全体を検索」を使ってください。中国語や英語のキーワードを入れると、単元、研究、ニュース、拠点を一度に探せます。結果をタップするとその場所へ直接行けます。"},
+ko:{tourTitle:"사이트 안내",unitsT:"수업 단원",secUnit:"수업 단원",secGift:"우리의 마음",searchTitle:"사이트 전체 검색",searchSub:"수업 단원, 연구와 보고서, 가족 도구 키트, 뉴스, 글로벌 허브, 교수 가이드까지——전부를 한 번에 검색합니다.",searchPhSite:"전체 검색: '데이터', 'privacy', '聊天机器人' 등을 입력해 보세요…",searchFound:"개 결과",searchNone:"사이트 전체에서 찾지 못했습니다. 다른 단어로 시도해 보세요. 중국어와 영어 모두 됩니다.",searchMore:"결과가 많아 처음 40개만 보여 드립니다",tourIntro:"이 사이트에 무엇이 얼마나 있고, 어떻게 쓰는지——이 페이지 하나로 한눈에 볼 수 있습니다.",tourSectionsH:"사이트 내용",tourHowH:"사용법",unitsDesc:"MIT RAISE의 Day of AI 교육과정으로, 유아부터 고등학교까지 학년대별로 정리되어 있습니다",guideDesc:"우저타오 교수가 어른들을 위해 쓴 긴 글: 아이들을 위한 AI 수업을 왜 진지하게 읽어야 하는가",aboutDesc:"이 공익 프로젝트의 유래와 만든 사람들",installDesc:"이 사이트를 휴대폰 홈 화면에 추가하면 오프라인에서도 배울 수 있습니다",itemsWord:"개",unitsWord:"단원",liveWord:"공개 중",essayWord:"긴 글",pageWord:"페이지",goSearch:"검색으로 →",how1T:"수업 읽는 법",how1D:"홈페이지에서 학년대를 고르고 '학습 가능' 표시가 있는 단원을 여세요. 단원마다 열거나 내려받을 수 있는 슬라이드가 있습니다.",how2T:"언어 바꾸는 법",how2D:"오른쪽 위 버튼으로 바꿉니다. 한 가지 언어만 보거나 두 언어를 나란히 볼 수 있고, '더 많은 언어'에서 프랑스어, 독일어, 일본어, 한국어, 스페인어, 러시아어를 고를 수 있습니다.",how3T:"휴대폰에 설치하는 법",how3D:"'휴대폰에 설치하기' 페이지를 열고 그림 안내대로 사이트를 홈 화면에 추가하세요. 설치 후에는 공개 중인 단원을 네트워크 없이도 열 수 있습니다.",how4T:"검색하는 법",how4D:"홈페이지의 '사이트 전체 검색'을 이용하세요. 중국어나 영어 키워드를 입력하면 단원, 연구, 뉴스, 허브를 한 번에 찾을 수 있고, 결과를 누르면 바로 이동합니다."},
+es:{tourTitle:"Guía del sitio",unitsT:"Unidades del curso",secUnit:"Unidad del curso",secGift:"Nuestra intención",searchTitle:"Buscar en todo el sitio",searchSub:"Unidades del curso, investigación e informes, kit para familias, noticias, centros globales y la guía del profesor: todo en una sola búsqueda.",searchPhSite:"Busca todo: prueba «datos», «privacy», «聊天机器人»…",searchFound:"resultados",searchNone:"No se encontró nada en todo el sitio. Prueba con otra palabra: en chino o en inglés.",searchMore:"Muchos resultados: se muestran los primeros 40",tourIntro:"Qué contiene este sitio, cuánto hay y cómo usarlo: todo en una página.",tourSectionsH:"Contenido del sitio",tourHowH:"Cómo usarlo",unitsDesc:"El currículo Day of AI de MIT RAISE, desde preescolar hasta bachillerato, ordenado por niveles",guideDesc:"El ensayo largo del profesor Wu Zetao para adultos: por qué leer con atención un curso de IA para niños",aboutDesc:"El origen de este proyecto de interés público y quién lo hizo",installDesc:"Añade este sitio a la pantalla de inicio de tu teléfono y aprende sin conexión",itemsWord:"elementos",unitsWord:"unidades",liveWord:"en línea",essayWord:"ensayo",pageWord:"página",goSearch:"Ir a buscar →",how1T:"Cómo leer una lección",how1D:"En la página principal, elige un nivel y abre una unidad marcada como «lista para aprender»; cada unidad tiene diapositivas para abrir o descargar.",how2T:"Cómo cambiar de idioma",how2D:"Con los botones de arriba a la derecha: lee en un idioma o en dos lado a lado; «Más idiomas» ofrece francés, alemán, japonés, coreano, español y ruso.",how3T:"Cómo instalarlo en tu teléfono",how3D:"Abre la página «Instalar en tu teléfono» y sigue las imágenes para añadir el sitio a la pantalla de inicio; después, las unidades publicadas se abren incluso sin red.",how4T:"Cómo buscar",how4D:"Usa «Buscar en todo el sitio» en la página principal: escribe una palabra clave en chino o en inglés y encuentra unidades, investigación, noticias y centros a la vez; toca un resultado para ir directamente."},
+ru:{tourTitle:"Путеводитель по сайту",unitsT:"Учебные модули",secUnit:"Учебный модуль",secGift:"Наш замысел",searchTitle:"Поиск по всему сайту",searchSub:"Учебные модули, исследования и отчёты, семейный набор, новости, мировые центры и гид профессора — всё в одном поиске.",searchPhSite:"Искать везде: попробуйте «данные», «privacy», «聊天机器人»…",searchFound:"результатов",searchNone:"По всему сайту ничего не найдено. Попробуйте другое слово — на китайском или английском.",searchMore:"Результатов много — показаны первые 40",tourIntro:"Что есть на этом сайте, сколько этого и как этим пользоваться — всё на одной странице.",tourSectionsH:"Содержание сайта",tourHowH:"Как пользоваться",unitsDesc:"Учебная программа Day of AI от MIT RAISE — от дошкольников до старших классов, по ступеням",guideDesc:"Большое эссе профессора У Цзэтао для взрослых: почему детский курс об ИИ стоит читать внимательно",aboutDesc:"Откуда взялся этот общественный проект и кто его создал",installDesc:"Добавьте этот сайт на главный экран телефона и учитесь без сети",itemsWord:"материалов",unitsWord:"модулей",liveWord:"доступно",essayWord:"эссе",pageWord:"страница",goSearch:"К поиску →",how1T:"Как читать урок",how1D:"На главной странице выберите ступень и откройте модуль с пометкой «можно учиться»; у каждого модуля есть слайды, которые можно открыть или скачать.",how2T:"Как сменить язык",how2D:"Кнопками в правом верхнем углу: читать на одном языке или на двух рядом; в «Ещё языки» — французский, немецкий, японский, корейский, испанский и русский.",how3T:"Как установить на телефон",how3D:"Откройте страницу «Установить на телефон» и по картинкам добавьте сайт на главный экран; после этого доступные модули открываются даже без сети.",how4T:"Как искать",how4D:"Используйте «Поиск по всему сайту» на главной странице: введите слово на китайском или английском — и модули, исследования, новости и центры найдутся сразу; нажмите на результат, чтобы перейти прямо к нему."}
+};
+function GT(){return GST[langA]||GST.en;}
+function GT2(){return (pair&&langB!==langA)?(GST[langB]||GST.en):null;}
+function plainText(s){return String(s||"").replace(/[#>*`_|\[\]()]/g," ").replace(/\s+/g," ").trim();}
+function allLangText(get){
+  var out=[];
+  for(var L in STR){try{var v=get(STR[L]); if(v)out.push(v);}catch(e){}}
+  return out.join(" ");
+}
+
+/* ----- index: built lazily, rebuilt when the language pair changes ----- */
+var SS_INDEX=null, SS_KEY="", SS_RESULTS=[], ssQuery="", ssCounted=false;
+function ssEntry(o){o.lower=o.hay.toLowerCase(); o.titleLower=(o.titleHay||"").toLowerCase(); return o;}
+function buildSearchIndex(){
+  var key=langA+"|"+langB+"|"+(pair?1:0);
+  if(SS_INDEX&&SS_KEY===key)return SS_INDEX;
+  SS_KEY=key;
+  var idx=[];
+  CATALOG.forEach(function(u){
+    var full=UNITS[u.slug];
+    var tA=unitText(u.slug,langA), tB=pair?unitText(u.slug,langB):null;
+    var titleHay=u.title_en+" "+(full?full.title_zh:"");
+    var hay=titleHay, text="";
+    if(full){
+      hay+=" "+full.intro_en+" "+full.intro_zh;
+      var dispBodies=[];
+      full.lessons.forEach(function(L){
+        hay+=" "+L.title_en+" "+L.title_zh+" "+L.body_en+" "+L.body_zh;
+        dispBodies.push(langA==="zh"?L.body_zh:L.body_en);
+      });
+      text=plainText((langA==="zh"?full.intro_zh:full.intro_en)+" "+dispBodies.join(" "));
+    }else{
+      text=u.title_en;
+    }
+    if(typeof I18N!=="undefined"){
+      for(var L in I18N){var t=I18N[L][u.slug]; if(t){titleHay+=" "+(t.title||""); hay+=" "+(t.title||"")+" "+(t.intro||"");}}
+    }
+    idx.push(ssEntry({sec:"unit",titleA:tA?tA.title:u.title_en,titleB:(tB&&tB.title&&(!tA||tB.title!==tA.title))?tB.title:null,hay:hay,titleHay:titleHay,text:text,
+      go:(function(slug,ready){return function(){if(ready)openUnit(slug); else gotoCatalogUnit(slug);};})(u.slug,!!full)}));
+  });
+  RESEARCH.forEach(function(o){
+    idx.push(ssEntry({sec:"research",titleA:pickL(o,"title"),titleB:pickL2(o,"title"),
+      hay:(o.title_en||"")+" "+(o.title_zh||"")+" "+(o.desc_en||"")+" "+(o.desc_zh||"")+" "+(o.cite||""),
+      titleHay:(o.title_en||"")+" "+(o.title_zh||""),text:pickL(o,"desc"),
+      go:(function(k){return function(){openBoard("research"); scrollToItem("item-"+k);};})(o.key)}));
+  });
+  FAM_DOCS.forEach(function(o){
+    idx.push(ssEntry({sec:"family",titleA:pickL(o,"title"),titleB:pickL2(o,"title"),
+      hay:(o.title_en||"")+" "+(o.title_zh||"")+" "+(o.desc_en||"")+" "+(o.desc_zh||""),
+      titleHay:(o.title_en||"")+" "+(o.title_zh||""),text:pickL(o,"desc"),
+      go:(function(k){return function(){openBoard("family"); scrollToItem("item-"+k);};})(o.key)}));
+  });
+  FAM_VIDEOS.forEach(function(v){
+    var gl=v.guides.map(function(g){return g[0];}).join(" ");
+    idx.push(ssEntry({sec:"family",titleA:pickL(v,"title"),titleB:pickL2(v,"title"),
+      hay:(v.title_en||"")+" "+(v.title_zh||"")+" "+gl,titleHay:(v.title_en||"")+" "+(v.title_zh||""),
+      text:pickL(v,"title")+" · "+gl,
+      go:(function(k){return function(){openBoard("family"); scrollToItem("item-"+k);};})(v.key)}));
+  });
+  NEWS.forEach(function(n){
+    var bodyText=plainText(n.body);
+    idx.push(ssEntry({sec:"news",titleA:n.title,titleB:null,
+      hay:n.title+" "+n.excerpt+" "+bodyText,titleHay:n.title,
+      text:(n.excerpt?n.excerpt+" · ":"")+bodyText,
+      go:(function(s){return function(){goNews(s);};})(n.slug)}));
+  });
+  HUBS.forEach(function(hb,i){
+    idx.push(ssEntry({sec:"hub",titleA:hb.name,titleB:null,
+      hay:hb.name+" "+hb.summary,titleHay:hb.name,text:hb.summary,
+      go:(function(n){return function(){openBoard("hubs"); scrollToItem("hub-"+n);};})(i)}));
+  });
+  var gb=document.querySelector("#guideView .guide-body");
+  var gtext=gb?gb.textContent.replace(/\s+/g," ").trim():"";
+  idx.push(ssEntry({sec:"guide",titleA:S().guideTitle||"教授导读",titleB:(pair&&langB!==langA)?((STR[langB]||STR.en).guideTitle||null):null,
+    hay:gtext+" "+allLangText(function(t){return t.guideTitle;}),titleHay:allLangText(function(t){return t.guideTitle;}),text:gtext,
+    go:function(){openGuide();}}));
+  var aA=ABOUT[langA]||ABOUT.en, aB=pair?(ABOUT[langB]||ABOUT.en):null;
+  idx.push(ssEntry({sec:"about",titleA:aA.title,titleB:(aB&&aB.title!==aA.title)?aB.title:null,
+    hay:(function(){var out=[]; for(var L in ABOUT){var a=ABOUT[L]; out.push(a.title,a.p1,a.p2,a.p3,a.p4,a.sign);} return out.join(" ");})(),
+    titleHay:(function(){var out=[]; for(var L in ABOUT)out.push(ABOUT[L].title); return out.join(" ");})(),
+    text:[aA.p1,aA.p2,aA.p3,aA.p4].join(" "),
+    go:function(){openAbout();}}));
+  idx.push(ssEntry({sec:"gift",titleA:GT().secGift,titleB:GT2()?GT2().secGift:null,
+    hay:allLangText(function(t){return (t.gift1||"")+" "+(t.gift2||"")+" "+(t.gift3||"");}),
+    titleHay:GT().secGift+" "+(GST.en.secGift||""),
+    text:(function(){var t=S(); return (t.gift1||"")+" "+(t.gift2||"")+" "+(t.gift3||"");})(),
+    go:function(){openAbout();}}));
+  idx.push(ssEntry({sec:"install",titleA:S().installTitle||"",titleB:(pair&&langB!==langA)?((STR[langB]||STR.en).installTitle||null):null,
+    hay:allLangText(function(t){return (t.installTitle||"")+" "+(t.installLede||"");}),
+    titleHay:allLangText(function(t){return t.installTitle;}),
+    text:S().installLede||"",
+    go:function(){openInstall();}}));
+  idx.push(ssEntry({sec:"tour",titleA:GT().tourTitle,titleB:GT2()?GT2().tourTitle:null,
+    hay:(function(){var out=[]; for(var L in GST)out.push(GST[L].tourTitle,GST[L].tourIntro); return out.join(" ");})(),
+    titleHay:(function(){var out=[]; for(var L in GST)out.push(GST[L].tourTitle); return out.join(" ");})(),
+    text:GT().tourIntro,
+    go:function(){openTour();}}));
+  SS_INDEX=idx;
+  return idx;
+}
+function ssSecLabel(e){
+  var g=GT(), t=BT(), s=S();
+  if(e.sec==="unit")return g.secUnit;
+  if(e.sec==="research")return t.researchT;
+  if(e.sec==="family")return t.familyT;
+  if(e.sec==="news")return t.newsT;
+  if(e.sec==="hub")return t.hubsT;
+  if(e.sec==="guide")return s.guideTitle||"";
+  if(e.sec==="about")return s.aboutLink||"";
+  if(e.sec==="gift")return g.secGift;
+  if(e.sec==="install")return s.installTitle||"";
+  if(e.sec==="tour")return g.tourTitle;
+  return "";
+}
+function ssSnippet(e,terms){
+  var text=e.text||""; if(!text)return "";
+  var low=text.toLowerCase(), pos=-1;
+  for(var i=0;i<terms.length;i++){var p=low.indexOf(terms[i]); if(p>-1){pos=p; break;}}
+  if(pos<0)return text.slice(0,110)+(text.length>110?"…":"");
+  var start=Math.max(0,pos-30);
+  return (start>0?"…":"")+text.slice(start,pos+80)+(pos+80<text.length?"…":"");
+}
+function runSiteSearch(q){
+  ssQuery=q;
+  var note=document.getElementById("siteSearchNote"), box=document.getElementById("siteSearchResults");
+  if(!note||!box)return;
+  if(!q){SS_RESULTS=[]; note.textContent=""; box.innerHTML=""; return;}
+  var idx=buildSearchIndex();
+  var terms=q.toLowerCase().split(/\s+/).filter(function(x){return !!x;});
+  var hits=[];
+  idx.forEach(function(e){
+    var score=0, ok=true;
+    for(var i=0;i<terms.length;i++){
+      if(e.titleLower.indexOf(terms[i])>-1)score+=10;
+      else if(e.lower.indexOf(terms[i])>-1)score+=1;
+      else{ok=false; break;}
+    }
+    if(ok)hits.push({e:e,score:score});
+  });
+  hits.sort(function(a,b){return b.score-a.score;});
+  var total=hits.length;
+  SS_RESULTS=hits.slice(0,40).map(function(h){return h.e;});
+  var g=GT();
+  note.textContent=total?(total+" "+g.searchFound+(total>40?" · "+g.searchMore:"")):g.searchNone;
+  box.innerHTML=SS_RESULTS.length?'<div class="ss-list">'+SS_RESULTS.map(function(e,i){
+    return '<button type="button" class="ss-row" data-ss="'+i+'"><span class="ss-badge">'+esc(ssSecLabel(e))+'</span><span class="ss-main"><span class="ss-title">'+esc(e.titleA||"")+'</span>'
+      +(e.titleB?'<span class="ss-title2">'+esc(e.titleB)+'</span>':"")
+      +'<span class="ss-snip">'+esc(ssSnippet(e,terms))+'</span></span></button>';
+  }).join("")+"</div>":"";
+  box.querySelectorAll("[data-ss]").forEach(function(b){
+    b.addEventListener("click",function(){var e=SS_RESULTS[Number(b.getAttribute("data-ss"))]; if(e&&e.go)e.go();});
+  });
+}
+function scrollToItem(id){
+  setTimeout(function(){
+    var el=document.getElementById(id); if(!el)return;
+    el.scrollIntoView({block:"center",behavior:"smooth"});
+    el.classList.add("ss-flash");
+    setTimeout(function(){el.classList.remove("ss-flash");},2200);
+  },450);
+}
+function gotoCatalogUnit(slug){
+  var u=null;
+  CATALOG.forEach(function(x){if(x.slug===slug)u=x;});
+  if(!u)return;
+  closeReader();
+  bandFilter="all"; query=u.title_en;
+  var inp=document.getElementById("searchInput"); if(inp)inp.value=u.title_en;
+  renderPills(); renderCatalog();
+  var c=document.getElementById("catalog");
+  if(c)setTimeout(function(){c.scrollIntoView({behavior:"smooth"});},60);
+}
+function goNews(slug){
+  hit("open","news-"+slug);
+  closeLangPanel();
+  aboutOpen=false; installOpen=false; guideOpen=false; tourOpen=false; currentSlug=null; boardOpen="news"; newsOpen=slug;
+  document.getElementById("readerView").classList.remove("open");
+  document.getElementById("aboutView").classList.remove("open");
+  document.getElementById("installView").classList.remove("open");
+  document.getElementById("guideView").classList.remove("open");
+  document.getElementById("tourView").classList.remove("open");
+  document.getElementById("homeView").classList.add("hidden");
+  document.getElementById("boardView").classList.add("open");
+  renderNewsPost(slug,true);
+}
+var ssInputEl=document.getElementById("siteSearchInput");
+if(ssInputEl){
+  ssInputEl.addEventListener("input",function(){
+    var v=this.value.trim();
+    if(v&&!ssCounted){hit("open","search"); ssCounted=true;}
+    if(!v)ssCounted=false;
+    runSiteSearch(v);
+  });
+}
+
+/* ----- chrome labels for the search panel & tour entries ----- */
+function renderChrome(){
+  var g=GT();
+  var tb=document.getElementById("tourBtn"); if(tb)tb.textContent=g.tourTitle;
+  var tf=document.getElementById("tourBtnFoot"); if(tf)tf.textContent=g.tourTitle+" · "+(GST.en.tourTitle||"");
+  var st=document.getElementById("siteSearchTitle"); if(st)st.textContent=g.searchTitle;
+  var ss=document.getElementById("siteSearchSub"); if(ss)ss.textContent=g.searchSub;
+  var si=document.getElementById("siteSearchInput"); if(si)si.setAttribute("placeholder",g.searchPhSite);
+  if(ssQuery)runSiteSearch(ssQuery);
+}
+
+/* ----- site guide page ----- */
+function tourRow(go,titleA,titleB,desc,count){
+  return '<button type="button" class="tour-row" data-tgo="'+go+'"><span class="ss-main"><span class="ss-title">'+esc(titleA||"")+'</span>'
+    +(titleB?'<span class="ss-title2">'+esc(titleB)+'</span>':"")
+    +'<span class="ss-snip">'+esc(desc||"")+'</span></span><span class="tour-count">'+esc(count)+'</span></button>';
+}
+function renderTour(scroll){
+  var g=GT(), g2=GT2(), t=BT(), t2=BT2(), s=S();
+  var view=document.getElementById("tourView"); if(!view)return;
+  var totalLessons=0;
+  for(var k in UNITS)totalLessons+=UNITS[k].lessons.length;
+  function sec2(a,b){return (b&&b!==a)?b:null;}
+  var rows="";
+  rows+=tourRow("units",g.unitsT,g2?g2.unitsT:null,g.unitsDesc,CATALOG.length+" "+g.unitsWord+" · "+Object.keys(UNITS).length+" "+g.liveWord+" · "+totalLessons+" "+(s.lessonsWord||""));
+  rows+=tourRow("research",t.researchT,t2?sec2(t.researchT,t2.researchT):null,t.researchD,RESEARCH.length+" "+g.itemsWord);
+  rows+=tourRow("family",t.familyT,t2?sec2(t.familyT,t2.familyT):null,t.familyD,(FAM_DOCS.length+FAM_VIDEOS.length)+" "+g.itemsWord);
+  rows+=tourRow("news",t.newsT,t2?sec2(t.newsT,t2.newsT):null,t.newsD,NEWS.length+" "+g.itemsWord);
+  rows+=tourRow("hubs",t.hubsT,t2?sec2(t.hubsT,t2.hubsT):null,t.hubsD,HUBS.length+" "+g.itemsWord);
+  rows+=tourRow("guide",s.guideTitle||"",sec2(s.guideTitle,(STR[langB]||STR.en).guideTitle),g.guideDesc,"1 "+g.essayWord);
+  rows+=tourRow("about",s.aboutLink||"",sec2(s.aboutLink,(STR[langB]||STR.en).aboutLink),g.aboutDesc,"1 "+g.pageWord);
+  rows+=tourRow("install",s.installTitle||"",sec2(s.installTitle,(STR[langB]||STR.en).installTitle),g.installDesc,"1 "+g.pageWord);
+  var how='<div class="howto"><h2>'+esc(g.tourHowH)+'</h2><ol>'
+    +'<li><b>'+esc(g.how1T)+'</b> '+esc(g.how1D)+'</li>'
+    +'<li><b>'+esc(g.how2T)+'</b> '+esc(g.how2D)+'</li>'
+    +'<li><b>'+esc(g.how3T)+'</b> '+esc(g.how3D)+'</li>'
+    +'<li><b>'+esc(g.how4T)+'</b> '+esc(g.how4D)+' <button type="button" class="foot-link" data-tgo="search">'+esc(g.goSearch)+'</button></li>'
+    +'</ol></div>';
+  view.innerHTML='<button type="button" class="back-btn" data-back="1">'+esc(s.back)+'</button>'
+    +'<h1 class="about-h">'+esc(g.tourTitle)+'</h1>'
+    +(g2?'<p class="zh-big" style="margin:0 0 14px">'+esc(g2.tourTitle)+'</p>':"")
+    +'<p class="board-desc">'+esc(g.tourIntro)+'</p>'
+    +'<h2 class="board-sec">'+esc(g.tourSectionsH)+'</h2><div class="tour-rows">'+rows+'</div>'
+    +how;
+  view.querySelectorAll("[data-back]").forEach(function(b){b.addEventListener("click",closeReader);});
+  view.querySelectorAll("[data-tgo]").forEach(function(b){b.addEventListener("click",function(){tourGo(b.getAttribute("data-tgo"));});});
+  if(scroll!==false)window.scrollTo({top:0,behavior:"smooth"});
+}
+function tourGo(what){
+  if(what==="units"){
+    closeReader();
+    var c=document.getElementById("catalog");
+    if(c)setTimeout(function(){c.scrollIntoView({behavior:"smooth"});},60);
+  }
+  else if(what==="research"||what==="family"||what==="news"||what==="hubs")openBoard(what);
+  else if(what==="guide")openGuide();
+  else if(what==="about")openAbout();
+  else if(what==="install")openInstall();
+  else if(what==="search"){
+    closeReader();
+    setTimeout(function(){
+      var el=document.getElementById("siteSearchInput");
+      if(el){el.scrollIntoView({block:"center",behavior:"smooth"}); try{el.focus({preventScroll:true});}catch(e){el.focus();}}
+    },80);
+  }
+}
+function openTour(){
+  hit("open","site-tour");
+  closeLangPanel();
+  tourOpen=true; aboutOpen=false; installOpen=false; guideOpen=false; currentSlug=null; boardOpen=null; newsOpen=null;
+  document.getElementById("readerView").classList.remove("open");
+  document.getElementById("aboutView").classList.remove("open");
+  document.getElementById("installView").classList.remove("open");
+  document.getElementById("guideView").classList.remove("open");
+  document.getElementById("boardView").classList.remove("open");
+  document.getElementById("homeView").classList.add("hidden");
+  document.getElementById("tourView").classList.add("open");
+  renderTour(true);
+}
+document.getElementById("tourBtn").addEventListener("click",openTour);
+document.getElementById("tourBtnFoot").addEventListener("click",openTour);
 
 /* ---------- studio counter: beacons + homepage stats panel ---------- */
 var COUNT_BASE="https://script.google.com/macros/s/AKfycbz0GhPynl1KnY9L-mlOsRWzMgy-LCHM1k0L2clAAt8ilDRjbt0AnHldhIfGfQXSPdY/exec";
