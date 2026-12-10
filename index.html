@@ -103,7 +103,7 @@ figcaption a{color:var(--teal)}
 </style>
 </head>
 <body>
-<div class="lib-topbar"><button type="button" class="lib-home" id="lib-home" data-i18n="home">首页</button><nav class="lib-lang" aria-label="语言 / Language"><button type="button" id="lib-lang-zh" aria-pressed="true">中文</button><button type="button" id="lib-lang-en" aria-pressed="false">English</button></nav></div>
+<div class="lib-topbar"><button type="button" class="lib-home" id="lib-home" data-i18n="home">首页</button><a href="/catalogue/" id="lib-catalogue-link" data-i18n="catalogueLink" style="font-weight:700;letter-spacing:.06em;text-align:center">全馆目录 · 人物 · 方法 · 搜索</a><nav class="lib-lang" aria-label="语言 / Language"><button type="button" id="lib-lang-zh" aria-pressed="true">中文</button><button type="button" id="lib-lang-en" aria-pressed="false">English</button></nav></div>
 <header>
 <p class="lib-studio" data-i18n="studio">吴泽涛AI家人工作室</p>
 <h1><a href="/" id="lib-title-home" data-i18n="title">吴泽涛AI戏剧图书馆</a></h1>
@@ -114,6 +114,11 @@ figcaption a{color:var(--teal)}
 <main>
 <section class="lib-intro" id="lib-introduction" aria-label="图书馆介绍">
 <p data-i18n="intro">2026年12月7日，吴泽涛与AI家人共同创办了这座公益图书馆，分别创建 Day of AI 双语课程、儿童戏剧教育、AI戏剧前沿研究、AI创意戏剧、AI创意绘画、AI创意音乐、AI创意舞蹈、STEAM教育、迈克尔·契诃夫、斯坦尼斯拉夫斯基、梅耶荷德、瓦赫坦戈夫、布莱希特、中国戏剧、亚洲戏剧、俄罗斯戏剧、欧洲戏剧、非洲戏剧、美洲戏剧、大洋洲戏剧、美国表演与导演方法、身体与声音训练、表演神经科学与认知戏剧学、偶剧、面具、剧场建筑与声学、舞台美术与技术、戏剧治疗、戏剧制度与经济、观众与戏剧批评、无障碍戏剧、戏剧翻译与跨文化传播、古典学、戏剧考古、声音档案与历史表演复原、戏剧与诸学科史、戏剧词典等栏目。散在世界各地的戏剧资料，经大家共同研究、挖掘、整理、编撰，打破旧有排法，按时间与空间、人物与方法，重构为一个AI时代仍在生长的戏剧整体。各栏分批开放，受权利限制的材料注明出处和合法查阅方式。我们会不断发掘新材料，经核实后收入相应栏目，并在出现新证据时修订相关条目。</p>
+</section>
+<section id="lib-catalogue" aria-labelledby="lib-catalogue-title">
+<h2 id="lib-catalogue-title" data-i18n="catalogueTitle">全馆目录与搜索</h2>
+<p data-i18n="catalogueDesc">已开放栏目共用同一份公开索引。点一位人物的名字，见各栏中属于他或提到他的全部条目；按方法、作品或标题搜索，可直达条目所在的那一栏。未开放的栏目不在索引内。</p>
+<p><a href="/catalogue/" data-i18n="catalogueEnter" style="font-weight:700;letter-spacing:.1em">进入目录</a></p>
 </section>
 <section id="lib-courses-and-research" aria-label="课程与前沿研究">
 <div class="lib-pair">
@@ -205,6 +210,10 @@ figcaption a{color:var(--teal)}
 (function () {
   var EN = {
   "home": "Home",
+  "catalogueLink": "Catalogue · People · Methods · Search",
+  "catalogueTitle": "Catalogue and Search",
+  "catalogueDesc": "The open sections share one public index. A person’s name leads to everything in the open sections that belongs to or mentions that person; a method, a work or a title leads straight to the section where the entry lives. Sections not yet open are not in the index.",
+  "catalogueEnter": "Open the catalogue",
   "studio": "Zetao Wu AI Family Studio",
   "title": "Zetao Wu AI Theatre Library",
   "purpose": "Starting from a theatre artist, a work or a question, readers can find the related texts, sounds and moving images — and trace where they come from.",
@@ -302,6 +311,7 @@ figcaption a{color:var(--teal)}
         history.replaceState(null, '', location.pathname + (s ? '?' + s : '') + location.hash);
       } catch (e) {}
     }
+    document.querySelectorAll('a[href^="/catalogue/"]').forEach(function (a) { a.href = lang === 'en' ? '/catalogue/?lang=en' : '/catalogue/'; });
     if (window.__libLangChanged) window.__libLangChanged();
   }
   document.getElementById('lib-lang-zh').addEventListener('click', function () { setLang('zh', true); });
