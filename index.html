@@ -71,6 +71,10 @@ h2{font-size:26px;letter-spacing:.08em;margin:0 0 22px;padding-bottom:10px;borde
 .lib-messages li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin:0 0 14px}
 .lib-messages .lib-msg-meta{color:var(--muted);font-size:14px;margin:0 0 6px}
 .lib-messages .lib-msg-body{margin:0;white-space:pre-wrap}
+.lib-lang{display:flex;gap:8px;justify-content:center;margin:0 0 30px}
+.lib-lang button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 20px;font:inherit;font-size:15px;cursor:pointer}
+.lib-lang button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:700}
+.lib-lang-note{display:block;margin-top:12px;font-size:13.5px;color:var(--gold);letter-spacing:.04em}
 footer{border-top:1px solid var(--line);padding:32px 24px 44px;text-align:center;color:var(--muted);font-size:14.5px}
 footer p{margin:4px 0}
 @media (max-width:700px){header{padding:52px 20px 42px}main{padding:36px 18px 12px}.lib-pair{grid-template-columns:1fr}.lib-about{padding:28px 22px}.lib-studio{letter-spacing:.2em}}
@@ -78,87 +82,186 @@ footer p{margin:4px 0}
 </head>
 <body>
 <header>
-<p class="lib-studio">吴泽涛AI家人工作室</p>
-<h1>吴泽涛AI戏剧图书馆</h1>
+<nav class="lib-lang" aria-label="语言 / Language"><button type="button" id="lib-lang-zh" aria-pressed="true">中文</button><button type="button" id="lib-lang-en" aria-pressed="false">English</button></nav>
+<p class="lib-studio" data-i18n="studio">吴泽涛AI家人工作室</p>
+<h1 data-i18n="title">吴泽涛AI戏剧图书馆</h1>
 <div class="lib-rule" aria-hidden="true"></div>
-<p class="lib-purpose">让读者从一位戏剧家、一部作品或一个问题出发，找到相关的文字、声音和影像，也查得到出处。</p>
+<p class="lib-purpose" data-i18n="purpose">让读者从一位戏剧家、一部作品或一个问题出发，找到相关的文字、声音和影像，也查得到出处。</p>
 </header>
 <main>
 <section class="lib-intro" id="lib-introduction" aria-label="图书馆介绍">
-<p>2026年12月7日，吴泽涛与AI家人共同创办了这座公益图书馆，分别创建 Day of AI 双语课程、儿童戏剧教育、AI戏剧前沿研究、AI创意戏剧、AI创意绘画、AI创意音乐、AI创意舞蹈、STEAM教育、迈克尔·契诃夫、斯坦尼斯拉夫斯基、梅耶荷德、瓦赫坦戈夫、布莱希特、中国戏剧、亚洲戏剧、俄罗斯戏剧、欧洲戏剧、非洲戏剧、美洲戏剧、大洋洲戏剧、美国表演与导演方法、身体与声音训练、表演神经科学与认知戏剧学、偶剧、面具、剧场建筑与声学、舞台美术与技术、戏剧治疗、戏剧制度与经济、观众与戏剧批评、无障碍戏剧、戏剧翻译与跨文化传播、古典学、戏剧考古、声音档案与历史表演复原、戏剧与诸学科史、戏剧词典等栏目。散在世界各地的资料，由大家共同研究、挖掘、整理、编辑，并按时间与空间、人物与方法系统地重构为一个AI时代的活态的戏剧整体。各栏分批开放，受权利限制的材料注明出处和合法查阅方式。今后，核实一份新材料，就把它放进相关栏目；有了新证据，也据此修订条目。</p>
+<p data-i18n="intro">2026年12月7日，吴泽涛与AI家人共同创办了这座公益图书馆，分别创建 Day of AI 双语课程、儿童戏剧教育、AI戏剧前沿研究、AI创意戏剧、AI创意绘画、AI创意音乐、AI创意舞蹈、STEAM教育、迈克尔·契诃夫、斯坦尼斯拉夫斯基、梅耶荷德、瓦赫坦戈夫、布莱希特、中国戏剧、亚洲戏剧、俄罗斯戏剧、欧洲戏剧、非洲戏剧、美洲戏剧、大洋洲戏剧、美国表演与导演方法、身体与声音训练、表演神经科学与认知戏剧学、偶剧、面具、剧场建筑与声学、舞台美术与技术、戏剧治疗、戏剧制度与经济、观众与戏剧批评、无障碍戏剧、戏剧翻译与跨文化传播、古典学、戏剧考古、声音档案与历史表演复原、戏剧与诸学科史、戏剧词典等栏目。散在世界各地的资料，由大家共同研究、挖掘、整理、编辑，并按时间与空间、人物与方法系统地重构为一个AI时代的活态的戏剧整体。各栏分批开放，受权利限制的材料注明出处和合法查阅方式。今后，核实一份新材料，就把它放进相关栏目；有了新证据，也据此修订条目。</p>
 </section>
 <section id="lib-courses-and-research" aria-label="课程与前沿研究">
 <div class="lib-pair">
 <a class="lib-feature" href="/day-of-ai/">
-<h3>Day of AI 双语课程</h3>
-<p>面向学校与家庭的人工智能课程，中英文并呈，收录课程单元、教师指南与学习材料。</p>
-<span class="lib-enter">进入课程</span>
+<h3 data-i18n="dayTitle">Day of AI 双语课程</h3>
+<p data-i18n="dayDesc">面向学校与家庭的人工智能课程，中英文并呈，收录课程单元、教师指南与学习材料。</p>
+<span class="lib-enter" data-i18n="dayEnter">进入课程</span>
 </a>
 <a class="lib-feature" href="/ai-theatre/">
-<h3>AI戏剧前沿研究</h3>
-<p>人工智能进入剧作、排演、表演与剧场制作之后出现的作品、研究和机构实践。</p>
-<span class="lib-enter">进入研究</span>
+<h3 data-i18n="aiTitle">AI戏剧前沿研究</h3>
+<p data-i18n="aiDesc">人工智能进入剧作、排演、表演与剧场制作之后出现的作品、研究和机构实践。</p>
+<span class="lib-enter" data-i18n="aiEnter">进入研究</span>
 </a>
 </div>
 </section>
 <section id="lib-open" aria-labelledby="lib-open-title">
-<h2 id="lib-open-title">现已开放</h2>
+<h2 id="lib-open-title" data-i18n="openTitle">现已开放</h2>
 <div class="lib-grid">
-<a class="lib-card" href="/chekhov/"><h3>迈克尔·契诃夫</h3><p>以想象、心理姿势与身心练习为核心的表演方法，及其著述、教学和舞台记录。</p></a>
-<a class="lib-card" href="/stanislavski/"><h3>斯坦尼斯拉夫斯基</h3><p>演员训练、角色创造与导演排演的著述、书信、档案和研究。</p></a>
-<a class="lib-card" href="/meyerhold/"><h3>梅耶荷德</h3><p>生物力学、假定性戏剧与舞台构成的实践、文本和影像记录。</p></a>
-<a class="lib-card" href="/vakhtangov/"><h3>瓦赫坦戈夫</h3><p>以导演创作、演员训练和剧院实践为中心的文本、档案与研究。</p></a>
-<a class="lib-card" href="/brecht/"><h3>布莱希特</h3><p>叙事戏剧的剧作、理论著述、排演记录与舞台模型。</p></a>
+<a class="lib-card" href="/chekhov/"><h3 data-i18n="chekhovTitle">迈克尔·契诃夫</h3><p data-i18n="chekhovDesc">以想象、心理姿势与身心练习为核心的表演方法，及其著述、教学和舞台记录。</p></a>
+<a class="lib-card" href="/stanislavski/"><h3 data-i18n="stanislavskiTitle">斯坦尼斯拉夫斯基</h3><p data-i18n="stanislavskiDesc">演员训练、角色创造与导演排演的著述、书信、档案和研究。</p></a>
+<a class="lib-card" href="/meyerhold/"><h3 data-i18n="meyerholdTitle">梅耶荷德</h3><p data-i18n="meyerholdDesc">生物力学、假定性戏剧与舞台构成的实践、文本和影像记录。</p></a>
+<a class="lib-card" href="/vakhtangov/"><h3 data-i18n="vakhtangovTitle">瓦赫坦戈夫</h3><p data-i18n="vakhtangovDesc">以导演创作、演员训练和剧院实践为中心的文本、档案与研究。</p></a>
+<a class="lib-card" href="/brecht/"><h3 data-i18n="brechtTitle">布莱希特</h3><p data-i18n="brechtDesc">叙事戏剧的剧作、理论著述、排演记录与舞台模型。</p></a>
 </div>
 </section>
 <section class="lib-about" id="lib-about" aria-labelledby="lib-about-title">
-<h2 id="lib-about-title">关于本馆</h2>
-<h3>范围与局限</h3>
-<p>本馆按人物、方法和问题组织戏剧的文字、声音与影像资料。各栏目覆盖的地域、语种和材料类型并不相同；目录中没有的材料，不表示它不存在。年代、归属或版本存在分歧时，条目中写明主要说法与出处。</p>
-<h3>权利与查阅</h3>
-<p>权利清楚的材料在本馆呈现；受权利限制的材料只著录书目信息与编辑摘要，并注明出处和合法查阅方式。条目所引机构与出版者的名称用于说明来源，不表示其与本馆存在隶属或背书关系。</p>
-<h3>Day of AI 课程的来源</h3>
-<p>Day of AI 双语课程源自 MIT Day of AI，由本馆翻译整理，按 CC BY-NC-SA 4.0 许可用于非商业教育用途，并按许可要求署名 MIT。本馆不使用 MIT 的标志，课程的翻译与整理也不代表 MIT 的背书。</p>
-<h3>人工智能的参与</h3>
-<p>本馆由吴泽涛与AI家人共同创建。页面上的编辑文字包含人工智能生成与协助整理的内容，事实陈述以条目所列来源和证据为准。</p>
-<h3>更正</h3>
-<p>发现条目有误时，欢迎提出更正，并请注明条目名称、错误所在与依据的来源。经核实的更正会写入相应条目，实质性的改动会反映在修订日期中。联系方式见本页<a href="#lib-contact">读者留言与联系</a>。</p>
-<h3>日期</h3>
-<p>2026年12月7日创建；2026年12月10日修订。</p>
+<h2 id="lib-about-title" data-i18n="aboutTitle">关于本馆</h2>
+<h3 data-i18n="scopeTitle">范围与局限</h3>
+<p data-i18n="scopeDesc">本馆按人物、方法和问题组织戏剧的文字、声音与影像资料。各栏目覆盖的地域、语种和材料类型并不相同；目录中没有的材料，不表示它不存在。年代、归属或版本存在分歧时，条目中写明主要说法与出处。</p>
+<h3 data-i18n="rightsTitle">权利与查阅</h3>
+<p data-i18n="rightsDesc">权利清楚的材料在本馆呈现；受权利限制的材料只著录书目信息与编辑摘要，并注明出处和合法查阅方式。条目所引机构与出版者的名称用于说明来源，不表示其与本馆存在隶属或背书关系。</p>
+<h3 data-i18n="daySourceTitle">Day of AI 课程的来源</h3>
+<p data-i18n="daySourceDesc">Day of AI 双语课程源自 MIT Day of AI，由本馆翻译整理，按 CC BY-NC-SA 4.0 许可用于非商业教育用途，并按许可要求署名 MIT。本馆不使用 MIT 的标志，课程的翻译与整理也不代表 MIT 的背书。</p>
+<h3 data-i18n="aiPartTitle">人工智能的参与</h3>
+<p data-i18n="aiPartDesc">本馆由吴泽涛与AI家人共同创建。页面上的编辑文字包含人工智能生成与协助整理的内容，事实陈述以条目所列来源和证据为准。</p>
+<h3 data-i18n="correctionsTitle">更正</h3>
+<p data-i18n="correctionsDesc">发现条目有误时，欢迎提出更正，并请注明条目名称、错误所在与依据的来源。经核实的更正会写入相应条目，实质性的改动会反映在修订日期中。联系方式见本页<a href="#lib-contact">读者留言与联系</a>。</p>
+<h3 data-i18n="languagesTitle">语言</h3>
+<p data-i18n="languagesDesc">本馆现提供中文与英文；俄语、法语、德语、西班牙语、日语、韩语、葡萄牙语等版本将陆续增加。</p>
+<h3 data-i18n="datesTitle">日期</h3>
+<p data-i18n="datesDesc">2026年12月7日创建；2026年12月10日修订。</p>
 </section>
 <section class="lib-stats" id="lib-stats" aria-labelledby="lib-stats-title" hidden>
-<h2 id="lib-stats-title">数据统计</h2>
+<h2 id="lib-stats-title" data-i18n="statsTitle">数据统计</h2>
 <div class="lib-stat-grid">
-<div class="lib-stat"><b id="lib-stat-views">—</b><span>累计访问</span></div>
-<div class="lib-stat"><b id="lib-stat-downloads">—</b><span>累计下载</span></div>
+<div class="lib-stat"><b id="lib-stat-views">—</b><span data-i18n="statViews">累计访问</span></div>
+<div class="lib-stat"><b id="lib-stat-downloads">—</b><span data-i18n="statDownloads">累计下载</span></div>
 </div>
 <p class="lib-note" id="lib-stat-scope"></p>
 </section>
 <section class="lib-contact" id="lib-contact" aria-labelledby="lib-contact-title">
-<h2 id="lib-contact-title">读者留言与联系</h2>
-<p>条目更正、资料线索、权利与查阅问题，都欢迎来信；提出更正时请注明条目名称、错误所在与依据的来源。</p>
+<h2 id="lib-contact-title" data-i18n="contactTitle">读者留言与联系</h2>
+<p data-i18n="contactDesc">条目更正、资料线索、权利与查阅问题，都欢迎来信；提出更正时请注明条目名称、错误所在与依据的来源。</p>
 <p class="lib-mail"><a href="mailto:grants@163.com">grants@163.com</a></p>
-<p class="lib-note" id="lib-form-closed">在线留言表单尚未开放，目前请用上面的电子邮件联系。</p>
+<p class="lib-note" id="lib-form-closed" data-i18n="formClosed">在线留言表单尚未开放，目前请用上面的电子邮件联系。</p>
 <form class="lib-form" id="lib-message-form" hidden>
-<p class="lib-note">留言先经审核、通过后才会在本页公开；电子邮件只用于必要时回复，永不公开。请勿填写儿童的姓名、学校、住址、电话等个人信息。</p>
-<label>署名（选填，审核通过后随留言公开；不填作「读者」）
+<p class="lib-note" data-i18n="formNote">留言先经审核、通过后才会在本页公开；电子邮件只用于必要时回复，永不公开。请勿填写儿童的姓名、学校、住址、电话等个人信息。</p>
+<label><span data-i18n="formName">署名（选填，审核通过后随留言公开；不填作「读者」）</span>
 <input type="text" id="lib-msg-name" maxlength="40" autocomplete="name"></label>
-<label>电子邮件（选填，只用于回复，不公开）
+<label><span data-i18n="formEmail">电子邮件（选填，只用于回复，不公开）</span>
 <input type="email" id="lib-msg-email" maxlength="120" autocomplete="email"></label>
-<label>留言（必填，最多 1000 字）
+<label><span data-i18n="formText">留言（必填，最多 1000 字）</span>
 <textarea id="lib-msg-text" maxlength="1000" required></textarea></label>
-<div class="lib-honey" aria-hidden="true"><label>网站<input type="text" id="lib-msg-website" tabindex="-1" autocomplete="off"></label></div>
-<label class="lib-check"><input type="checkbox" id="lib-msg-confirm" required><span>我确认留言不含儿童个人信息，并同意审核通过后公开署名与留言。</span></label>
-<button class="lib-submit" id="lib-msg-submit" type="submit">提交留言</button>
+<div class="lib-honey" aria-hidden="true"><label><span data-i18n="formWebsite">网站</span><input type="text" id="lib-msg-website" tabindex="-1" autocomplete="off"></label></div>
+<label class="lib-check"><input type="checkbox" id="lib-msg-confirm" required><span data-i18n="formConfirm">我确认留言不含儿童个人信息，并同意审核通过后公开署名与留言。</span></label>
+<button class="lib-submit" id="lib-msg-submit" type="submit" data-i18n="formSubmit">提交留言</button>
 <p class="lib-form-status" id="lib-msg-status" role="status" aria-live="polite"></p>
 </form>
 <ul class="lib-messages" id="lib-messages" hidden></ul>
 </section>
 </main>
 <footer>
-<p>吴泽涛AI戏剧图书馆 · 吴泽涛AI家人工作室</p>
-<p>2026年12月7日创建 · 2026年12月10日修订</p>
+<p data-i18n="footerName">吴泽涛AI戏剧图书馆 · 吴泽涛AI家人工作室</p>
+<p data-i18n="footerDates">2026年12月7日创建 · 2026年12月10日修订</p>
 </footer>
+<script>
+/* 中文 / English：单文件页内切换。中文原文即页面本身（加载时捕获），
+   英文为完整译文；?lang=en 可直达英文版，hash 原样保留（旧链接跳转在 head 先行）。 */
+(function () {
+  var EN = {
+  "studio": "Zetao Wu AI Family Studio",
+  "title": "Zetao Wu AI Theatre Library",
+  "purpose": "Starting from a theatre artist, a work or a question, readers can find the related texts, sounds and moving images — and trace where they come from.",
+  "intro": "On 7 December 2026, Zetao Wu and his AI family together founded this public-benefit library, creating, one by one, sections on the Day of AI bilingual courses, children’s theatre education, frontier research in AI theatre, AI creative theatre, AI creative painting, AI creative music, AI creative dance, STEAM education, Michael Chekhov, Konstantin Stanislavski, Vsevolod Meyerhold, Yevgeny Vakhtangov, Bertolt Brecht, Chinese theatre, Asian theatre, Russian theatre, European theatre, African theatre, theatre of the Americas, Oceanian theatre, American acting and directing methods, body and voice training, performance neuroscience and cognitive theatre studies, puppetry, masks, theatre architecture and acoustics, scenography and stage technology, drama therapy, theatre institutions and economics, audiences and theatre criticism, accessible theatre, theatre translation and intercultural communication, classical studies, theatre archaeology, sound archives and the reconstruction of historical performance, the history of theatre and the disciplines, a theatre dictionary, and more. Materials scattered across the world are researched, uncovered, organised and edited by all of us together, and systematically reconstructed — by time and space, by person and by method — into a living theatre whole for the age of AI. The sections open in batches; for materials restricted by rights, the source and the lawful way to consult them are stated. From now on, whenever a new material is verified it will be placed in the relevant section, and whenever new evidence appears, entries will be revised accordingly.",
+  "dayTitle": "Day of AI Bilingual Courses",
+  "dayDesc": "Artificial-intelligence courses for schools and families, presented in Chinese and English, with course units, teacher guides and learning materials.<span class=\"lib-lang-note\">In Chinese and English.</span>",
+  "dayEnter": "Enter the courses",
+  "aiTitle": "Frontier Research in AI Theatre",
+  "aiDesc": "Works, research and institutional practice that have emerged as artificial intelligence has entered playwriting, rehearsal, acting and theatre production.<span class=\"lib-lang-note\">Chinese only · English in progress</span>",
+  "aiEnter": "Enter the research",
+  "openTitle": "Now Open",
+  "chekhovTitle": "Michael Chekhov",
+  "chekhovDesc": "An acting method centred on imagination, psychological gesture and psychophysical exercises, with his writings, teaching and stage records.<span class=\"lib-lang-note\">In Chinese and English — choose English at the top of the page.</span>",
+  "stanislavskiTitle": "Konstantin Stanislavski",
+  "stanislavskiDesc": "Writings, letters, archives and research on actor training, the creation of a role and the director’s rehearsal work.<span class=\"lib-lang-note\">In Chinese and English — choose English at the top of the page.</span>",
+  "meyerholdTitle": "Vsevolod Meyerhold",
+  "meyerholdDesc": "The practice, texts and moving-image records of biomechanics, the theatre of convention and stage composition.<span class=\"lib-lang-note\">In Chinese and English — choose English at the top of the page.</span>",
+  "vakhtangovTitle": "Yevgeny Vakhtangov",
+  "vakhtangovDesc": "Texts, archives and research centred on the director’s creative work, actor training and theatre practice.<span class=\"lib-lang-note\">In Chinese and English — choose English at the top of the page.</span>",
+  "brechtTitle": "Bertolt Brecht",
+  "brechtDesc": "The plays, theoretical writings, rehearsal records and stage models of epic theatre.<span class=\"lib-lang-note\">In Chinese and English — choose English at the top of the page.</span>",
+  "aboutTitle": "About the Library",
+  "scopeTitle": "Scope and limits",
+  "scopeDesc": "The library organises theatre materials in text, sound and moving image by person, by method and by question. The sections differ in the regions, languages and kinds of material they cover; that a material is not in the catalogue does not mean it does not exist. Where dates, attribution or versions are in dispute, the entry states the main views and their sources.",
+  "rightsTitle": "Rights and access",
+  "rightsDesc": "Materials whose rights are clear are presented in the library; materials restricted by rights are given only bibliographic information and an editorial summary, with the source and the lawful way to consult them stated. The names of institutions and publishers cited in entries identify sources; they do not imply any affiliation with, or endorsement of, this library.",
+  "daySourceTitle": "Source of the Day of AI courses",
+  "daySourceDesc": "The Day of AI bilingual courses derive from MIT Day of AI. They were translated and organised by this library, are used for non-commercial educational purposes under the CC BY-NC-SA 4.0 licence, and credit MIT as the licence requires. The library does not use MIT’s marks, and the translation and organisation of the courses do not represent MIT’s endorsement.",
+  "aiPartTitle": "The part played by artificial intelligence",
+  "aiPartDesc": "This library was created jointly by Zetao Wu and his AI family. The editorial text on these pages includes content generated by artificial intelligence and organised with its assistance; statements of fact rest on the sources and evidence listed in each entry.",
+  "correctionsTitle": "Corrections",
+  "correctionsDesc": "If you find an error in an entry, corrections are welcome; please give the name of the entry, where the error lies and the source you rely on. Verified corrections are written into the relevant entry, and substantive changes are reflected in the revision date. For how to reach us, see <a href=\"#lib-contact\">Reader Messages and Contact</a> on this page.",
+  "languagesTitle": "Languages",
+  "languagesDesc": "The library is currently available in Chinese and English; Russian, French, German, Spanish, Japanese, Korean, Portuguese and other versions will be added in due course.",
+  "datesTitle": "Dates",
+  "datesDesc": "Created on 7 December 2026; revised on 10 December 2026.",
+  "statsTitle": "Statistics",
+  "statViews": "Total visits",
+  "statDownloads": "Total downloads",
+  "contactTitle": "Reader Messages and Contact",
+  "contactDesc": "Corrections to entries, leads to materials, and questions about rights and access are all welcome by email; when proposing a correction, please give the name of the entry, where the error lies and the source you rely on.",
+  "formClosed": "The online message form is not yet open; for now, please use the email address above.",
+  "formNote": "Messages are reviewed first and published on this page only after approval; your email address is used only to reply if necessary and is never published. Please do not include a child’s name, school, address, telephone number or other personal information.",
+  "formName": "Name (optional; published with the message after approval — if left blank, shown as “Reader”)",
+  "formEmail": "Email (optional; used only to reply, never published)",
+  "formText": "Message (required, up to 1,000 characters)",
+  "formWebsite": "Website",
+  "formConfirm": "I confirm that the message contains no personal information about a child, and I agree that my name and message may be published after approval.",
+  "formSubmit": "Submit message",
+  "footerName": "Zetao Wu AI Theatre Library · Zetao Wu AI Family Studio",
+  "footerDates": "Created on 7 December 2026 · Revised on 10 December 2026"
+};
+  var ARIA = { 'lib-introduction': ['图书馆介绍', 'Introduction to the library'],
+    'lib-courses-and-research': ['课程与前沿研究', 'Courses and frontier research'] };
+  var zh = {}, els = {};
+  document.querySelectorAll('[data-i18n]').forEach(function (el) {
+    els[el.getAttribute('data-i18n')] = el; zh[el.getAttribute('data-i18n')] = el.innerHTML;
+  });
+  var lang = 'zh';
+  try { if (new URLSearchParams(location.search).get('lang') === 'en') lang = 'en'; } catch (e) {}
+  window.__libGetLang = function () { return lang; };
+  function setLang(next, updateUrl) {
+    lang = next === 'en' ? 'en' : 'zh';
+    Object.keys(els).forEach(function (k) { els[k].innerHTML = lang === 'en' ? EN[k] : zh[k]; });
+    Object.keys(ARIA).forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.setAttribute('aria-label', ARIA[id][lang === 'en' ? 1 : 0]);
+    });
+    document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN';
+    document.title = lang === 'en' ? 'Zetao Wu AI Theatre Library' : '吴泽涛AI戏剧图书馆';
+    var meta = document.querySelector('meta[name=description]');
+    if (meta) meta.setAttribute('content', lang === 'en'
+      ? 'Zetao Wu AI Theatre Library: texts, sounds and moving images of theatre artists, works and questions, with their sources.'
+      : '吴泽涛AI戏剧图书馆：戏剧家、作品与问题的文字、声音和影像，以及出处。');
+    document.getElementById('lib-lang-zh').setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+    document.getElementById('lib-lang-en').setAttribute('aria-pressed', lang === 'en' ? 'true' : 'false');
+    if (updateUrl) {
+      try {
+        var q = new URLSearchParams(location.search);
+        if (lang === 'en') q.set('lang', 'en'); else q.delete('lang');
+        var s = q.toString();
+        history.replaceState(null, '', location.pathname + (s ? '?' + s : '') + location.hash);
+      } catch (e) {}
+    }
+    if (window.__libLangChanged) window.__libLangChanged();
+  }
+  document.getElementById('lib-lang-zh').addEventListener('click', function () { setLang('zh', true); });
+  document.getElementById('lib-lang-en').addEventListener('click', function () { setLang('en', true); });
+  if (lang === 'en') setLang('en', false);
+})();
+</script>
 <script>
 /* 数据统计与读者留言。次序是硬规矩：
    1) 先只读 stats；只有响应里真有 sites.library 才发 library 的 hit——
@@ -171,6 +274,47 @@ footer p{margin:4px 0}
     'ai-theatre': 'AI戏剧前沿研究', 'chekhov': '迈克尔·契诃夫',
     'stanislavski': '斯坦尼斯拉夫斯基', 'meyerhold': '梅耶荷德',
     'vakhtangov': '瓦赫坦戈夫', 'brecht': '布莱希特' };
+  var LABELS_EN = { 'library': 'the library entrance', 'dayofai': 'Day of AI Bilingual Courses',
+    'ai-theatre': 'Frontier Research in AI Theatre', 'chekhov': 'Michael Chekhov',
+    'stanislavski': 'Konstantin Stanislavski', 'meyerhold': 'Vsevolod Meyerhold',
+    'vakhtangov': 'Yevgeny Vakhtangov', 'brecht': 'Bertolt Brecht' };
+  function en() { return window.__libGetLang && window.__libGetLang() === 'en'; }
+  var statsData = null, messagesData = null, statusKey = null;
+  function renderStats() {
+    if (!statsData || !statsData.sites) return;
+    var views = 0, downloads = 0, scope = [], any = false;
+    Object.keys(LABELS).forEach(function (k) {
+      var site = statsData.sites[k]; if (!site) return;
+      var v = num(site.view), d = num(site.download);
+      if (v === null || d === null) return;
+      views += v; downloads += d; scope.push(en() ? LABELS_EN[k] : LABELS[k]); any = true;
+    });
+    if (!any) return;
+    document.getElementById('lib-stat-views').textContent = views.toLocaleString('en-US');
+    document.getElementById('lib-stat-downloads').textContent = downloads.toLocaleString('en-US');
+    document.getElementById('lib-stat-scope').textContent = en()
+      ? 'Currently counted: ' + scope.join(', ') + '. The figures are the cumulative totals already recorded by the counting service (this visit not included); sections not yet connected to the counter, and visits before they were connected, are not included. The counter records no name, account, IP address or device identifier, and sets no cookie.'
+      : '现统计范围：' + scope.join('、') + '。数字为计数服务已记录的累计数（不含本次访问）；' +
+        '尚未接入计数的栏目、以及接入之前的访问，不在内。计数不记姓名、账号、IP 或设备标识，不设 cookie。';
+    document.getElementById('lib-stats').hidden = false;
+  }
+  function renderMessages() {
+    var list = document.getElementById('lib-messages');
+    list.innerHTML = '';
+    if (!messagesData || !messagesData.length) { list.hidden = true; return; }
+    messagesData.forEach(function (m) {
+      var li = document.createElement('li');
+      var meta = document.createElement('p'); meta.className = 'lib-msg-meta';
+      var when = m.date ? new Date(m.date) : null;
+      meta.textContent = String(m.name || (en() ? 'Reader' : '读者')) +
+        (when && !isNaN(when) ? ' · ' + when.toLocaleDateString(en() ? 'en-GB' : 'zh-CN') : '');
+      var body = document.createElement('p'); body.className = 'lib-msg-body';
+      body.textContent = String(m.message || '');   // textContent：留言永远按纯文本呈现
+      li.appendChild(meta); li.appendChild(body); list.appendChild(li);
+    });
+    list.hidden = false;
+  }
+  window.__libLangChanged = function () { renderStats(); renderMessages(); renderStatus(); };
   var seq = 0;
   function jsonp(params, done) {
     var cb = '__libCb' + (++seq) + '_' + Date.now().toString(36);
@@ -192,20 +336,7 @@ footer p{margin:4px 0}
   /* ---- 统计：先读，读到 library 才记本次访问 ---- */
   jsonp('action=stats', function (data) {
     if (!data || !data.sites) return;              // 失败：整窗保持隐藏
-    var views = 0, downloads = 0, scope = [], any = false;
-    Object.keys(LABELS).forEach(function (k) {
-      var site = data.sites[k]; if (!site) return;
-      var v = num(site.view), d = num(site.download);
-      if (v === null || d === null) return;
-      views += v; downloads += d; scope.push(LABELS[k]); any = true;
-    });
-    if (!any) return;
-    document.getElementById('lib-stat-views').textContent = views.toLocaleString('en-US');
-    document.getElementById('lib-stat-downloads').textContent = downloads.toLocaleString('en-US');
-    document.getElementById('lib-stat-scope').textContent =
-      '现统计范围：' + scope.join('、') + '。数字为计数服务已记录的累计数（不含本次访问）；' +
-      '尚未接入计数的栏目、以及接入之前的访问，不在内。计数不记姓名、账号、IP 或设备标识，不设 cookie。';
-    document.getElementById('lib-stats').hidden = false;
+    statsData = data; renderStats();
     if (data.sites.library) {                       // 唯一发 hit 的条件
       try { new Image().src = BASE + '?action=hit&site=library&kind=view'; } catch (e) {}
     }
@@ -220,18 +351,7 @@ footer p{margin:4px 0}
     form.hidden = false; shownAt = Date.now();
     jsonp('action=messages&site=library', function (data) {
       if (!data || !Array.isArray(data.messages) || !data.messages.length) return;
-      var list = document.getElementById('lib-messages');
-      data.messages.forEach(function (m) {
-        var li = document.createElement('li');
-        var meta = document.createElement('p'); meta.className = 'lib-msg-meta';
-        var when = m.date ? new Date(m.date) : null;
-        meta.textContent = String(m.name || '读者') +
-          (when && !isNaN(when) ? ' · ' + when.toLocaleDateString('zh-CN') : '');
-        var body = document.createElement('p'); body.className = 'lib-msg-body';
-        body.textContent = String(m.message || '');   // textContent：留言永远按纯文本呈现
-        li.appendChild(meta); li.appendChild(body); list.appendChild(li);
-      });
-      list.hidden = false;
+      messagesData = data.messages; renderMessages();
     });
   });
 
@@ -242,11 +362,28 @@ footer p{margin:4px 0}
     'invalid email': '电子邮件地址看起来不对，请检查或留空。',
     'too many links': '留言里的链接太多了，请减少到 3 个以内。',
     'confirmation required': '请先勾选确认一项。' };
+  var ERRORS_EN = { 'duplicate': 'This message has already been received; please do not submit it again.',
+    'rate limited': 'Too many submissions just now; please try again later, or use email.',
+    'too fast': 'That was submitted too quickly; please wait a moment and press submit again.',
+    'message length': 'The message must be between 2 and 1,000 characters.',
+    'invalid email': 'The email address does not look right; please check it or leave it blank.',
+    'too many links': 'There are too many links in the message; please reduce them to three or fewer.',
+    'confirmation required': 'Please tick the confirmation first.' };
+  var STATUS = { 'sending': ['正在提交……', 'Submitting…'],
+    'ok': ['已收到，谢谢。留言经审核通过后会在本页公开。', 'Received, thank you. The message will be published on this page after approval.'],
+    'failed': ['提交没有成功，请改用上面的电子邮件联系。', 'The submission did not succeed; please use the email address above.'] };
+  function renderStatus() {
+    if (!statusKey) return;
+    var el = document.getElementById('lib-msg-status');
+    if (STATUS[statusKey]) el.textContent = STATUS[statusKey][en() ? 1 : 0];
+    else el.textContent = (en() ? ERRORS_EN[statusKey] : ERRORS[statusKey]) || STATUS.failed[en() ? 1 : 0];
+  }
+  function setStatus(k) { statusKey = k; renderStatus(); }
   form.addEventListener('submit', function (ev) {
     ev.preventDefault();
     var btn = document.getElementById('lib-msg-submit');
     var status = document.getElementById('lib-msg-status');
-    btn.disabled = true; status.textContent = '正在提交……';
+    btn.disabled = true; setStatus('sending');
     fetch(BASE, { method: 'POST',
       headers: { 'Content-Type': 'text/plain;charset=utf-8' },
       body: JSON.stringify({
@@ -262,12 +399,12 @@ footer p{margin:4px 0}
       .then(function (d) {
         if (d && d.ok) {
           form.reset(); shownAt = Date.now();
-          status.textContent = '已收到，谢谢。留言经审核通过后会在本页公开。';
+          setStatus('ok');
         } else {
-          status.textContent = (d && ERRORS[d.error]) || '提交没有成功，请改用上面的电子邮件联系。';
+          setStatus((d && ERRORS[d.error]) ? d.error : 'failed');
         }
       })
-      .catch(function () { status.textContent = '提交没有成功，请改用上面的电子邮件联系。'; })
+      .catch(function () { setStatus('failed'); })
       .then(function () { btn.disabled = false; });
   });
 })();
