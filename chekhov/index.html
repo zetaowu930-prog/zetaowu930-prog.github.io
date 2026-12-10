@@ -296,6 +296,26 @@
       .card .clue { font-size: 13.5px; color: var(--ink-soft); margin: 0; }
       .card .clue b { color: var(--navy-ink); font-weight: 700; }
 
+
+      /* ---------- Research dossiers ---------- */
+      .dossier { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); padding: 22px; margin: 0 0 20px; }
+      .dossier h3 { font-family: "Noto Serif SC", Georgia, serif; color: var(--navy-ink); font-size: 20px; margin: 0 0 8px; }
+      .dossier > p { color: var(--ink-soft); font-size: 14.5px; max-width: 860px; margin: 0 0 18px; }
+      .chain { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
+      .chain.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .chain-step { border-top: 2px solid var(--gold); padding-top: 10px; min-width: 0; }
+      .chain-step .when { display: block; color: var(--gold); font-weight: 700; font-size: 13px; letter-spacing: .06em; }
+      .chain-step b { display: block; color: var(--navy-ink); font-size: 14.5px; line-height: 1.55; margin: 3px 0; }
+      .chain-step > span:last-child { display: block; color: var(--ink-soft); font-size: 13px; line-height: 1.65; }
+      .dossier .dnote { border-top: 1px solid var(--line); padding-top: 12px; margin: 18px 0 0; font-size: 13.5px; }
+      .term-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }
+      .term-cell { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: 13px 15px; min-width: 0; }
+      .term-cell .place { display: block; color: var(--gold); font-size: 12.5px; font-weight: 700; letter-spacing: .08em; }
+      .term-cell b { display: block; color: var(--navy-ink); font-family: "Noto Serif SC", Georgia, serif; font-size: 17px; margin: 2px 0; overflow-wrap: anywhere; }
+      .term-cell > span:last-child { color: var(--ink-soft); font-size: 13px; line-height: 1.6; }
+      @media (max-width: 820px) { .chain, .chain.four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+      @media (max-width: 620px) { .chain, .chain.four, .term-grid { grid-template-columns: 1fr; } .dossier { padding: 18px; } }
+
       footer {
         margin-top: 64px; border-top: 1px solid var(--line); padding: 26px 0 40px;
         color: var(--ink-soft); font-size: 13.5px;
@@ -491,7 +511,7 @@
           </a>
           <a class="index-card" href="#audio">
             <span class="t"><span class="zh">声音与影像课</span><span class="en">Audio &amp; Video Lessons</span></span>
-            <span class="d"><span class="zh">他本人 1955 年的讲座录音、《给演员》有声书与音频练习课</span><span class="en">His own 1955 recorded lectures, the To the Actor audiobook, and audio exercises</span></span>
+            <span class="d"><span class="zh">1927 年五角色蜡筒逐件档案、1955 年本人讲座、有声书、音频练习与播客</span><span class="en">The five 1927 role cylinders item by item, his 1955 lectures, audiobooks, guided exercises and podcasts</span></span>
             <span class="c"><span data-cnt="audio"></span> <span class="zh">条</span><span class="en">items</span></span>
           </a>
           <a class="index-card" href="#films">
@@ -501,7 +521,7 @@
           </a>
           <a class="index-card" href="#archives">
             <span class="t"><span class="zh">档案与研究</span><span class="en">Archives &amp; Research</span></span>
-            <span class="d"><span class="zh">温莎大学 3,600 页课程笔记典藏等一手教学档案</span><span class="en">Primary teaching archives, including the University of Windsor's 3,600-page collection</span></span>
+            <span class="d"><span class="zh">温莎 3,600 页开放课堂，及 РГАЛИ Ф.2316、哥伦比亚三处书信等件级档案</span><span class="en">Windsor’s open 3,600 pages, RGALI F.2316, three Columbia letter holdings and other item-level archives</span></span>
             <span class="c"><span data-cnt="archives"></span> <span class="zh">条</span><span class="en">items</span></span>
           </a>
           <a class="index-card" href="#gallery">
@@ -516,7 +536,7 @@
           </a>
           <a class="index-card" href="#china">
             <span class="t"><span class="zh">中文世界里的契诃夫</span><span class="en">Chekhov in the Chinese-Speaking World</span></span>
-            <span class="d"><span class="zh">一条实年表：2008 年上戏系统专论、2015 年传人亲授、2016 年与戏曲美学对读、2018 年双书落地、台湾三年学程与繁体译本，直到 2025 年全国联盟工作坊</span><span class="en">A verified chronology: the 2008 Shanghai monograph-article, successors teaching in person in 2015, Chekhov read against xiqu aesthetics in 2016, two books in 2018, Taiwan's three-year programme and translation, through to the 2025 national workshop</span></span>
+            <span class="d"><span class="zh">制度—书系—课堂三层：2008 专论、2015 亲授、2018 四册闭环、台湾与香港、2022 心身阐释，直到 2025 课堂与全国联盟</span><span class="en">Institution, books and classroom: the 2008 study, teaching in person in 2015, the four-volume loop of 2018, Taiwan and Hong Kong, the 2022 psycho-physical study, and classrooms through 2025</span></span>
             <span class="c"><span data-cnt="china"></span> <span class="zh">条</span><span class="en">items</span></span>
           </a>
           <a class="index-card" href="#professor">
@@ -535,19 +555,32 @@
 
       <section class="block" id="training">
         <div class="sec-head"><h2><span class="zh">训练与课程</span><span class="en">Training &amp; Courses</span><span class="cnt" data-cnt="training"></span></h2></div>
-        <p class="sec-intro"><span class="zh">全球教授契诃夫方法的机构与课程，按形态分层：本人课堂的速记与录音在中央，传人的视频课环绕其外，再向外是机构的三年师训、模块制与各国中心，院校的大纲，动画与可以今天就练的分步自学件。训练类资源多为各机构的在版课程，本站作目录与导读，逐条注明免费与付费的界限，日期与费用以官方页为准。</span><span class="en">The schools and courses that teach the Chekhov technique worldwide, layered by form: the shorthand and recordings of his own classes at the centre, his successors' video courses around them, then the institutions' three-year teacher training, module systems and national centres, university syllabi, animation, and step-by-step pieces you can practise today. Most are the institutions' own in-copyright offerings; each card states plainly what is free and what is paid, and dates and fees follow the official pages.</span></p>
+        <p class="sec-intro"><span class="zh">全球教授契诃夫方法的机构与课程，按形态分层：本人课堂的速记与录音在中央，传人的视频课环绕其外，再向外是机构的三年师训、模块制与各国中心，院校大纲、动画、分步自学件、2025 年柏林国际会议开放研究材料库，以及阿姆斯特丹、孟买与奥罗维尔的新工作坊地理。训练类资源多为各机构的在版课程，本站作目录与导读，逐条注明免费与付费的界限，日期与费用以官方页为准。</span><span class="en">The schools and courses that teach the Chekhov technique worldwide, layered by form: the shorthand and recordings of his own classes at the centre, his successors’ video courses around them, then three-year teacher training, module systems and national centres, university syllabi, animation, self-practice pieces, the open research library of the 2025 Berlin conference, and the newer workshop geography of Amsterdam, Mumbai and Auroville. Most are the institutions’ own in-copyright offerings; each card states what is free and what is paid, and dates and fees follow the official pages.</span></p>
         <div class="grid" data-grid="training"></div>
       </section>
 
       <section class="block" id="writings">
         <div class="sec-head"><h2><span class="zh">著作与原典</span><span class="en">Writings &amp; Source Texts</span><span class="cnt" data-cnt="writings"></span></h2></div>
-        <p class="sec-intro"><span class="zh">契诃夫的自传、技法著作、课堂讲录与全球学术研究库。权利逐件判：1928 年《演员之路》等已清者全文可读；回忆录《Жизнь и встречи》（1944—1945 年纽约生前连载）与《О технике актера》（1946 年洛杉矶生前自费出版）均非身后首刊，但美国续展一手记录与俄法战时延长适用尚未终核，仍作目录层；书信按逐封首刊史分层。学术研究库分核心层、手册骨架与中文及区域近期层，开放全文只链接原仓储。</span><span class="en">Chekhov's autobiography, technique books, recorded classes, and a worldwide research library. Rights are judged item by item: what is cleared, such as The Path of the Actor (1928), is read in full; the memoirs Life and Encounters (serialised in his lifetime, New York, 1944–1945) and On the Technique of the Actor (self-published in his lifetime, Los Angeles, 1946) are not posthumous first publications, but the American renewal record and the Russian wartime extension are not yet finally verified, so they remain catalogue entries; the letters are layered letter by letter. The research library is divided into a core, a Companion skeleton, and a recent Chinese and regional layer; open texts link to their own repositories.</span></p>
+        <p class="sec-intro"><span class="zh">契诃夫的自传、技法著作、课堂讲录与全球学术研究库。权利逐件判：1928 年《演员之路》等已清者全文可读；回忆录《Жизнь и встречи》（1944—1945 年纽约生前连载）与《О технике актера》（1946 年生前自费出版）均非身后首刊，但美国续展一手记录与俄法战时延长适用尚未终核，仍作目录层；书信按逐封首刊史分层。学术研究库现续至 2026 年俄语新篇——别雷「语调姿势」与契诃夫心理姿势的首次系统对置，并收言语姿势学位论文线索、致 Gromov 书信、歌唱演员博士项目、区域近期论文与 Boner 家书信刊；开放全文只链接原仓储，期刊层级与线索级分开标。</span><span class="en">Chekhov’s autobiography, technique books, recorded classes, and a worldwide research library. Rights are judged item by item: what is cleared, such as The Path of the Actor (1928), is read in full; Life and Encounters, serialised in his lifetime in 1944–1945, and On the Technique of the Actor, self-published in his lifetime in 1946, remain catalogue entries while the American renewal record and Russian wartime extension are not finally verified. The research library now reaches a Russian article of 2026 — the first systematic pairing of Bely’s intonational gesture with Chekhov’s Psychological Gesture — with a speech-gesture dissertation lead, the Gromov letters, a singing-actor doctorate, recent regional articles and the Boner family letters. Open texts link to their own repositories; journal tiers and leads are labelled separately.</span></p>
         <div class="grid" data-grid="writings"></div>
       </section>
 
       <section class="block" id="audio">
         <div class="sec-head"><h2><span class="zh">声音与影像课</span><span class="en">Audio &amp; Video Lessons</span><span class="cnt" data-cnt="audio"></span></h2></div>
-        <p class="sec-intro"><span class="zh">听他本人，是这一栏的核心，而声音线如今有了两个端点：1927 年他在莫斯科以留声机蜡筒录下五个角色的片段——训练之前的「声音本体」；1955 年讲座原始系列十二讲、商业版收八讲，是他晚年亲授的原声。两件都仍有权利与载体之限，本站作目录与导读，并注明查索路径；另收《给演员》有声书与后学的音频、影像练习课。</span><span class="en">The heart of this section is hearing Chekhov himself, and the line of his voice now has two ends: in 1927, in Moscow, he recorded five role fragments on phonograph cylinders — the voice itself, before the teaching; the 1955 lectures, twelve in the original series and eight in the commercial edition, are his own teaching at the end of his life. Both remain bounded by rights and carriers, so they appear as catalogue entries with guides and routes of enquiry; the section also lists the To the Actor audiobook and exercise courses by his successors.</span></p>
+        <p class="sec-intro"><span class="zh">听他本人，是这一栏的核心。1927 年的五角色蜡筒如今不只是一句轶事：原件流转链与现藏机构已经钉死，五段台词逐件定位，1968 年首次公开试听的褒贬双声并置，合法出版载体与索取路径也写清；但本波未核到馆方或期刊官方流播，本站不承诺可听、不链非官方音频。1955 年讲座原始系列十二讲、商业版收八讲，是他晚年亲授的原声；另收有声书、音频引导练习与播客。</span><span class="en">Hearing Chekhov himself is the heart of this section. The five role cylinders of 1927 are no longer a single anecdote: the originals’ transfer chain and present repository are established, the five passages are located item by item, the praise and rejection at the first public hearing in 1968 stand side by side, and the legal carrier and request routes are stated. No official museum or journal stream has been verified, so this site promises no listening copy and links no unofficial audio. The twelve lectures of 1955, eight in the commercial edition, remain his own late teaching; audiobooks, guided exercises and podcasts follow.</span></p>
+
+        <div class="dossier" id="cylinders-1927">
+          <h3><span class="zh">1927 蜡筒档案 · 从列宁格勒到莫斯科</span><span class="en">The 1927 Cylinders · From Leningrad to Moscow</span></h3>
+          <p><span class="zh">1927 年，列宁格勒高等艺术学课程学生 Татьяна Попова 与 Елена Волкова 受 Бернштейн 派遣赴莫斯科，录梅耶荷德剧院、莫艺一院与第二莫艺演员。契诃夫一段约十分钟：单筒上限约四分钟，无对手、无观众、离舞台；场景与台词（可能及角色）由他自选，录制秩序由 Бернштейн 一组预定，Всеволодский-Гернгросс 与 Гвоздев 任戏剧言语顾问。形态有整段独白，也有散取各幕台词的「微型言语肖像」。</span><span class="en">In 1927 Tatyana Popova and Elena Volkova were sent by Bernstein from Leningrad to Moscow to record actors of the Meyerhold Theatre and the First and Second Moscow Art Theatres. Chekhov’s portion runs about ten minutes: roughly four minutes to a cylinder, without partners, audience or stage. He chose the scenes and lines, perhaps the roles as well; Bernstein’s group set the recording order, with Vsevolodsky-Gerngross and Gvozdev advising on stage speech. The forms are full monologues and “miniature speech portraits” drawn across acts.</span></p>
+          <div class="chain">
+            <div class="chain-step"><span class="when">1923</span><b><span class="zh">КИХР 设立</span><span class="en">KIKhR founded</span></b><span><span class="zh">Бернштейн 在列宁格勒艺术史研究所设艺术言语研究室。</span><span class="en">Bernstein founds the Cabinet for the Study of Artistic Speech in Leningrad.</span></span></div>
+            <div class="chain-step"><span class="when">1927</span><b><span class="zh">莫斯科录音</span><span class="en">Recorded in Moscow</span></b><span><span class="zh">中央录音档案同年设立，时藏 670 筒；契诃夫五角色入同批演员录音。</span><span class="en">The central sound archive is founded with 670 cylinders; Chekhov’s five roles enter the actors’ series.</span></span></div>
+            <div class="chain-step"><span class="when">1938</span><b><span class="zh">运抵莫斯科</span><span class="en">Taken to Moscow</span></b><span><span class="zh">В. Д. Дувакин 把 Бернштейн 集藏自列宁格勒运至国立文学博物馆。</span><span class="en">V. D. Duvakin transfers the Bernstein collection to the State Literary Museum.</span></span></div>
+            <div class="chain-step"><span class="when"><span class="zh">数十年后</span><span class="en">Decades later</span></span><b><span class="zh">修复与数字化</span><span class="en">Restoration</span></b><span><span class="zh">Л. А. Шилов 主持修复、转唱片，近年数字化；原始目录仍随筒保存。</span><span class="en">Under L. A. Shilov the cylinders are restored, transferred to disc and later digitised; original inventories remain with them.</span></span></div>
+            <div class="chain-step"><span class="when">2014</span><b><span class="zh">《Театр》附盘</span><span class="en">The Teatr disc</span></b><span><span class="zh">第 16 期附《М. А. Чехов. Звуковое наследие》，大部角色片段与回忆首刊。</span><span class="en">Issue 16 carries The Sound Legacy, first publishing most role fragments and reminiscences.</span></span></div>
+          </div>
+          <p class="dnote"><span class="zh"><b>现藏分界：</b>契诃夫筒在莫斯科国立文学博物馆录音部，不在今天的俄罗斯艺术史研究所；1926 年奥涅加考察民俗筒在普希金之家，是另一支。馆内筒号、原始目录逐筒号与数字化文件名，公开索引尚无件级页，仍待馆方目录或正式索取。</span><span class="en"><b>The boundary:</b> Chekhov’s cylinders are in the Sound Recording Department of Moscow’s State Literary Museum, not today’s Institute for the History of the Arts; the 1926 Onega folklore cylinders at Pushkin House are a separate branch. Cylinder numbers and digital filenames have no public item pages yet.</span></p>
+        </div>
         <div class="grid" data-grid="audio"></div>
       </section>
 
@@ -559,12 +592,12 @@
 
       <section class="block" id="archives">
         <div class="sec-head"><h2><span class="zh">档案与研究</span><span class="en">Archives &amp; Research</span><span class="cnt" data-cnt="archives"></span></h2></div>
-        <p class="sec-intro"><span class="zh">这一栏有两层。能完整呈现的档案，先完整呈现：温莎大学公开的 3,600 页课程与排练笔记，可在线逐页读到原页全文。因条件限制呈现不了的，列作线索：逐件写明藏什么、藏在哪里、研究者如何去找——开放程度、是否数字化、访问方式都据普查所载，未核到的如实标注，不作推测。如今这是一张七馆地图：巴赫鲁申、俄国国家文学艺术档案馆（РГАЛИ）、苏黎世 Boner 遗产、德文郡、温莎、纽约公共图书馆与哥伦比亚大学，另有里加一线在追。同一课堂文本的「四份复写本」跨馆谱系，见训练栏 1-19。同名污染亦在此设闸：联合目录 SNAC 曾把哥伦比亚藏契诃夫书信误系于其叔父之弟米哈伊尔·巴甫洛维奇（1865—1936），馆方原箱单明载米哈伊尔·亚历山德罗维奇——本站只认馆方原著录。</span><span class="en">This section has two layers. What can be presented whole is presented whole: the University of Windsor's open collection of some 3,600 pages of class and rehearsal notes can be read page by page online, in full. What cannot be presented here is given as a research lead, each entry stating what is held, where it is held, and how a researcher can reach it — how open it is, whether it has been digitised, and how it is consulted, all as recorded in our survey; where a detail has not been verified, the card says so plainly. The section is now a map of seven archives — the Bakhrushin, RGALI, the Boner estate in Zurich, Devon, Windsor, the New York Public Library and Columbia University — with a Riga lead still being followed. For the four carbon copies of one classroom text across these holdings, see Training 1-19. A guard against the namesake stands here too: the union catalogue SNAC once attached the Columbia Chekhov letters to Mikhail Pavlovich (1865–1936), while the library's own box list names Mikhail Aleksandrovich; this site trusts the holding institution's own record only.</span></p>
+        <p class="sec-intro"><span class="zh">这一栏有两层。能完整呈现的档案，先完整呈现：温莎大学公开的 3,600 页课程与排练笔记，可在线逐页读到原页全文，并已补入标识符、课系与检索结构。因条件限制呈现不了的，列作线索并尽量下到件级：РГАЛИ 全宗 Ф.2316 与件号样本、哥伦比亚三处书信、ZHdK／Boner eMuseum 件名、Devon 来历与声音件、NYPL 1926 年著录冲突、里加学校传承名；巴赫鲁申门户逐件仍待活浏览器。同一课堂文本的「四份复写本」跨馆谱系见训练栏 1-19。同名污染亦在此设闸：父亲亚历山大、叔父之弟米哈伊尔·巴甫洛维奇与演员本人逐件分清，只认藏馆原著录。</span><span class="en">This section has two layers. What can be presented whole is presented whole: Windsor’s open 3,600 pages of class and rehearsal notes, now with identifiers, teaching series and search structure. What cannot be presented here is taken as far toward item level as the records allow: RGALI fond F.2316 and cited items, three Columbia letter holdings, ZHdK/Boner eMuseum titles, Devon provenance and sound items, NYPL’s 1926 catalogue conflict, and the named Riga succession; Bakhrushin portal items still need a live browser session. For the four carbon copies of one classroom text, see Training 1-19. Namesakes are kept apart item by item — his father Alexander, Mikhail Pavlovich, and the actor himself — and the holding institution’s own record governs.</span></p>
         <div class="sub-head"><h3><span class="zh">全文层</span><span class="en">In full</span></h3><span class="sub-note"><span class="zh">可在线读到原页全文的档案</span><span class="en">Archives readable in full online</span></span></div>
         <div class="grid" data-grid="archives-full"></div>
         <div class="sub-head"><h3><span class="zh">线索层</span><span class="en">Research leads</span></h3><span class="sub-note"><span class="zh">藏什么 · 在哪 · 如何找</span><span class="en">What is held · Where · How to consult</span></span></div>
         <div class="grid" data-grid="archives-clues"></div>
-        <div class="warn-note" style="margin-top:18px;"><span class="zh"><b>在追的一线 · 里加讲座四夹：</b>研究文献引期刊短讯称，1932—1934 年契诃夫与 V. A. Gromov 在里加戏剧学校的讲座记录有「四厚夹」，与考纳斯十六课同属波罗的海教学期；若坐实，即第二组逐课文本。藏处尚未核到，本站只登记、不立正式卡——队列：拉脱维亚国家图书馆与戏剧博物馆，以 Čehovs／Gromovs 查。见到实物，再下结论。</span><span class="en"><b>A lead still being followed · the four Riga folders:</b> research literature cites a journal notice of “four thick folders” of Chekhov's and V. A. Gromov's 1932–1934 lectures at the Riga theatre school, of the same Baltic teaching period as the sixteen Kaunas lessons; if verified, a second lesson-by-lesson text. The holding place is not yet verified, so this site registers the lead without a formal card — queued: the National Library of Latvia and the theatre museum, under Čehovs / Gromovs. The object first, the conclusion after.</span></div>
+        <div class="warn-note" style="margin-top:18px;"><span class="zh"><b>在追的一线 · 里加讲座四夹：</b>学校本身已经有名有姓：1932 年秋拉脱维亚演员工会戏剧学校在国立音乐学院开办，契诃夫主持，Viktors Gromovs、Jānis Zariņš、Jānis Šāberts 任助手；1934 年契诃夫与 Gromovs 离开后由 Zariņš 接课，Kārlis 与 Irīna Liepas 是直接学生。可是「四厚夹」讲座记录的藏处，经拉、英、俄三语检索仍未核到。队列收窄为拉脱维亚国家图书馆手稿部、戏剧博物馆与 Zariņš／Liepas 个人档；见到实物，再下结论。详见 5-04。</span><span class="en"><b>A lead still being followed · the four Riga folders:</b> the school now has names — opened in autumn 1932 at the State Conservatory under Chekhov, with Viktors Gromovs, Jānis Zariņš and Jānis Šāberts assisting; Zariņš succeeded to the course in 1934, and Kārlis and Irīna Liepas were direct pupils. The four folders themselves remain unlocated after Latvian, English and Russian searches. The queue is now the National Library manuscripts department, the theatre museum, and the Zariņš and Liepas papers. See 5-04.</span></div>
       </section>
 
       <section class="block" id="gallery">
@@ -605,8 +638,26 @@
 
       <section class="block" id="china">
         <div class="sec-head"><h2><span class="zh">中文世界里的契诃夫</span><span class="en">Chekhov in the Chinese-Speaking World</span><span class="cnt" data-cnt="china"></span></h2></div>
-        <p class="sec-intro"><span class="zh">中文契诃夫不是 2018 年突然出现的。2008 年上戏学报已有系统专论，2015 年传人亲授进上戏课表，2016 年有人把他与戏曲美学对读，2018 年原著与手册同年落地；台湾则以 2010 年起的教学、三年学程与 2019 年繁体译本自成一线；2024—2025 年，他进入导演大师班与全国联盟工作坊。两岸术语分岔：大陆作「心理姿势」，台湾作「心理動作」；人名迈克尔、麦克尔、麥可并行。本站定版为迈克尔·契诃夫、心理姿势，异名在各卡中注明，也是检索的同义词。</span><span class="en">Chekhov in Chinese did not suddenly appear in 2018. A systematic study stood in the Shanghai Theatre Academy's journal in 2008; his successors taught in person on the Academy's timetable in 2015; in 2016 he was read against the aesthetics of xiqu; in 2018 the source text and the handbook landed in the same year. Taiwan forms its own line — teaching from 2010, a three-year programme, and the traditional-character translation of 2019 — and in 2024–2025 he entered a directors' masterclass and the national alliance workshop. The terminology forks across the strait: 心理姿势 on the mainland, 心理動作 in Taiwan; this site standardises on 迈克尔·契诃夫 and 心理姿势, noting the variants on each card.</span></p>
+        <p class="sec-intro"><span class="zh">中文契诃夫不是 2018 年突然出现的，也不再只是一条译本年表。2008 年上戏已有系统专论，2015 年传人亲授，2016 年与戏曲美学对读；2018 年原著落地，同一大师班又长成「授课—观察—访谈—手册」四册闭环。台湾以教学、三年学程与繁体译本自成一线，香港 2019 年把四种动作质感带进当代剧排练，2022 年心身训练阐释补上第三层，Suzana Nikolić 则把上海课堂与欧洲 MCE 接成同一张网；2023—2025 年，氛围学位论文、形体训练论文与通识大学工作坊继续生长。三地术语并置：大陆「心理姿势」、台湾「心理動作」、香港课堂保留英文原词。</span><span class="en">Chekhov in Chinese did not suddenly appear in 2018, and it is no longer only a chronology of translations. A systematic Shanghai study stood in 2008, successors taught in person in 2015, and Chekhov was read against xiqu aesthetics in 2016; in 2018 the source text landed while the same masterclass grew into a four-volume loop of teaching, observation, interviews and handbook. Taiwan forms its own line of teaching and translation; Hong Kong brought the four movement qualities into a contemporary rehearsal in 2019; a psycho-physical training study added a third shelf in 2022; and Suzana Nikolić joins the Shanghai classroom to MCE Europe. An atmosphere thesis, body-training article and university workshop continue the line through 2025. The three terminologies stand together: 心理姿势, 心理動作, and Hong Kong’s retained English terms.</span></p>
+
+        <div class="dossier" id="china-system">
+          <h3><span class="zh">制度—书系—课堂 · 2018 四册闭环</span><span class="en">Institution, Books, Classroom · The 2018 Four-Volume Loop</span></h3>
+          <p><span class="zh">2015 年上戏大师班不是一次活动。三年后，它被整理成一套可以复查的中文教学工程：课堂怎样上、研究者怎样看、参加者怎样说、演员怎样照着练，四面互相作证。</span><span class="en">The 2015 Shanghai masterclass was not a single event. Three years later it had become a Chinese teaching project that can be checked from four sides: how the classes were taught, how researchers saw them, how participants spoke of them, and how an actor can practise from them.</span></p>
+          <div class="chain four">
+            <div class="chain-step"><span class="when"><span class="zh">授课</span><span class="en">Teaching</span></span><b><span class="zh">《方法训练教程》</span><span class="en">Training Course</span></b><span><span class="zh">佩蒂特及另外三位训练专家在上戏的课堂实录。</span><span class="en">The Shanghai classes of Petit and three further training specialists.</span></span></div>
+            <div class="chain-step"><span class="when"><span class="zh">观察</span><span class="en">Observation</span></span><b><span class="zh">《方法论文集》</span><span class="en">Papers</span></b><span><span class="zh">二十余位研究者对训练课程的观察与论述。</span><span class="en">More than twenty researchers observing and analysing the course.</span></span></div>
+            <div class="chain-step"><span class="when"><span class="zh">访谈</span><span class="en">Interviews</span></span><b><span class="zh">《训练访谈录》</span><span class="en">Interviews</span></b><span><span class="zh">全国院校教师、硕博与实践者的大师班感想。</span><span class="en">Teachers, graduate students and practitioners from across China.</span></span></div>
+            <div class="chain-step"><span class="when"><span class="zh">练习</span><span class="en">Practice</span></span><b><span class="zh">《演员手册》</span><span class="en">Handbook</span></b><span><span class="zh">佩蒂特手册中译，见 C-06。</span><span class="en">Petit’s handbook in Chinese; see C-06.</span></span></div>
+          </div>
+          <div class="term-grid" aria-label="Terminology in three places">
+            <div class="term-cell"><span class="place"><span class="zh">大陆</span><span class="en">Mainland</span></span><b>心理姿势</b><span><span class="zh">本站定版；原著、手册与上戏课堂一系。</span><span class="en">This site’s standard, from the source texts, handbook and Shanghai classes.</span></span></div>
+            <div class="term-cell"><span class="place"><span class="zh">台湾</span><span class="en">Taiwan</span></span><b>心理動作</b><span><span class="zh">2019 年繁体《致演員》与台北教学一系。</span><span class="en">The 2019 traditional-character translation and Taipei teaching line.</span></span></div>
+            <div class="term-cell"><span class="place"><span class="zh">香港</span><span class="en">Hong Kong</span></span><b>Moulding · Floating · Flying · Radiating</b><span><span class="zh">2019 年排练课堂保留英文动作质感原词。</span><span class="en">The 2019 rehearsal lessons retain the English movement-quality terms.</span></span></div>
+          </div>
+        </div>
         <div class="grid" data-grid="china"></div>
+
+        <div class="warn-note" style="margin-top:18px;"><span class="zh"><b>中文线仍在追：</b>CNKI 逐篇（何雁身体—心理文刊年、范益松 2008 年页码）、2018 四册逐册 ISBN 与目录全表、台湾三年学程课表、香港演艺学院课程内的迈克尔·契诃夫（本波只见安东剧目，不混人），以及哔哩哔哩等中文平台站内训练视频。未查到只写待查，不下「没有」。</span><span class="en"><b>Still being followed in Chinese:</b> CNKI item by item, including He Yan’s journal year and Fan Yisong’s 2008 pages; ISBNs and full contents for the four 2018 volumes; Taiwan’s three-year timetable; Michael Chekhov inside Hong Kong Academy courses, where this round found only Anton’s plays and does not confuse the men; and training video inside Chinese platforms. Not yet found is never written as non-existent.</span></div>
         <div class="warn-note" id="china-huang" style="margin-top:18px;"><span class="zh"><b>待证线索 · 黄佐临「学生」说：</b>后浪版作者简介称契诃夫在美国的工作室与职业演员课程「学生包括……黄佐临等」。取件对表：黄佐临（1906—1994）1935 年在纽约结婚后即赴英，入剑桥国王学院研究莎士比亚，与金韵之同入 Michel Saint-Denis 的伦敦戏剧学馆，1937 年获剑桥文学硕士、同年 10 月回国（上海党史网年表与多源一致）；而契诃夫工作室 1936—1938 年在达廷顿、1939 年后才在美国——「美国工作室学生」与他的行程直接冲突。1936—37 年两人同在英国，理论上或有接触、观摩，但目前无任何名册、书信或自述证据；他有据的师承是圣丹尼。本站不写黄佐临为契诃夫学生，只把两说与年表并列于此，验证队列：达廷顿学生名册、德文郡档案名单、《黄佐临自述》原文与文案出处函询。同理，文案中的其他名册亦须逐名核，不整段搬运。</span><span class="en"><b>Unverified lead · Huang Zuolin as a “student”:</b> a publisher's blurb lists Huang Zuolin among the students of Chekhov's American studio and professional classes. Checked against the record: Huang (1906–1994) left New York for England after his marriage in 1935, read Shakespeare at King's College, Cambridge, and studied with Michel Saint-Denis in London, taking his Cambridge M.A. in 1937 and returning to China that October; Chekhov's studio was at Dartington in 1936–1938 and in America only from 1939 — the claim conflicts directly with Huang's itinerary. The two men were in England at the same time in 1936–37, so contact is not impossible, but no roster, letter or memoir evidence has been found; his documented teacher is Saint-Denis. This site does not call Huang a Chekhov student; the two accounts stand here side by side, with the Dartington rosters, the Devon lists, Huang's own memoir and the blurb's source queued for checking.</span> <a href="http://www.ccphistory.org.cn/shds/hsrw/content/b76a7808-bbc3-44c0-b656-bfceb6355450.html" target="_blank" rel="noopener"><span class="zh">黄佐临年表（上海党史网）</span><span class="en">Huang Zuolin chronology</span> →</a></div>
       </section>
 
@@ -712,13 +763,13 @@
         </div>
         <div class="map-list">
           <div class="map-row"><span class="mt"><a href="#method"><span class="zh">方法全图</span><span class="en">The Method as a Whole</span></a></span><span class="md"><span class="zh">按方法自身的构件（心理姿势、氛围、辐射、想象与形体、整体感与即兴、角色创造），把全站条目各归其位的总览</span><span class="en">An overview setting every item in its place within the method's own components — gesture, atmosphere, radiation, imagination, wholeness, character</span></span><span class="mc"><span data-cnt="method">6</span> <span class="zh">个构件</span><span class="en">components</span></span></div>
-          <div class="map-row"><span class="mt"><a href="#training"><span class="zh">训练与课程</span><span class="en">Training &amp; Courses</span></a></span><span class="md"><span class="zh">全球契诃夫教学机构的课程、工作坊与免费视频课，逐条注明免费与付费的界限</span><span class="en">Courses, workshops and free video classes from Chekhov schools worldwide, each stating plainly what is free and what is paid</span></span><span class="mc"><span data-cnt="training">18</span> <span class="zh">条</span><span class="en">items</span></span></div>
-          <div class="map-row"><span class="mt"><a href="#writings"><span class="zh">著作与原典</span><span class="en">Writings &amp; Source Texts</span></a></span><span class="md"><span class="zh">他的自传、技法著作、课堂讲录与他人研究论著；公版者全文可读，在版者列借阅与订阅路径</span><span class="en">His autobiography, technique books, recorded classes and scholarship; public-domain texts in full, in-copyright works with borrowing and subscription routes</span></span><span class="mc"><span data-cnt="writings">30</span> <span class="zh">条</span><span class="en">items</span></span></div>
-          <div class="map-row"><span class="mt"><a href="#audio"><span class="zh">声音与影像课</span><span class="en">Audio &amp; Video Lessons</span></a></span><span class="md"><span class="zh">他本人 1955 年的讲座录音、《给演员》有声书与后学的音频、影像练习课</span><span class="en">His own recorded lectures of 1955, the To the Actor audiobook, and audio and video exercise courses by his successors</span></span><span class="mc"><span data-cnt="audio">4</span> <span class="zh">条</span><span class="en">items</span></span></div>
+          <div class="map-row"><span class="mt"><a href="#training"><span class="zh">训练与课程</span><span class="en">Training &amp; Courses</span></a></span><span class="md"><span class="zh">本人课堂、传人课程、三年师训、柏林会议材料库与欧亚工作坊，逐条注明免费与付费界限</span><span class="en">His own classes, successors’ courses, teacher training, the Berlin research library and workshops across Europe and Asia</span></span><span class="mc"><span data-cnt="training">18</span> <span class="zh">条</span><span class="en">items</span></span></div>
+          <div class="map-row"><span class="mt"><a href="#writings"><span class="zh">著作与原典</span><span class="en">Writings &amp; Source Texts</span></a></span><span class="md"><span class="zh">自传、技法著作、课堂讲录与续至 2026 年的全球学术库；公版全文，在版目录与合法路径</span><span class="en">Autobiography, technique books, recorded classes and a research library through 2026; public-domain texts in full, the rest catalogued with lawful routes</span></span><span class="mc"><span data-cnt="writings">30</span> <span class="zh">条</span><span class="en">items</span></span></div>
+          <div class="map-row"><span class="mt"><a href="#audio"><span class="zh">声音与影像课</span><span class="en">Audio &amp; Video Lessons</span></a></span><span class="md"><span class="zh">1927 蜡筒流转链与五角色逐件卡、1968 双声、1955 本人讲座及后学音频课</span><span class="en">The 1927 cylinder chain and five role cards, the two voices of 1968, his 1955 lectures and later audio courses</span></span><span class="mc"><span data-cnt="audio">4</span> <span class="zh">条</span><span class="en">items</span></span></div>
           <div class="map-row"><span class="mt"><a href="#films"><span class="zh">影视作品</span><span class="en">Films</span></a></span><span class="md"><span class="zh">他参演的 18 部影片与 1 部纪录片；1927 年公版片可看全片，其余逐片注明观看来源</span><span class="en">Eighteen films he acted in and one documentary; the 1927 public-domain film in full, the rest with their viewing sources</span></span><span class="mc"><span data-cnt="films">19</span> <span class="zh">条</span><span class="en">items</span></span></div>
-          <div class="map-row"><span class="mt"><a href="#archives"><span class="zh">档案与研究</span><span class="en">Archives &amp; Research</span></a></span><span class="md"><span class="zh">两层：可在线读原页全文的档案（温莎 3,600 页典藏），与逐件写明藏处与查法的线索层</span><span class="en">Two layers: archives readable in full online (the Windsor collection of some 3,600 pages), and research leads stating what is held, where, and how to consult it</span></span><span class="mc"><span data-cnt="archives">6</span> <span class="zh">条</span><span class="en">items</span></span></div>
+          <div class="map-row"><span class="mt"><a href="#archives"><span class="zh">档案与研究</span><span class="en">Archives &amp; Research</span></a></span><span class="md"><span class="zh">两层：温莎开放原页；РГАЛИ、哥伦比亚、ZHdK、Devon、NYPL、里加等件级线索</span><span class="en">Two layers: Windsor in full online; item-level leads for RGALI, Columbia, ZHdK, Devon, NYPL and Riga</span></span><span class="mc"><span data-cnt="archives">6</span> <span class="zh">条</span><span class="en">items</span></span></div>
           <div class="map-row"><span class="mt"><a href="#gallery"><span class="zh">图库</span><span class="en">Gallery</span></a></span><span class="md"><span class="zh">全球普查的图片资料，六类分栏：剧照、生活与工作、肖像、手稿与文献图、版本图鉴、纪念与遗存；开放授权者上图，其余目录，缺口如实标注</span><span class="en">Picture records from a worldwide survey in six classes — stills, life &amp; work, portraits, manuscripts, editions, memorials; openly licensed images shown, the rest catalogued, gaps stated plainly</span></span><span class="mc"><span data-cnt="gallery">54</span> <span class="zh">条</span><span class="en">items</span></span></div>
-          <div class="map-row"><span class="mt"><a href="#china"><span class="zh">中文世界里的契诃夫</span><span class="en">Chekhov in the Chinese-Speaking World</span></a></span><span class="md"><span class="zh">2008 年系统专论到 2025 年全国联盟工作坊的实年表：两岸译本对照（心理姿势／心理動作）、戏曲比较、学位论文群与大师班，另附黄佐临「学生」说待证格</span><span class="en">A verified chronology from the 2008 systematic study to the 2025 national workshop: the two translations compared, the xiqu reading, theses and masterclasses, with the Huang Zuolin claim kept as an unverified lead</span></span><span class="mc"><span data-cnt="china"></span> <span class="zh">条</span><span class="en">items</span></span></div>
+          <div class="map-row"><span class="mt"><a href="#china"><span class="zh">中文世界里的契诃夫</span><span class="en">Chekhov in the Chinese-Speaking World</span></a></span><span class="md"><span class="zh">2008 专论到 2025 课堂：2018 四册闭环、三地术语、Nikolić 跨国网、戏曲比较与学位层；黄佐临仍在待证格</span><span class="en">From the 2008 study to classrooms in 2025: the four-volume loop, three terminologies, the Nikolić network, xiqu and theses; Huang Zuolin remains unverified</span></span><span class="mc"><span data-cnt="china"></span> <span class="zh">条</span><span class="en">items</span></span></div>
           <div class="map-row"><span class="mt"><a href="#professor"><span class="zh">跟吴泽涛教授学契诃夫</span><span class="en">Learn Chekhov with Professor Wu</span></a></span><span class="md"><span class="zh">教授的讲解视频、视频号合集、训练录像与研究文字</span><span class="en">Professor Wu's lecture videos, Channels collection, training recordings and research writing</span></span><span class="mc"><span data-cnt="professor">6</span> <span class="zh">条</span><span class="en">items</span></span></div>
           <div class="map-row"><span class="mt"><a href="#guide"><span class="zh">教授导读</span><span class="en">Professor's Guide</span></a></span><span class="md"><span class="zh">吴泽涛教授为本站撰写的导读全文：《为什么今天的演员，还要回到迈克尔·契诃夫这里来》</span><span class="en">Professor Wu's guide to this site, in full: why today's actor should return to Michael Chekhov (the guide itself is in Chinese)</span></span><span class="mc">1 <span class="zh">篇</span><span class="en">essay</span></span></div>
           <div class="map-row"><span class="mt"><a href="#about"><span class="zh">关于</span><span class="en">About</span></a></span><span class="md"><span class="zh">出品与发心、版权分层说明与姊妹站</span><span class="en">Who made this site and why, the two-layer copyright note, and the sister site</span></span><span class="mc"><span class="zh">说明</span><span class="en">Notes</span></span></div>
@@ -1171,6 +1222,306 @@ var METHOD = [
   METHOD[0].items.push("1-21", "1-22", "1-26", "2-05");
 })();
 
+
+/* ---------- Fourth deepening wave (2026-12-10): the 1927 cylinders as an
+   archival dossier, item-level archives, the Chinese institution-books-
+   classroom line, current training forms, and research A32-A37.
+   Unlocated material remains a lead; no unofficial audio is linked. ---------- */
+(function () {
+  function find(id) { for (var k in DATA) { for (var i = 0; i < DATA[k].length; i++) { if (DATA[k][i].id === id) return DATA[k][i]; } } return null; }
+  function patch(id, fields) { var it = find(id); if (!it) return null; for (var k in fields) it[k] = fields[k]; return it; }
+  function insertAfter(list, id, items) {
+    for (var i = 0; i < list.length; i++) {
+      if (list[i].id === id) { list.splice.apply(list, [i + 1, 0].concat(items)); return; }
+    }
+    list.push.apply(list, items);
+  }
+
+  /* --- 1927: present repository, transfer chain, five roles, two hearings --- */
+  patch("2-05", {
+    nz: "1927 蜡筒现藏与流转链：莫斯科国立文学博物馆",
+    ne: "Where the 1927 Cylinders Are — Moscow's State Literary Museum",
+    gz: "原件不在今天的俄罗斯艺术史研究所。Золотухин／Шмидт 对 КИХР 的重构研究（《新文学评论》2014 年第 129 期）注 31 明言：文中留声机筒，除特别说明者，现藏莫斯科国立文学博物馆（今达里俄罗斯文学史博物馆）录音部，录音日期取自至今随筒保存的原始目录。流转可逐站复核：1923 年 2 月 Бернштейн 在列宁格勒设 КИХР；1927 年 10 月设中央录音档案，时藏 670 筒；1929 年 4 月撤销，朗诵集回 КИХР，关闭时 700 余筒；1930 年 9 月研究室停摆，1931 年研究所合并后集藏被锁数年；1938 年 В. Д. Дувакин 把集藏运至莫斯科；数十年后 Л. А. Шилов 主持修复、转唱片，近年数字化。馆方先锋派著录互证：音像部基础即 Бернштейн 1910—1920 年代录音集。1926 年奥涅加民俗筒在普希金之家，是注中「特别说明」的一支，不得把契诃夫筒误送那里。馆内筒号、原始目录逐筒号与数字化文件名，公开索引无件级页，仍待馆方目录或正式索取。",
+    ge: "The originals are not in today's Institute for the History of the Arts. Zolotukhin and Shmidt's reconstruction of KIKhR (Novoe literaturnoe obozrenie 129, 2014, note 31) states that the phonograph cylinders discussed, apart from those specially identified, are in the Sound Recording Department of Moscow's State Literary Museum — now the Dal Museum of the History of Russian Literature — with recording dates taken from original inventories still kept with them. The chain can be checked station by station: KIKhR founded in February 1923; a central sound archive in October 1927 with 670 cylinders; abolition in April 1929 and return to KIKhR, over 700 cylinders at closure; the cabinet stalled in September 1930 and the collection locked away after the 1931 merger; V. D. Duvakin's transfer to Moscow in 1938; restoration, disc transfer and later digitisation under L. A. Shilov. The museum's avant-garde record independently makes Bernstein's 1910s–1920s collection the basis of its audio-visual department. The 1926 Onega folklore cylinders at Pushkin House are the specially identified branch. Cylinder numbers and digital filenames still have no public item pages.",
+    src: "《新文学评论》129（2014）· 莫斯科国立文学博物馆",
+    url: "https://www.nlobooks.ru/magazines/novoe_literaturnoe_obozrenie/129_nlo_5_2014/article/11111/",
+    goz: "КИХР 重构研究与注 31", goe: "The KIKhR reconstruction, note 31",
+    url2: "https://rusavangard.ru/online/history/gmirli/",
+    go2z: "馆藏互证", go2e: "The museum holding"
+  });
+
+  var teatr = "https://oteatre.info/nedoverie-slovu-zametki-o-fragmentah-rolej-mihaila-chehova-iz-sobraniya-kihra/";
+  insertAfter(DATA.audio, "2-05", [
+   {id:"2-06", ring:{z:"1927 蜡筒 · 五角色之一", e:"1927 cylinders · Role 1 of 5"}, nz:"弗雷泽《洪水》：第二幕的微型言语肖像", ne:"Fraser in The Flood — Act 2",
+    gz:"Бергер《洪水》，第一工作室 1915 年，瓦赫坦戈夫导、苏列尔日茨基续排。蜡筒散取第二幕不同场景台词，含第三场与 Бир 的谈话，录下人物由利己转入 душевность 的狂喜态。它不是整场戏的实况，而是为留声机重新拣选的言语肖像；读它时要把无对手、无观众、单筒约四分钟的载体条件放在前面。",
+    ge:"Berger's The Flood, First Studio, 1915, directed by Vakhtangov and continued by Sulerzhitsky. The cylinder gathers lines from different scenes of Act 2, including the third-scene conversation with Bir, and preserves the figure's turn from egoism into the ecstasy of dushevnost. It is not a whole scene caught live but a speech portrait reselected for the phonograph; no partner, no audience and about four minutes to a cylinder are part of the evidence.",
+    src:"《Театр》专文 · КИХР 集藏", lz:"俄语", le:"Russian", acc:["lib"], lvl:"cat", url:teatr, goz:"五角色专文", goe:"The five-role study"},
+   {id:"2-07", ring:{z:"1927 蜡筒 · 五角色之二", e:"1927 cylinders · Role 2 of 5"}, nz:"埃里克十四世：第一幕愤怒独白", ne:"Erik XIV — The Act 1 Outburst",
+    gz:"斯特林堡《埃里克十四世》，第一工作室 1921 年，瓦赫坦戈夫导。录下第一幕对情妇 Катрин 的愤怒独白；导火索是英女王伊丽莎白拒婚消息。开放学术再利用件已以强度图与嗓音频谱分析此段——蜡筒由此不只可凭印象谈「大师声音」，还可以把重音、强度与言语工具摊开来验。",
+    ge:"Strindberg's Erik XIV, First Studio, 1921, directed by Vakhtangov. The cylinder holds the Act 1 outburst to his mistress Katrin, set off by news that Elizabeth of England has refused the marriage. An open scholarly reuse analyses the passage through intensity graphs and vocal spectra: the cylinder need not be discussed only as an impression of a master's voice; stress, intensity and speech tools can be laid out and checked.",
+    src:"《Театр》专文 · CyberLeninka", lz:"俄语", le:"Russian", acc:["lib","free"], lvl:"cat", url:teatr, goz:"五角色专文", goe:"The five-role study",
+    url2:"https://cyberleninka.ru/article/n/rechevoy-instrumentariy-m-a-chehova-v-rabote-nad-rolyu-erika-xiv", go2z:"开放言语与频谱分析", go2e:"Open speech and spectrum study"},
+   {id:"2-08", ring:{z:"1927 蜡筒 · 五角色之三", e:"1927 cylinders · Role 3 of 5"}, nz:"哈姆雷特：赫库芭与「生存还是毁灭」", ne:"Hamlet — Hecuba and “To Be or Not to Be”",
+    gz:"第二莫艺 1924 年，Смышляев／Татаринов／Чебан 集体导演、契诃夫主持。蜡筒收第二幕第二场赫库芭独白片段与第三幕「生存还是毁灭」片段。舞台本糅合数种俄译，站内将来引台词前必须核舞台本，不得默认某一通行译本。专文说录音存其「轻、流畅的言语旋律」，停顿与静默一面却因留声机局限未被录下——听见的与载体吞掉的，要同时写明。",
+    ge:"The Second Moscow Art Theatre production of 1924, collectively directed by Smyshlyaev, Tatarinov and Cheban under Chekhov's leadership. The cylinder carries part of the Hecuba speech in Act 2, scene 2 and part of “To be or not to be” in Act 3. The stage text combined several Russian translations, so any future quotation here must be checked against that text rather than a standard translation. The study finds his light, flowing speech melody preserved, while pauses and silence were lost to the phonograph's limits — what is heard and what the carrier swallowed belong in the same record.",
+    src:"《Театр》专文 · КИХР 集藏", lz:"俄语", le:"Russian", acc:["lib"], lvl:"cat", url:teatr, goz:"五角色专文", goe:"The five-role study"},
+   {id:"2-09", ring:{z:"1927 蜡筒 · 五角色之四", e:"1927 cylinders · Role 4 of 5"}, nz:"阿勃列乌霍夫《彼得堡》：书房独白", ne:"Ableukhov in Petersburg — The Study Monologue",
+    gz:"别雷《彼得堡》，第二莫艺 1925 年，Бирман／Татаринов／Чебан 导演。录下书房中对老友莱登伯爵的独白，对方正劝其速退；与别雷剧本对校，可见契诃夫删简文本，却保留断句、感叹词与言语抽搐。此件与 2026 年 A32「语调姿势／心理姿势」新篇、柏林材料库中的别雷致契诃夫书信（1-27）三面互链：声音、理论与书信同看一个人。",
+    ge:"Bely's Petersburg, Second Moscow Art Theatre, 1925, directed by Birman, Tatarinov and Cheban. The cylinder holds the study monologue to his old friend Count Leiden, who is urging a swift resignation. Collated with Bely's play, Chekhov shortens the text but keeps its broken syntax, interjections and speech spasms. Read it with the 2026 study of intonational and Psychological Gesture at A32 and Bely's letters in the Berlin library at 1-27: voice, theory and correspondence looking at one man.",
+    src:"《Театр》专文 · КИХР 集藏", lz:"俄语", le:"Russian", acc:["lib"], lvl:"cat", url:teatr, goz:"五角色专文", goe:"The five-role study"},
+   {id:"2-10", ring:{z:"1927 蜡筒 · 五角色之五", e:"1927 cylinders · Role 5 of 5"}, nz:"穆罗姆斯基《诉讼》：他在俄国的最后一角", ne:"Muromsky in The Lawsuit — His Last Russian Role",
+    gz:"苏霍沃-科贝林《诉讼》，第二莫艺 1927 年，Сушкевич 导演。蜡筒收第一幕迎 Нелькин 的台词，以及第二幕在公爵办公室求止女儿诉讼的语无伦次独白：重复、打断、未竟句都在。它与录音同年，是五件中离舞台现场最近的一件，也把声音线停在他离开俄国之前的最后一角上。",
+    ge:"Sukhovo-Kobylin's The Lawsuit, Second Moscow Art Theatre, 1927, directed by Sushkevich. The cylinder carries the Act 1 welcome to Nelkin and the incoherent Act 2 monologue in the prince's office, pleading for his daughter's case to be stopped — repetitions, interruptions and unfinished sentences intact. Recorded in the production's own year, it is the closest of the five to the living stage, and leaves the line of his voice at his last role before leaving Russia.",
+    src:"《Театр》专文 · КИХР 集藏", lz:"俄语", le:"Russian", acc:["lib"], lvl:"cat", url:teatr, goz:"五角色专文", goe:"The five-role study"},
+   {id:"2-11", ring:{z:"接受史 · 双声并置", e:"Reception · Two hearings"}, nz:"1968 年首次公开试听：不能认识／绝对的真实", ne:"The First Public Hearing, 1968 — Rejection and Praise",
+    gz:"1968 年 4 月 12 日，中央艺术工作者之家首次公开试听部分录音。Ильинский 当场判它「完全不能让人认识米哈伊尔·亚历山德罗维奇」，并同判《餐馆里的那个人》；同场的 Журавлев 后来却说，听哈姆雷特与《洪水》片段是「绝对的真实」（《苏联广播与电视》1969 年第 2 期 32 页）。本站双引，不把蜡筒神化为「听见完整大师」：载体、记忆与在场经验之间的落差，本身就是这件档案的一部分。2014 年附盘第二部另收 Шилов 录 Ильинский、Яншин、Гиацинтова 在苏联首批契诃夫纪念晚会的发言。",
+    ge:"Part of the recordings was first heard in public at the Central House of Arts Workers on 12 April 1968. Ilyinsky judged on the spot that it made Mikhail Aleksandrovich wholly unrecognisable, passing the same verdict on The Man from the Restaurant; Zhuravlev, who was present, later called the Hamlet and Flood fragments absolute truth (Soviet Radio and Television, 1969, no. 2, p. 32). Both are quoted here. The cylinders are not presented as the complete master made audible: the distance among carrier, memory and presence is part of the archive. The 2014 disc's second part adds Shilov's recordings of Ilyinsky, Yanshin and Giatsintova at the first Soviet Chekhov memorial evenings.",
+    src:"《Театр》专文 · 《苏联广播与电视》1969 年第 2 期", lz:"俄语", le:"Russian", acc:["lib"], lvl:"cat", url:teatr, goz:"专文与接受史", goe:"Study and reception"},
+   {id:"2-12", ring:{z:"合法载体 · 索取路径", e:"Legal carrier · Request routes"}, nz:"《Театр》2014 年第 16 期附盘：未取回音频", ne:"The Teatr Disc of 2014 — No Audio Retrieved",
+    gz:"已知合法出版载体只有《Театр》2014 年第 16 期附盘《М. А. Чехов. Звуковое наследие》（Золотухин 编），大部角色片段与回忆录音首刊。本波以盘名、期刊号与馆名三组检索，未核到馆方／期刊官方流播或开放下载——写待查，不下「没有」。故本站无合法取回件，无时长实测与哈希；「约十分钟」仍是专文数，不冒充实测。路径两条，均未在本波执行：①向国立文学博物馆录音部按 Бернштейн 集藏、1927 演员录音与五角色申请筒号、数字化副本及公益站使用许可；②查俄国立图书馆、艺术图书馆与圣彼得堡戏剧图书馆的期刊附盘著录，取得后逐轨时长、SHA-256，并把表演者权利与修复／出版权利分开判。",
+    ge:"The only verified legal publication is the disc The Sound Legacy issued with Teatr no. 16 in 2014, edited by Zolotukhin and first publishing most of the role fragments and reminiscences. Three searches — disc title, journal issue and museum — verified no official museum or journal stream or open download; that is recorded as still to be checked, never as non-existence. No audio has been retrieved, so no measured duration or hash is claimed, and “about ten minutes” remains the study's figure. Two routes stand unexecuted: apply to the museum's sound department by collection, 1927 actors' series and five roles for numbers, digital copies and public-site permission; or locate the journal supplement in Russian library holdings, then measure every track, hash it, and judge performer's rights apart from restoration and publication rights.",
+    src:"《Театр》2014 年第 16 期 · 莫斯科国立文学博物馆", lz:"俄语", le:"Russian", acc:["lib","tbc"], lvl:"cat", url:teatr, goz:"附盘专文", goe:"The disc study"}
+  ]);
+
+  /* --- Training forms: Berlin library, newer geography, guided audio --- */
+  DATA.training.push(
+   {id:"1-27", ring:{z:"会议 · 开放研究材料库", e:"Conference · Open research library"}, nz:"2025 柏林国际契诃夫会议研究材料库", ne:"Berlin 2025 — The Conference Research Library",
+    gz:"Michael Chekhov Academy 会前研究页开放多语材料：契诃夫论斯坦尼 1928（俄／德／英）、《我们剧场中的爱：艺术还是职业？》、别雷致契诃夫书信德译（Козлова 刊）、Mala Powers 1992 年柏林首届国际会议讲座录像（33 年后重发）、Lisa Dalton 档案视频链、Lionel Walsh 想象力训练文。考纳斯十六课三语本出版方亦由此补实：Edition Immanente，柏林 2025，Andrees／Zhaman 编，附 Adomaitytė、Guobys、Brahe、Kasponyte 文（见 A29）。训练形态从一堂课扩到会议＋开放材料库＋历史录像。",
+    ge:"The Michael Chekhov Academy's pre-conference page opens multilingual material: Chekhov on Stanislavski in 1928 in Russian, German and English; Love in Our Theatre: Art or Profession?; Bely's letters to Chekhov in German translation; Mala Powers's lecture film from the first Berlin international conference of 1992, reissued thirty-three years later; Lisa Dalton archive-video links; and Lionel Walsh on imagination training. It also completes the Kaunas imprint: Edition Immanente, Berlin, 2025, edited by Andrees and Zhaman, with Adomaitytė, Guobys, Brahe and Kasponyte (see A29). Training here expands from a class to conference, open library and historical film.",
+    src:"Michael Chekhov Academy, Berlin", lz:"俄语／德语／英语", le:"Russian / German / English", acc:["free"], lvl:"cat",
+    url:"https://www.chekhovacademy.com/pre-conference-research-material", goz:"开放研究材料库", goe:"Open research library"},
+   {id:"1-28", ring:{z:"当代工作坊地理", e:"Workshop geography"}, nz:"2025 新点：阿姆斯特丹、孟买与奥罗维尔", ne:"Amsterdam, Mumbai and Auroville — Workshop Points of 2025",
+    gz:"阿姆斯特丹 2025 年 10 月 6—8 日，Natalie Yalon 与 Marjolein Baars 主持「合奏：棍、球与纱」，演员、乐手、偶戏与设计跨界；印度孟买 2025 年 11 月 10—16 日七天集训，由 FTII、MICHA 师训出身的 Shivam Parekh 主持，奥罗维尔 CRIPA 同年 2 月 13—16 日四天。南亚由此从印地语线索升为有名教师、成系列集训。费用易变，本站不写定数，以主办页为准。",
+    ge:"In Amsterdam, 6–8 October 2025, Natalie Yalon and Marjolein Baars led Ensemble Work: Sticks, Balls and Veils across acting, music, puppetry and design. In India, Shivam Parekh, trained at FTII and in MICHA teacher training, led seven days in Mumbai, 10–16 November 2025, after four days at CRIPA, Auroville, 13–16 February. South Asia thus rises from a Hindi-language lead to named teachers and a series of intensives. Fees change and are left to the organisers' pages.",
+    src:"Michael Chekhov Nederland · Mumbai Theatre Guide", lz:"英语", le:"English", acc:["paid"], lvl:"cat",
+    url:"https://michaelchekhov.nl/wp-content/uploads/2025/07/ensemble-work-sticks-balls-veils-ENG.pdf", goz:"阿姆斯特丹工作坊件", goe:"Amsterdam workshop",
+    url2:"https://www.mumbaitheatreguide.com/dramas/workshop/michael-chekhov-technique-workshop/5218/11102025/", go2z:"孟买七天集训", go2e:"Mumbai intensive"}
+  );
+
+  patch("2-03", {
+    nz:"音频引导练习与播客：《你的想象力电台》",
+    ne:"Your Imagination Radio, Audio Exercises and Podcast",
+    gz:"Michael Chekhov School《Your Imagination Radio》是 7.5 小时、30 程的音频课（Ragnar 主讲），逐程名表开放，含免费试听程；《Audio Exercises》3 小时；另有免费 Podcast Series（Joanna Merlin 等）与 8 小时视频 Studio Conversations。训练形态账由此齐：蜡筒、速记、讲座录音、视频课、音频引导练习、播客、动画、分步图、会议材料库。付费与期限以学校现行页为准。",
+    ge:"The Michael Chekhov School's Your Imagination Radio is a 7.5-hour audio course in thirty lessons taught by Ragnar, its lesson list open and a trial lesson free. Audio Exercises runs three hours; a free podcast series, Joanna Merlin among its voices, and eight hours of Studio Conversations on video stand beside them. The inventory of forms is now complete on this site: cylinders, shorthand, lecture recordings, video courses, audio-guided practice, podcast, animation, step diagrams and a conference library. Fees and access periods follow the school's current pages.",
+    acc:["free","paid"],
+    url:"https://studio.michaelchekhovschool.org/courses/imagination-radio",
+    goz:"《你的想象力电台》30 程", goe:"Imagination Radio, 30 lessons",
+    url2:"https://studio.michaelchekhovschool.org/",
+    go2z:"学校在线工作室", go2e:"The online studio"
+  });
+
+  var a29 = find("A29");
+  if (a29) {
+    a29.gz = "考纳斯课俄文转写加英、德译的三语本：Edition Immanente，柏林 2025，Andrees／Zhaman 编，附 Adomaitytė、Guobys、Brahe、Kasponyte 文，并收 1933 年氛围信与 Andrees 九主题。它是《巴黎手稿》佚失练习的实际补全——课中意象图与手稿平行，末图为圣杯／容器向观众辐射。书评开放可读；ISBN 未在本波坐实，不猜。会议材料库见 1-27。";
+    a29.ge = "The Kaunas lessons in Russian transcription with English and German translations: Edition Immanente, Berlin, 2025, edited by Andrees and Zhaman, with texts by Adomaitytė, Guobys, Brahe and Kasponyte, the 1933 letter on atmosphere and Andrees's nine themes. It is the practical completion of exercises lost from the Paris Manuscript, its images running parallel to the manuscript and ending with the chalice or vessel radiating to the audience. The review is open; the ISBN was not verified in this round and is not guessed. See the conference library at 1-27.";
+  }
+  var kaunas = find("3-12");
+  if (kaunas) {
+    kaunas.gz = "1932 年契诃夫在考纳斯授课的讲稿文献，俄文转写加英、德译：Edition Immanente，柏林 2025，Andrees／Zhaman 编，附 Adomaitytė、Guobys、Brahe、Kasponyte 文。它与《巴黎手稿》、里加学校同属 1932—1934 年波罗的海教学期；书评与材料库见 A29、1-27。ISBN 与获取细则以出版方现行页为准，本站不猜号。";
+    kaunas.ge = "The lessons Chekhov gave in Kaunas in 1932, in Russian transcription with English and German translations: Edition Immanente, Berlin, 2025, edited by Andrees and Zhaman, with Adomaitytė, Guobys, Brahe and Kasponyte. With the Paris Manuscript and the Riga school it belongs to the Baltic teaching years of 1932–1934; see A29 and 1-27. ISBN and terms of supply follow the publisher's current page and are not guessed here.";
+    kaunas.acc = ["paid"];
+  }
+
+  /* --- Archives at item level --- */
+  var rgali = find("5-08");
+  if (rgali) {
+    rgali.nz = "РГАЛИ 全宗 Ф.2316：153 个保管单位";
+    rgali.ne = "RGALI Fond F.2316 — 153 Units";
+    rgali.gz = "全宗号钉死：《РГАЛИ 指南》第 7 辑著录 Чехов М. А.，Ф.2316，153 个保管单位，1910 年代—1979 年，目录 3。第三波「档号未核到」就此销账；件号样本据引用者著录，仍待馆目复核。";
+    rgali.ge = "The fond is verified: the seventh RGALI guide records M. A. Chekhov, F.2316, 153 units, 1910s–1979, three inventories. The earlier missing number is closed; cited item numbers still await checking against the archive catalogue.";
+    rgali.acc = ["lib"];
+    rgali.clue.hz = "件号样本（据引文，待馆目复核）：Оп.2 Ед.хр.35，父亲亚历山大·契诃夫日记（1898 年 7 月—1913 年 1 月，题献子女 Коля、Тося、Миша；家族件入本人全宗，明标非本人手稿）；Оп.2 Ед.хр.71，1946 年前后莫斯科电影人就《伊凡雷帝》来信原件（ВОКС 简报刊本删去末两句客套，刊本与原件之差可作冷战接受史小卡）；Оп.2 Д.84，莫斯科戏剧季 1921—1927 学位论文引用件，内容待查。《Театр》专文五图署 РГАЛИ：弗雷泽 1915、埃里克 1921、哈姆雷特 1924、契诃夫画作、穆罗姆斯基 1927——图件在馆坐实，件号待查。未刊三组（论安东等中篇、1926—27 教学提纲 Birman 藏本、美国影评剪报）是否全在 Ф.2316 内，待目录 3 逐件对表，不预断。";
+    rgali.clue.he = "Cited items, to be checked against the catalogue: op. 2, unit 35, the diary of his father Alexander Chekhov, July 1898 to January 1913, dedicated to Kolya, Tosya and Misha — a family item in the actor's fond, plainly not his own manuscript; op. 2, unit 71, the original letter from Moscow film-makers about Ivan the Terrible, around 1946, whose VOKS bulletin text dropped the last two courtesies; op. 2, file 84, cited by a dissertation on Moscow theatre seasons of 1921–1927, contents still to be checked. Five Teatr illustrations are credited to RGALI — Fraser, Erik, Hamlet, a Chekhov drawing and Muromsky — the objects verified, their numbers pending. Whether the three unpublished groups all stand inside F.2316 awaits the three inventories item by item.";
+    rgali.clue.fz = "先由指南认明 Ф.2316，再进 РГАЛИ 目录 3 逐件对表：先核 Оп.2 的 35、71、84 与五图，再判未刊三组归属。引用者件号在馆目复核前只作线索。";
+    rgali.clue.fe = "Begin with F.2316 in the guide, then collate the three inventories: units 35, 71 and 84 and the five illustrations first, the unpublished groups after. Cited numbers remain leads until the catalogue confirms them.";
+    rgali.url = "http://guides.eastview.com/browse/gbfonds.html?page=5&bid=144&sort=number&direction=asc&enc=eng";
+    rgali.goz = "《РГАЛИ 指南》Ф.2316"; rgali.goe = "RGALI guide, F.2316";
+    rgali.url2 = "https://cyberleninka.ru/article/n/epistolyarnyy-dokumentalnyy-i-literaturnyy-zhanry-i-ih-vzaimoproniknovenie";
+    rgali.go2z = "父亲日记引文"; rgali.go2e = "The father's diary, cited";
+    delete rgali.note;
+  }
+
+  var bak = find("5-07");
+  if (bak) {
+    bak.gz = "馆方在线藏品「档案文件」集页明列 Михаил Чехов 文书；照片个人专藏、第二莫艺电影与《餐馆里的那个人》数字载体均已坐实。门户件页未被公开索引，逐件仍待活浏览器。";
+    bak.ge = "The museum's online archival-documents page names Mikhail Chekhov's papers; the personal photograph collection, MAT-2 film and digitised Man from the Restaurant are established. Portal item pages remain unindexed and need a live browser session.";
+    bak.clue.hz = "①档案文件集明列 Михаил Чехов 文书，与瓦赫坦戈夫、梅耶荷德、斯坦尼斯拉夫斯基等导演集并列叙述；②照片底片部个人专藏；③影音部逐项：唱片约 11,000、磁带录音约 16,000、电影约 200、视频约 2,000，第二莫艺活动电影材料摄有契诃夫，《餐馆里的那个人》胶片在藏且已转数字载体。";
+    bak.clue.he = "The archival-documents collection names Mikhail Chekhov's papers beside those of Vakhtangov, Meyerhold and Stanislavski; the photograph department holds his personal collection; and the sound and film department lists some 11,000 records, 16,000 tape recordings, 200 films and 2,000 videos, with Chekhov visible in MAT-2 motion-picture material and The Man from the Restaurant transferred to digital carriers.";
+    bak.clue.fz = "本波检索记录：site:collectiononline.gctm.ru 加 Чехов Михаил Александрович 为 0 命中——门户件页未被索引，不等于无件。队列更精确：活浏览器进门户以 Чехов М. А. 分部取照片个人专藏件数、档案手稿全宗、第二莫艺电影件号。";
+    bak.clue.fe = "This round's indexed search of the portal for Mikhail Aleksandrovich Chekhov returned no hits: unindexed item pages are not absent objects. The queue is precise — enter the portal in a live browser under Чехов М. А. for the photograph count, manuscript fond and MAT-2 film numbers.";
+    bak.url = "https://collectiononline.gctm.ru/en/entity/COLLECTIONS/11867564";
+    bak.goz = "馆方在线档案文件集"; bak.goe = "Online archival documents";
+    bak.url2 = "https://www.bakhrushinmuseum.ru/en/collection/video-audio-and-cinema-materials-department/";
+    bak.go2z = "影音电影部"; bak.go2e = "Film and sound department";
+  }
+
+  var col = find("5-09");
+  if (col) {
+    col.nz = "哥伦比亚 Bakhmeteff：契诃夫书信三处";
+    col.ne = "Columbia, Bakhmeteff — Chekhov Letters in Three Holdings";
+    col.gz = "多布任斯基之外再坐实两处：Горчаков 档的亲笔签名信与 Зензинов 档编目书信。纽约俄侨圈书信网由此成一卡；联合目录曾在此串人，本站只认馆方原箱单。";
+    col.ge = "Two further holdings beside Dobuzhinsky: a signed autograph letter in the Gorchakov papers and catalogued letters in the Zenzinov papers. New York's Russian émigré letter network becomes one card; the library's own box lists govern.";
+    col.clue.hz = "①多布任斯基档 29 盒／14.5 线性英尺，馆方展览页明列契诃夫来信，余部在立陶宛；第 1 盒编目书信、第 4—5 盒《米哈伊尔·契诃夫》文及工作室与 Ксения 来信见原箱单。②Николай Горчаков 档第 1 盒：契诃夫 1949 年 12 月 17 日于比弗利山致 Горчаков 亲笔签名信 1 封，带信封；同盒 Ольга Чехова 1951 年 9 月 25 日哥本哈根信是奥尔加·契诃娃，非遗孀 Ксения，勿混。③Владимир Зензинов 档第 1 盒编目书信含 Chekhov, Mikhail Aleksandrovich，封数日期待箱单细页。";
+    col.clue.he = "Dobuzhinsky: twenty-nine boxes, 14.5 linear feet, Chekhov letters named on the library exhibition page and the remainder in Lithuania. Nikolai Gorchakov, box 1: Chekhov's signed autograph letter from Beverly Hills, 17 December 1949, with envelope; Olga Chekhova's Copenhagen letter of 25 September 1951 in the same box is not the widow Ksenia. Vladimir Zenzinov, box 1: catalogued correspondence including Mikhail Aleksandrovich Chekhov, count and dates awaiting the detailed list.";
+    col.clue.fz = "先读三份馆方箱单与展览页认明盒号，再预约到馆。污染注：SNAC 曾把多布任斯基档书信误系于米哈伊尔·巴甫洛维奇（1865—1936），馆方原箱单明载亚历山德罗维奇——检索时勿随联合目录走错人。";
+    col.clue.fe = "Read the three box lists and exhibition page before arranging a visit. SNAC once attached the Dobuzhinsky letters to Mikhail Pavlovich (1865–1936); the box list itself names Aleksandrovich. Do not follow the union catalogue to the wrong man.";
+    col.url2 = "http://www.columbia.edu/cu/libraries/inside/projects/findingaids/scans/pdfs/ldpd_bak_4077560.pdf";
+    col.go2z = "Горчаков 档箱单"; col.go2e = "Gorchakov box list";
+    col.more = [
+      {u:"http://www.columbia.edu/cu/libraries/inside/projects/findingaids/scans/pdfs/ldpd_bak_4078275.pdf", z:"Зензинов 档箱单", e:"Zenzinov box list"},
+      {u:"https://online-exhibitions.library.columbia.edu/exhibits/show/diaghilev/case3", z:"馆方展览页", e:"Library exhibition"}
+    ];
+  }
+
+  var windsor = find("5-01");
+  if (windsor) {
+    windsor.gz = "全球契诃夫一手教学档案中最大的开放数字藏：du Prey 逐字速记的约 3,600 页，馆方明载为 2003 年初捐入的「四份复写本之一」，2020 年 12 月 12 日与 MICHA 联合上线（谱系见 1-19）。如今下到件级结构：每件有标识符与载体著录，如 1936 年 12 月 16 日晚课（契诃夫、Alan、Beatrice Straight 备下学期练习）Identifier 2003-013/121，7 页，复写本 21.5×28cm，名／作索引含《李尔王》《金马》。课系可逐系读：1935 年 3 月纽约三课→1936 年 4—6 月「致教师课」I—XVII→1936 年 10 月 5 日工作室开学→Boner 戏剧史讲座→1939 年 1 月 16 日里奇菲尔德开幕→1941 年职业演员十四课→1942 年讲座。检索层有名称／作品索引、概念标签与 du Prey 原序时间系。衍生件 MICHA「契诃夫社群演档案」38 部短片、22 国，2020 年首发 5 部、余 33 部 2021 年逐月推出，逐片清单待查。";
+    windsor.ge = "The largest open digital collection of Chekhov's primary teaching archive: some 3,600 pages in du Prey's shorthand, stated by the library to be one of four carbon copies and opened with MICHA on 12 December 2020 (see 1-19). It can now be read at item level: the evening class of 16 December 1936, for example, is Identifier 2003-013/121, seven carbon-copy pages, 21.5 by 28 cm, indexed to King Lear and The Golden Steed. The teaching series run from three New York lessons in March 1935 through Lessons to Teachers I–XVII, the studio opening, Boner's theatre-history lectures, Ridgefield in 1939 and the fourteen professional classes of 1941 to the 1942 lectures. Name and work indexes, concept tags and du Prey's own order form the search layer. MICHA's archive-performance films — thirty-eight shorts from twenty-two countries — extend it; the film-by-film list is still to be checked.";
+    windsor.url = "https://collections.uwindsor.ca/chekhov/guide";
+    windsor.goz = "典藏指南与课系"; windsor.goe = "Collection guide and series";
+    windsor.url2 = "https://collections.uwindsor.ca/chekhov/item/651";
+    windsor.go2z = "件样本 2003-013/121"; windsor.go2e = "Item 2003-013/121";
+  }
+
+  var nypl4 = find("5-02");
+  if (nypl4 && nypl4.clue) {
+    nypl4.clue.hz += " 本波补件：馆方摘要另列「1926 年契诃夫文《演员之路》」——与《Путь актера》1928 年出版并置，或为成稿年／英译稿著录；未见件面，本站写「馆方著录 1926，出版 1928，关系待件面核」，不改出版年。源材料 1977 年登记版权。同馆线索两条，目录级、件号待查：Michael Chekhov Society「心理姿势讨论」录像、Beatrice Straight papers 1922—1987。";
+    nypl4.clue.he += " This round adds the library summary's 1926 Chekhov essay The Path of the Actor, set against the book's 1928 publication: perhaps a writing date or an English typescript, but the object has not been seen, so the relation awaits the item and the publication year stands. The source material was copyrighted in 1977. Two catalogue-level leads in the same library await numbers: a Michael Chekhov Society Psychological Gesture discussion recording and the Beatrice Straight papers, 1922–1987.";
+  }
+
+  var devon4 = find("5-03");
+  if (devon4 && devon4.clue) {
+    devon4.clue.hz += " 来历补实：达廷顿档案与 du Prey 捐档合流，后自达廷顿迁埃克塞特 Devon 记录办公室；埃克塞特大学 2011 年 4 月 9 日「契诃夫与达廷顿档案」研讨会即为迁馆通告。S7/1/4 尤尔·伯连纳 1978 年访谈带 2021 年经大英图书馆 Unlocking Our Sound Heritage 数字化，大英馆数字副本号 UBC/077/，尾号在馆页截断、待补全。";
+    devon4.clue.he += " Provenance is now documented: the Dartington archive and du Prey gift joined and later moved from Dartington to the Devon Record Office in Exeter, announced by the University of Exeter's Chekhov and Dartington Archive symposium on 9 April 2011. The 1978 Yul Brynner tape S7/1/4 was digitised in 2021 under Unlocking Our Sound Heritage; its British Library number begins UBC/077/, the ending truncated on the catalogue page and still to be completed.";
+    devon4.more = [
+      {u:"https://www.exeter.ac.uk/events/details/index.php?event=4175", z:"2011 迁馆研讨会", e:"2011 move symposium"},
+      {u:"https://devon-cat.swheritage.org.uk/records/MC/S7/1/4", z:"S7/1/4 伯连纳访谈带", e:"S7/1/4 Brynner tape"}
+    ];
+  }
+
+  var boner4 = find("5-06");
+  if (boner4 && boner4.clue) {
+    boner4.clue.hz += " eMuseum 件名表（契诃夫相关）：《Michael Tschechow, Paris 1931, Théâtre de l'Avenue》黑白照裱卡；《Unterricht für den professionellen Schauspieler》1941 打字稿；《Über Michael Tschechows Meisterschaft》1931—1938；Michael Chekov 1（1931—1935）／Chekhof 2（1931—1938，馆目拼写照录）；《Texte von Michael Tschechow》《Über Michael Tschechow》《Hommage an Michael Tschechow》均 1928—1995；《Schauspielkunst; Theater Vorträge》1938—1955。日期冲突：沙特尔之行照 ZHdK 刊文作 1931，eMuseum 件页作 1932（17×12.5cm，两种规格）——两说并记，不择一。Byckling 2023 年所刊契诃夫夫妇致 Boner 家 1931—1935 书信，Boner 赠 Byckling、私藏赫尔辛基，与 ZHdK 是两处藏，见 A37。";
+    boner4.clue.he += " The eMuseum titles include the mounted Paris 1931 Théâtre de l'Avenue photograph; the 1941 Unterricht für den professionellen Schauspieler typescript; Über Michael Tschechows Meisterschaft, 1931–1938; Michael Chekov 1 and Chekhof 2 in the catalogue's own spellings; Texte von, Über and Hommage an Michael Tschechow, each 1928–1995; and Schauspielkunst; Theater Vorträge, 1938–1955. The Chartres photograph is dated 1931 in the ZHdK article and 1932 in eMuseum — both kept. The Chekhovs' 1931–1935 letters to the Boner family, published by Byckling in 2023, are a separate Helsinki holding; see A37.";
+    boner4.clue.fz = "先读 ZHdK 刊文认明来历与产出，再回 eMuseum／MIZ 馆目以件名取稳定链；本波报告链含会话号，本站不装易死链接。件级盒号与开放状态未得前不臆造。";
+    boner4.clue.fe = "Read the ZHdK article for provenance, then return to eMuseum and MIZ by item title for stable links; this round's report link carried a session number and is not installed as a dying address. Box numbers and access status are not invented.";
+    boner4.url2 = "https://researchportal.helsinki.fi/en/publications/iz-pisem-mikhaila-i-ksenii-chekhovykh-zhorzhet-georgu-alise-i-ann/";
+    boner4.go2z = "赫尔辛基书信刊著录"; boner4.go2e = "Helsinki letters record";
+  }
+
+  var riga = find("5-04");
+  if (riga) {
+    riga.nz = "里加：学校传承名、书信与四厚夹";
+    riga.ne = "Riga — The Named School, Letters and Four Folders";
+    riga.gz = "拉语学位研究把学校坐实到人：主持、助手、教师、接课者与直接学生都有名姓；四厚夹本身仍未定位，队列已经收窄。";
+    riga.ge = "Latvian scholarship now names the school's people — head, assistants, teachers, successor and direct pupils. The four folders remain unlocated, with a narrower queue.";
+    riga.clue.hz = "1932 年秋拉脱维亚演员工会戏剧学校在国立音乐学院开办，工会理事会请契诃夫主持；助手 Viktors Gromovs、Jānis Zariņš、Jānis Šāberts，教师含 K. Veics、F. Ertneris、E. Smiļģis。1934 年契诃夫与 Gromovs 离开后 Zariņš 接其课程；Kārlis 与 Irīna Liepas 为直接学生，后在里加少年宫教表演。1932—34 里加、考纳斯教学与德文《巴黎手稿》同期。国家图书馆另藏致 Bērziņš／Kārkliņš 信；「四厚夹」讲座记录藏处本波拉／英／俄三语检索仍未核到。";
+    riga.clue.he = "The Latvian Actors' Union theatre school opened at the State Conservatory in autumn 1932, its council inviting Chekhov to lead it. Viktors Gromovs, Jānis Zariņš and Jānis Šāberts assisted; K. Veics, F. Ertneris and E. Smiļģis were among the teachers. When Chekhov and Gromovs left in 1934, Zariņš took over the course; Kārlis and Irīna Liepas were direct pupils and later taught acting at the Riga Pioneers' Palace. Riga, Kaunas and the German Paris Manuscript belong to the same 1932–1934 years. The National Library holds letters to Bērziņš and Kārkliņš; the four lecture folders remain unlocated after searches in Latvian, English and Russian.";
+    riga.clue.wz = "学校在里加国立音乐学院；书信在拉脱维亚国家图书馆手稿部；四夹藏处待查。";
+    riga.clue.we = "The school at Riga's State Conservatory; letters in the National Library manuscripts department; the folders' holding place still to be found.";
+    riga.clue.fz = "队列收窄为国家图书馆手稿部、戏剧博物馆、Zariņš／Liepas 个人档，以 Čehovs／Gromovs／Zariņš 查。书信按逐封首刊史分层，未清者目录层；四夹见到实物再下结论。";
+    riga.clue.fe = "The queue is the National Library manuscripts department, the theatre museum, and the Zariņš and Liepas papers, under Čehovs, Gromovs and Zariņš. Letters are layered by first publication; the folders await the object itself.";
+    riga.url = "https://dom.lndb.lv/data/obj/file/31739080.pdf?attach=true";
+    riga.goz = "拉语学位研究"; riga.goe = "Latvian dissertation study";
+    riga.url2 = "https://www.critical-stages.org/31/the-paris-manuscript-the-early-draft-rediscovered/";
+    riga.go2z = "同期《巴黎手稿》"; riga.go2e = "The contemporary Paris Manuscript";
+  }
+
+  /* --- Chinese line: institution, books, classroom --- */
+  var c01 = find("C-01");
+  if (c01) {
+    c01.gz += " 本波补第二载体：此文除期刊外，收入陈明正《表演教学与训练研究》Part Two「麦克尔·契诃夫与方法派研究」，与范益松《关于方法派表演》并置；该书版次年、出版社与页码待查，2008 年刊目页码仍待回原刊。";
+    c01.ge += " A second carrier is now recorded: Chen Mingzheng's Studies in Acting Teaching and Training, Part Two, where the essay stands beside Fan's study of Method acting. That book's edition, publisher and pages, and the 2008 journal pages, still await the originals.";
+  }
+
+  insertAfter(DATA.china, "C-06", [
+   {id:"C-14", ring:{z:"2018 · 四册闭环", e:"2018 · The four-volume loop"}, nz:"上戏四册工程：教程、论文集、访谈录与手册", ne:"The Shanghai Four Volumes — Course, Papers, Interviews, Handbook",
+    gz:"何雁主编「二十世纪戏剧大师表演方法系列丛书」（中国戏剧出版社，2018 年 11 月）契诃夫分册至少四：①《「迈克尔·契诃夫方法」演员手册》（C-06）；②《迈克尔·契诃夫方法训练教程》，佩蒂特及另外三位训练专家在上戏授课记录，2015 年国际表演实验教学工作室与纽约工作室合作引进的课堂实录；③《迈克尔·契诃夫方法论文集》，二十余位研究者对训练课程的观察论文，目录可见《「心理—肢体」表演训练的教与学——大师班综述》《论创造性想象力的身体——心理训练》《能量的身体，想象的中心》及肖英戏曲比较文（同济馆藏 J812.2-53/H281）；④《迈克尔·契诃夫方法训练访谈录》，全国院校教师、硕博与实践者大师班感想。判断：2015 大师班不是一次活动，是「授课—观察—访谈—手册」四册闭环，中文接受史的制度核心。各册 ISBN 与目录全表待逐册回馆目。",
+    ge:"He Yan's Twentieth-Century Theatre Masters series (China Theatre Press, November 2018) holds at least four Chekhov volumes: the handbook at C-06; the training course, recording Petit and three further specialists teaching in Shanghai; papers by more than twenty researchers observing the course, including studies of psycho-physical teaching, creative imagination, the energetic body and Xiao Ying's xiqu comparison (Tongji J812.2-53/H281); and interviews with teachers, graduate students and practitioners from across China. The 2015 masterclass was therefore not one event but a loop of teaching, observation, interviews and handbook — the institutional core of the Chinese reception. ISBNs and full contents await volume-by-volume catalogue work.",
+    src:"中国戏剧出版社 · 上海戏剧学院", lz:"中文", le:"Chinese", acc:["paid","lib"], lvl:"cat",
+    url:"https://book.douban.com/subject/30401749/", goz:"书目页（馆目逐册在队列）", goe:"Book record · catalogues queued"}
+  ]);
+
+  insertAfter(DATA.china, "C-10", [
+   {id:"C-17", ring:{z:"2019 · 香港首件", e:"2019 · Hong Kong"}, nz:"前进进戏剧工作坊：三课进《泳池（没有水）》", ne:"On and On Theatre Workshop — Three Lessons inside Ravenhill",
+    gz:"「表演探索计划 2019」中，形体导师梁菲倚以三课授契诃夫：第一节四种动作质感 Moulding／Floating／Flying／Radiating，逐项扣 Mark Ravenhill《泳池（没有水）》情境；第二节 Falling 与 Balancing 等。八位演员两周排演，排练记录开放，并链 Lisa Dalton「三姊妹的感觉」文。港式课堂保留英文原词，与大陆「心理姿势」、台湾「心理動作」成三地对照第三格。",
+    ge:"In the 2019 Acting Exploration Project, movement teacher Leung Fei-yi taught Chekhov in three lessons: first the four qualities Moulding, Floating, Flying and Radiating, each tied to Mark Ravenhill's Pool (No Water); then Falling, Balancing and more. Eight actors rehearsed for two weeks, the process record is open, and Lisa Dalton's writing on the Three Sisters feelings is linked. Hong Kong retains the English terms, the third cell beside 心理姿势 and 心理動作.",
+    src:"前进进戏剧工作坊 On and On Theatre Workshop", lz:"中文／英语", le:"Chinese / English", acc:["free"], lvl:"cat",
+    url:"https://www.onandon.org.hk/517766758046/2019", goz:"2019 排练与课堂记录", goe:"2019 rehearsal record"},
+   {id:"C-15", ring:{z:"2020—2024 · 跨国网", e:"2020–2024 · One network"}, nz:"Suzana Nikolić 在沪：上戏教授与 MCE", ne:"Suzana Nikolić in Shanghai — Academy and MCE",
+    gz:"上戏官网 2020 年论坛著录「苏珊娜·妮寇莱克（上海戏剧学院教授、迈克尔·契诃夫方法专家）」；2024 年 9 月 28 日 ACT 上海当代戏剧节「迈克尔·契诃夫表演方法与当今的实践」，MCE 联合创始人 Suzana Nikolić 与上海话剧艺术中心导演李梦泽、演员杨景然对谈欧洲与中国的研究实践，中文讨论加英文传译。译名妮寇莱克／尼克里奇／尼可里奇三见，本站统一 Suzana Nikolić 并注异译。她同时在 MICHA×MCE 师资与欧洲模块中（1-03、1-11）——中国线与欧洲线是同一张网。",
+    ge:"The Shanghai Theatre Academy listed Suzana Nikolić in 2020 as its professor and Michael Chekhov method specialist. On 28 September 2024, at ACT Shanghai, the MCE co-founder discussed European and Chinese research and practice with director Li Mengze and actor Yang Jingran, in Chinese with English interpretation. Three Chinese transliterations circulate; this site standardises on Suzana Nikolić and records the variants. The same teacher stands in MICHA–MCE training and the European modules at 1-03 and 1-11: China and Europe are one network.",
+    src:"上海戏剧学院 · ACT 上海当代戏剧节", lz:"中文／英语", le:"Chinese / English", acc:["free"], lvl:"cat",
+    url:"https://www.sta.edu.cn/6d/d9/c1579a93657/page.htm", goz:"上戏 2020 论坛著录", goe:"Shanghai Academy, 2020",
+    url2:"https://m.thepaper.cn/newsDetail_forward_28783334", go2z:"2024 ACT 对谈", go2e:"ACT Shanghai dialogue, 2024"}
+  ]);
+
+  var c09 = find("C-09");
+  if (c09) {
+    c09.gz += " 版本差再钉：文案自述 1953 英版系、「早于《表演的技术》」，须与底本史并读——1942 稿→1953 简写英版→1991《On the Technique of Acting》修订本（2018 李浩译底本）；文案的「早」指出版，不指成稿，本站版本图照底本史，不照文案。黄佐临等名册句仍在文案中，待证格不变；ISBN 本波仍未坐实，不写号。";
+    c09.ge += " The version map is corrected against the blurb: the 1942 manuscript came first, then the shortened English book of 1953, then the revised On the Technique of Acting of 1991 behind Li Hao's 2018 translation. Earlier in the blurb means earlier publication, not earlier writing. Huang Zuolin remains unproven and the ISBN remains unwritten until verified.";
+  }
+
+  insertAfter(DATA.china, "C-09", [
+   {id:"C-16", ring:{z:"2022 · 心身阐释层", e:"2022 · Psycho-physical study"}, nz:"《超越斯坦尼斯拉夫斯基：心身一体的演员训练法》", ne:"Bella Merlin — Beyond Stanislavsky in Chinese (2022)",
+    gz:"贝拉·莫琳（Bella Merlin）著、李梦泽译，上海书店出版社 2022 年。前半理解迈克尔·契诃夫与斯坦尼本人的技巧及莫斯科受训，后半回英国实施。中文书架由此成三层：原著（2018《表演的技术》、2019 台版、2021《致演员》）＋手册教程（2018 四册）＋心身训练阐释（2022）。译者李梦泽又见 2024 年 Nikolić 对谈（C-15）。ISBN 待馆目，本站不猜号。",
+    ge:"Bella Merlin, translated by Li Mengze, Shanghai Bookstore Publishing House, 2022. The first half understands Chekhov's and Stanislavski's own techniques and training in Moscow; the second carries the work back into British practice. The Chinese shelf now has three layers: source texts, the 2018 handbook and course volumes, and this psycho-physical study. Li Mengze also appears in the 2024 Nikolić dialogue at C-15. The ISBN awaits a library record.",
+    src:"上海书店出版社", lz:"中文", le:"Chinese", acc:["paid","lib"], lvl:"cat",
+    note:{z:"目录层 · ISBN 待馆目", e:"Catalogue · ISBN to come"}}
+  ]);
+
+  insertAfter(DATA.china, "C-12", [
+   {id:"C-18", ring:{z:"2023—2025 · 学位与课堂", e:"2023–2025 · Theses and classrooms"}, nz:"氛围学位论文、形体训练与昆山杜克工作坊", ne:"Atmosphere, Body Training and Duke Kunshan",
+    gz:"①裴泽辉（上戏 21 戏剧影视表演 MFA，导师杨佳，2024 年 5 月 30 日答辩）《迈克尔·契诃夫表演方法「氛围说」对角色塑造的启发——以毕业大戏〈通往山巅的十字路口〉为例》，校方公示，答辩委员含范益松；中文学位层由心理姿势／想象力扩到氛围。②王琰 2023 年《现代戏剧演员形体有机训练方法探索》（安徽省高校人文社科重点项目 SK2021A1066）设「想象的中心／心理姿势」节，期刊层级与核心层分开标。③昆山杜克大学 2025 年 9 月 7 日中文戏剧夜表演工作坊，朱文玥授四种动作质感 Flying 气／Flowing 水／Molding 土／Radiating 火，学生即兴——通识大学层实证。",
+    ge:"Pei Zehui's Shanghai MFA thesis, defended on 30 May 2024 under Yang Jia and before a committee including Fan Yisong, takes Chekhov's atmosphere into character-building through a graduation production; the Chinese degree layer expands beyond gesture and imagination. Wang Yan's 2023 study of organic body training, under Anhui project SK2021A1066, gives the imaginary centre and Psychological Gesture their own section, its journal tier labelled apart from the core. At Duke Kunshan on 7 September 2025, Zhu Wenyue taught Flying as air, Flowing as water, Molding as earth and Radiating as fire, with student improvisation — evidence at the liberal-arts university level.",
+    src:"上海戏剧学院研究生院 · Duke Kunshan University", lz:"中文／英语", le:"Chinese / English", acc:["free","lib"], lvl:"cat",
+    url:"https://yjs.sta.edu.cn/b6/3a/c782a112186/page.htm", goz:"上戏答辩公示", goe:"Shanghai defence notice",
+    url2:"https://sites.duke.edu/dkuhumanities/event-report-on-the-2nd-chinese-theater-night-workshop-1-acting/", go2z:"昆山杜克工作坊记录", go2e:"Duke Kunshan workshop"}
+  ]);
+
+  /* --- Research library A32-A37 --- */
+  DATA.writings.push(
+   {id:"A32", ring:{z:"学术研究库 · 2026 俄语新篇", e:"Research library · Russian, 2026"}, nz:"Eliseeva：别雷语调姿势与契诃夫心理姿势", ne:"Eliseeva — Bely's Intonational Gesture and Chekhov's Psychological Gesture (2026)",
+    gz:"Полина Елисеева（GITIS）《语调姿势在言语姿势谱中：安德烈·别雷与迈克尔·契诃夫》，《Артикульт》2026 年第 1 期（61）106—115 页，DOI 10.28995/2227-6165-2026-1-106-115（2025 年 12 月 16 日收稿、2026 年 3 月 31 日刊）。首次系统对置别雷「语调姿势」与契诃夫心理姿势：二者皆为语调—声音、意义与姿势意象，保留交际向量而物化于作品，并接具身认知与意念运动。与阿勃列乌霍夫蜡筒 2-09、别雷书信 1-27 三件互链。",
+    ge:"Polina Eliseeva of GITIS, Articult 61, no. 1 (2026), pp. 106–115, DOI 10.28995/2227-6165-2026-1-106-115. The first systematic pairing of Bely's intonational gesture with Chekhov's Psychological Gesture: both are intonation and sound, meaning and gestural image, retaining a communicative vector while becoming material in the work, and both are carried toward embodied cognition and ideomotor action. Read with the Ableukhov cylinder at 2-09 and Bely's letters at 1-27.",
+    src:"《Артикульт》61（2026）", lz:"俄语", le:"Russian", acc:["free"], lvl:"cat",
+    url:"https://articult.rsuh.ru/articult-61-1-2026/articult-61-1-2026-summary.php", goz:"期刊本期与摘要", goe:"Journal issue and summary"},
+   {id:"A33", ring:{z:"学术研究库 · 线索级", e:"Research library · Lead"}, nz:"《契诃夫演员心理技术中的言语姿势》学位论文", ne:"Speech Gesture in Chekhov's Psycho-Technique — Dissertation Lead",
+    gz:"《Речевой жест в актерской психотехнике М. А. Чехова》：材料含 РГБ 手稿部 Тарабукин 未刊作、海报、剧评、书信、角色照、音频遗产（即 2014 附盘）与 1990 年代「氛围／心理姿势」研讨录像。作者、年、校本波摘要页未坐实——线索级，正式引用前回 РГБ 学位目录，不凭聚合页补名。",
+    ge:"A dissertation on speech gesture in Chekhov's psycho-technique, using Tarabukin's unpublished work in the Russian State Library manuscripts department, posters, reviews, letters, role photographs, the audio legacy of the 2014 disc and 1990s seminar recordings on atmosphere and Psychological Gesture. Author, year and institution were not verified from the summary page; this remains a lead until the RSL dissertation catalogue is checked.",
+    src:"DisserCat 摘要页 · РГБ 学位目录待核", lz:"俄语", le:"Russian", acc:["tbc"], lvl:"cat",
+    url:"https://www.dissercat.com/content/rechevoi-zhest-v-akterskoi-psikhotekhnike-ma-chekhova", goz:"摘要线索", goe:"Dissertation lead"},
+   {id:"A34", ring:{z:"学术研究库 · 书信与来源", e:"Research library · Letters and sources"}, nz:"Andrees 2024：致 Gromov 七封信与施泰纳戏剧课程", ne:"Andrees — Seven Letters to Gromov on Steiner's Dramatic Course (2024)",
+    gz:"Joerg Andrees《迈克尔·契诃夫与鲁道夫·施泰纳「戏剧课程」——据致 Viktor Gromov 书信》：1924 年施泰纳课程，1925 年 8 月契诃夫确认收到，1926 年自德国致 Gromov 七封信述课程，并请保存作未来表演课首译。论心理姿势与优律司美／言语造型的平行发展。Gromov 即里加助手 В. А. Громов／Viktors Gromovs，与 5-04 同人互链。",
+    ge:"Joerg Andrees on Chekhov and Rudolf Steiner's Dramatic Course through the letters to Viktor Gromov: the course of 1924, Chekhov's acknowledgement in August 1925, and seven letters from Germany in 1926 describing it and asking that it be kept as a first translation for future acting classes. The Psychological Gesture is set in parallel development with eurythmy and speech formation. Gromov is the Riga assistant Viktors Gromovs at 5-04.",
+    src:"Michael Chekhov Academy", lz:"英语", le:"English", acc:["free"], lvl:"full",
+    url:"http://neu.chekhovacademy.com/site/assets/files/1971/joerg_andrees_michael_chekhovs_letters_to_gromov_on_the_dramatic_course_by_r_steiner_en.pdf", goz:"在线读全文", goe:"Read the full text"},
+   {id:"A35", ring:{z:"学术研究库 · 歌唱演员", e:"Research library · Singing actor"}, nz:"Yokers 2025：契诃夫方法 × Body Mapping", ne:"Yokers — Chekhov and Body Mapping for Singing Actors (2025)",
+    gz:"Olivia Yokers，UNLV 音乐艺术博士（2025 年 5 月）：跨门槛、原型姿势、动作质感进入声乐工作室与歌剧工作坊，目标在表达自由、技术效率与防伤。承 A05 Bennett 2013 年歌唱线，把方法从迁移论证推进到博士项目与工作室程序。",
+    ge:"Olivia Yokers's UNLV Doctor of Musical Arts project, May 2025: threshold, archetypal gesture and movement qualities enter the voice studio and opera workshop in the service of expressive freedom, technical efficiency and injury prevention. It carries Bennett's 2013 singing line at A05 from adaptation into a doctoral studio procedure.",
+    src:"University of Nevada, Las Vegas", lz:"英语", le:"English", acc:["free"], lvl:"full",
+    url:"https://oasis.library.unlv.edu/cgi/viewcontent.cgi?article=6360&context=thesesdissertations", goz:"在线读全文", goe:"Read the full text"},
+   {id:"A36", ring:{z:"学术研究库 · 区域近期层", e:"Research library · Recent regional"}, nz:"罗马尼亚与泰国近期两篇（分层标）", ne:"Romania and Thailand — Two Recent Articles",
+    gz:"①Antonella Cornici 2024 年《迈克尔·契诃夫体系与演员》，Review of Artistic Education 27:181—187，DOI 10.35218/rae-2024-0022；图为 Natalie Yalon 2022 年南锡 Erasmus 工作坊。文内卒地作 Santa Monica，与通行 Beverly Hills 异——本站不沿用、标冲突。②Suhansa Jarurattana 2025 年泰国期刊文，以 Stella Adler 与契诃夫心理姿势演《海达·高布乐》心理健康人物，Journal of Siam Communication Arts Review 24(2):67—83。期刊层级与核心层分开。",
+    ge:"Antonella Cornici, Review of Artistic Education 27 (2024), pp. 181–187, DOI 10.35218/rae-2024-0022, illustrated from Natalie Yalon's 2022 Nancy Erasmus workshop; its Santa Monica death place conflicts with the usual Beverly Hills and is not adopted here. Suhansa Jarurattana's 2025 Thai article brings Stella Adler and the Psychological Gesture to mental-health characterisation in Hedda Gabler, Journal of Siam Communication Arts Review 24(2):67–83. Journal tier is kept apart from the core.",
+    src:"Review of Artistic Education · Journal of Siam Communication Arts Review", lz:"英语／泰语", le:"English / Thai", acc:["free"], lvl:"cat",
+    url:"https://so05.tci-thaijo.org/index.php/commartsreviewsiamu/article/view/281323", goz:"泰国期刊原文页", goe:"Thai journal article"},
+   {id:"A37", ring:{z:"学术研究库 · 书信刊", e:"Research library · Letters"}, nz:"Byckling 2023：契诃夫夫妇致 Boner 家书信", ne:"Byckling — The Chekhovs' Letters to the Boner Family, 1931–1935",
+    gz:"契诃夫夫妇致 Georgette、Georg、Alise 与 Anna Boner 的 1931—1935 年书信，《Мнемозина》第 8 辑（莫斯科国立艺术学研究所）。信自巴黎、里加、考纳斯、意大利与美国；Boner 赠 Byckling、私藏赫尔辛基，与 ZHdK 遗产是两处藏（见 5-06）。目录层，不复制书信正文。",
+    ge:"The Chekhovs' letters to Georgette, Georg, Alise and Anna Boner, 1931–1935, in Mnemosina 8 from the State Institute for Art Studies, Moscow. Written from Paris, Riga, Kaunas, Italy and America, given by Boner to Byckling and privately held in Helsinki — a separate holding from the ZHdK estate at 5-06. Catalogue layer; no letter text is copied.",
+    src:"《Мнемозина》8 · University of Helsinki", lz:"俄语", le:"Russian", acc:["lib"], lvl:"cat",
+    url:"https://researchportal.helsinki.fi/en/publications/iz-pisem-mikhaila-i-ksenii-chekhovykh-zhorzhet-georgu-alise-i-ann/", goz:"赫尔辛基大学著录", goe:"University of Helsinki record"}
+  );
+
+  var chinaOrder = ["C-01","C-02","C-03","C-04","C-05","C-06","C-14","C-07","C-08","C-10","C-17","C-15","C-09","C-16","C-11","C-12","C-18","C-13"];
+  DATA.china.sort(function (a, b) { return chinaOrder.indexOf(a.id) - chinaOrder.indexOf(b.id); });
+
+  METHOD[0].items.push("2-09", "A32", "A34");
+  METHOD[1].items.push("C-18");
+  METHOD[3].items.push("1-27", "C-17");
+  METHOD[5].items.push("A35", "C-14");
+})();
+
 /* ---------- Rendering ---------- */
 function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
 function byId(id) {
@@ -1196,7 +1547,7 @@ function cardHTML(it) {
   else { h += '<span class="badge b-cat"><span class="zh">目录链接</span><span class="en">Catalogue link</span></span>'; }
   h += '</div>';
   if (it.cover) { h += '<figure class="cover"><img src="' + it.cover + '" alt="' + esc(it.ne) + '" loading="lazy" /><figcaption><span class="zh">' + esc(it.coverz || '') + '</span><span class="en">' + esc(it.covere || '') + '</span></figcaption></figure>'; }
-  if (it.url) { h += '<div class="links"><a class="go" href="' + it.url + '" target="_blank" rel="noopener"><span class="zh">' + (it.goz || '直达来源') + '</span><span class="en">' + (it.goe || 'Go to the source') + '</span> \u2192</a>'; if (it.url2) { h += '<a class="go alt" href="' + it.url2 + '" target="_blank" rel="noopener"><span class="zh">' + (it.go2z || '第二出处') + '</span><span class="en">' + (it.go2e || 'Second source') + '</span> \u2192</a>'; } h += '</div>'; }
+  if (it.url) { h += '<div class="links"><a class="go" href="' + it.url + '" target="_blank" rel="noopener"><span class="zh">' + (it.goz || '直达来源') + '</span><span class="en">' + (it.goe || 'Go to the source') + '</span> \u2192</a>'; if (it.url2) { h += '<a class="go alt" href="' + it.url2 + '" target="_blank" rel="noopener"><span class="zh">' + (it.go2z || '第二出处') + '</span><span class="en">' + (it.go2e || 'Second source') + '</span> \u2192</a>'; } if (it.more) { it.more.forEach(function (l) { h += '<a class="go alt" href="' + l.u + '" target="_blank" rel="noopener"><span class="zh">' + esc(l.z) + '</span><span class="en">' + esc(l.e) + '</span> \u2192</a>'; }); } h += '</div>'; }
   else if (it.note) { h += '<span class="note-chip"><span class="zh">' + esc(it.note.z) + '</span><span class="en">' + esc(it.note.e) + '</span></span>'; }
   h += '</article>';
   return h;
@@ -1217,7 +1568,6 @@ if (mwrap) {
       '<p class="mline"><span class="zh">' + esc(m.mz) + '</span><span class="en">' + esc(m.me) + '</span></p><div class="chips">' + chips + '</div></div>';
   }).join('');
 }
-</script>
 </script>
 <script>
 /* ---------- Gallery data (worldwide picture survey, 2026-12-09; rights layered) ---------- */
