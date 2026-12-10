@@ -56,18 +56,18 @@ img{max-width:100%;display:block}
 .brand{display:flex;align-items:center;gap:10px;min-width:0}
 .brand-badge{width:46px;height:46px;flex:0 0 46px;border-radius:14px;background:var(--brand);display:grid;place-items:center}
 .brand-badge svg{width:28px;height:28px}
-.brand-name{font-weight:900;font-size:1.18rem;line-height:1.15;letter-spacing:.01em}
-.brand-sub{font-size:.82rem;color:var(--muted);font-weight:700;line-height:1.2}
+.brand-name{font-weight:900;font-size:1.2rem;line-height:1.15;letter-spacing:.01em}
+.brand-sub{font-size:.8rem;color:var(--muted);font-weight:700;line-height:1.2}
 .top-actions{margin-left:auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .seg{display:flex;background:var(--surface2);border:2px solid var(--line);border-radius:999px;padding:4px;gap:4px}
-.seg button{border:0;background:transparent;color:var(--muted);font-weight:900;border-radius:999px;padding:8px 16px;min-height:2.75rem;font-size:.98rem}
+.seg button{border:0;background:transparent;color:var(--muted);font-weight:900;border-radius:999px;padding:8px 16px;min-height:2.75rem;font-size:1rem}
 .seg button[aria-pressed="true"]{background:var(--brand);color:var(--brand-ink);box-shadow:0 3px 10px rgba(43,75,216,.35)}
 .lang-btn{border:2px solid var(--line);background:var(--surface);color:var(--ink);font-weight:900;border-radius:999px;padding:8px 16px;display:inline-flex;align-items:center;gap:8px}
 .lang-btn svg{width:20px;height:20px;flex:0 0 20px}
 .lang-panel{border-top:2px dashed var(--line);padding:14px 0 16px;display:none}
 .lang-panel.open{display:block}
 .lang-panel h3{margin:0 0 4px;font-size:1rem}
-.lang-panel p{margin:0 0 12px;color:var(--muted);font-size:.92rem}
+.lang-panel p{margin:0 0 12px;color:var(--muted);font-size:.9rem}
 .lang-panel-head{display:flex;align-items:flex-start;gap:12px}
 .lang-panel-head h3{flex:1 1 auto;padding-top:10px}
 .lang-close{margin-left:auto;flex:0 0 auto;border:2px solid var(--line);background:var(--surface);color:var(--ink);font-weight:900;border-radius:999px;padding:8px 16px;display:inline-flex;align-items:center;gap:6px}
@@ -75,7 +75,7 @@ img{max-width:100%;display:block}
 .lang-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
 .lang-item{border:2px solid var(--line);border-radius:14px;padding:10px 14px;display:flex;align-items:center;gap:10px;background:var(--surface);font-weight:800;text-align:left;width:100%}
 .lang-item .dot{width:12px;height:12px;border-radius:50%;flex:0 0 12px}
-.lang-item small{display:block;font-weight:700;color:var(--muted);font-size:.78rem}
+.lang-item small{display:block;font-weight:700;color:var(--muted);font-size:.8rem}
 .lang-item.active{border-color:var(--brand);background:var(--brand-soft)}
 .lang-item:disabled{opacity:.75;cursor:not-allowed;background:var(--soon-bg);color:var(--soon-ink)}
 .soon-tag{margin-left:auto;font-size:.72rem;font-weight:900;background:var(--sun);color:var(--sun-ink);border-radius:999px;padding:3px 9px;white-space:nowrap}
@@ -85,34 +85,34 @@ img{max-width:100%;display:block}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center}
 .hero h1{font-size:clamp(1.9rem,4.5vw,3rem);line-height:1.18;margin:0 0 12px;font-weight:900}
 .hero h1 .hl{background:linear-gradient(transparent 62%,var(--sun) 62%);padding:0 2px}
-.hero p.lede{font-size:1.12rem;color:var(--muted);margin:0 0 18px;font-weight:600}
-.hero-img{border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:4px solid var(--surface);width:100%;max-width:660px;margin:0 auto}
+.hero p.lede{font-size:1.1rem;color:var(--muted);margin:0 0 18px;font-weight:600}
+.hero-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:4px solid var(--surface);width:100%;max-width:660px;margin:0 auto}
 .hero-img img{width:100%;height:auto}
 .stats{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 20px}
-.stat{background:var(--surface);border:2px solid var(--line);border-radius:16px;padding:10px 16px;min-width:118px}
-.stat b{display:block;font-size:1.45rem;line-height:1.1}
-.stat span{font-size:.85rem;color:var(--muted);font-weight:800}
+.stat{background:var(--surface);border:2px solid var(--line);border-radius:14px;padding:10px 16px;min-width:118px}
+.stat b{display:block;font-size:1.5rem;line-height:1.1}
+.stat span{font-size:.9rem;color:var(--muted);font-weight:800}
 .live-stats{display:flex;justify-content:center;gap:24px 64px;flex-wrap:wrap;max-width:46em;margin:6px auto 0;padding:30px 16px 8px;text-align:center}
 .live-stat{min-width:120px}
 .live-stat b{display:block;font-size:1.9rem;font-weight:900;line-height:1.15;color:var(--ink)}
 .live-stat span{display:block;font-size:.9rem;color:var(--muted);font-weight:800;margin-top:4px}
-.live-stat .ls-sub{font-size:.78rem;font-weight:700}
+.live-stat .ls-sub{font-size:.8rem;font-weight:700}
 .cta-row{display:flex;gap:12px;flex-wrap:wrap}
-.btn{border:0;border-radius:999px;padding:12px 24px;font-weight:900;font-size:1.02rem;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.btn{border:0;border-radius:999px;padding:12px 24px;font-weight:900;font-size:1rem;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
 .btn-primary{background:var(--brand);color:var(--brand-ink);box-shadow:0 6px 16px rgba(43,75,216,.35)}
 .btn-ghost{background:var(--surface);color:var(--ink);border:2px solid var(--line)}
 .howto{background:var(--surface);border:2px solid var(--line);border-radius:var(--radius);padding:16px 20px;margin:22px 0 4px}
-.howto h2{margin:0 0 8px;font-size:1.08rem}
+.howto h2{margin:0 0 8px;font-size:1.1rem}
 .howto ol{margin:0;padding-left:1.4em}
 .howto li{margin:4px 0;font-weight:600}
 .howto li::marker{color:var(--brand);font-weight:900}
 
 /* ---------- install (PWA) ---------- */
-.install{background:var(--brand);color:#fff;border-radius:26px;padding:24px;margin:26px 0 6px;box-shadow:var(--shadow);overflow:hidden}
+.install{background:var(--brand);color:#fff;border-radius:var(--radius);padding:24px;margin:26px 0 6px;box-shadow:var(--shadow);overflow:hidden}
 .install-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
-.install-icon{width:76px;height:76px;flex:0 0 76px;border-radius:20px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.install-icon{width:76px;height:76px;flex:0 0 76px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(0,0,0,.25)}
 .install-txt{flex:1 1 280px;min-width:0}
-.install-txt h2{margin:0 0 6px;font-size:1.42rem;line-height:1.25;font-weight:900}
+.install-txt h2{margin:0 0 6px;font-size:1.35rem;line-height:1.25;font-weight:900}
 .install-txt p{margin:0;font-weight:600;opacity:.92}
 .install-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
 .btn-install{background:var(--sun);color:var(--sun-ink);box-shadow:0 6px 16px rgba(0,0,0,.22)}
@@ -123,8 +123,8 @@ img{max-width:100%;display:block}
 .install-steps{display:none;margin-top:20px}
 .install-steps.open{display:block}
 .steps-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.step-card{background:var(--surface);color:var(--ink);border-radius:18px;padding:18px 20px;position:relative}
-.step-card h3{margin:0 0 10px;font-size:1.08rem;font-weight:900;display:flex;align-items:center;gap:10px}
+.step-card{background:var(--surface);color:var(--ink);border-radius:var(--radius);padding:18px 20px;position:relative}
+.step-card h3{margin:0 0 10px;font-size:1.1rem;font-weight:900;display:flex;align-items:center;gap:10px}
 .step-card h3 svg{width:24px;height:24px;flex:0 0 24px;color:var(--brand)}
 .step-card ol{margin:0;padding-left:1.35em}
 .step-card li{margin:7px 0;font-weight:600}
@@ -133,7 +133,7 @@ img{max-width:100%;display:block}
 .device-tag{display:none;position:absolute;top:14px;right:14px;background:var(--sun);color:var(--sun-ink);font-size:.72rem;font-weight:900;border-radius:999px;padding:3px 10px}
 .step-card.current{outline:3px solid var(--sun)}
 .step-card.current .device-tag{display:block}
-.install-note{margin:14px 2px 0;font-weight:700;font-size:.94rem;opacity:.92;display:flex;gap:8px;align-items:flex-start}
+.install-note{margin:14px 2px 0;font-weight:700;font-size:.9rem;opacity:.92;display:flex;gap:8px;align-items:flex-start}
 .install-note svg{width:20px;height:20px;flex:0 0 20px;margin-top:3px}
 @media (max-width:760px){.steps-grid{grid-template-columns:1fr}.install-icon{width:62px;height:62px;flex-basis:62px}}
 
@@ -144,21 +144,21 @@ img{max-width:100%;display:block}
 .search-box svg{width:22px;height:22px;flex:0 0 22px}
 .search-box input{border:0;background:transparent;color:var(--ink);font:inherit;font-weight:700;width:100%;outline:none;min-height:2.9rem}
 .pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.pill{border:2px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 16px;font-weight:900;font-size:.95rem}
+.pill{border:2px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 16px;font-weight:900;font-size:.9rem}
 .pill[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.result-note{color:var(--muted);font-weight:700;font-size:.92rem;margin:10px 2px 0}
+.result-note{color:var(--muted);font-weight:700;font-size:.9rem;margin:10px 2px 0}
 
 /* ---------- catalog ---------- */
 .band{margin:30px 0 6px}
 .band-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px}
 .band-head h2{margin:0;font-size:1.5rem;font-weight:900}
-.band-head .band-sub{color:var(--muted);font-weight:800;font-size:.95rem}
-.band-head .count{margin-left:auto;background:var(--chip);border-radius:999px;padding:4px 14px;font-weight:900;font-size:.88rem}
+.band-head .band-sub{color:var(--muted);font-weight:800;font-size:.9rem}
+.band-head .count{margin-left:auto;background:var(--chip);border-radius:999px;padding:4px 14px;font-weight:900;font-size:.9rem}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
 .card{background:var(--surface);border:2px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--shadow)}
 .card .bar{height:8px;border-radius:99px;margin:-4px -4px 6px}
-.card h3{margin:0;font-size:1.16rem;line-height:1.35;font-weight:900}
-.card .zh-title{font-size:1.05rem;font-weight:800;color:var(--brand)}
+.card h3{margin:0;font-size:1.2rem;line-height:1.35;font-weight:900}
+.card .zh-title{font-size:1rem;font-weight:800;color:var(--brand)}
 .card .meta{color:var(--muted);font-weight:700;font-size:.9rem}
 .card .grow{flex:1}
 .badge{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:900;border-radius:999px;padding:4px 12px;width:fit-content}
@@ -167,35 +167,35 @@ img{max-width:100%;display:block}
 @media (prefers-color-scheme: dark){.badge-ready{background:#0E3B31;color:#7DE8CF}}
 .open-btn{margin-top:6px;border:0;border-radius:14px;background:var(--brand);color:var(--brand-ink);font-weight:900;padding:12px 18px;font-size:1rem;width:100%}
 .open-btn:active{transform:scale(.98)}
-.soon-note{margin-top:6px;border-radius:14px;background:var(--soon-bg);color:var(--soon-ink);font-weight:800;padding:12px 18px;text-align:center;font-size:.95rem}
+.soon-note{margin-top:6px;border-radius:14px;background:var(--soon-bg);color:var(--soon-ink);font-weight:800;padding:12px 18px;text-align:center;font-size:.9rem}
 .empty{background:var(--surface);border:2px dashed var(--line);border-radius:var(--radius);padding:28px;text-align:center;font-weight:800;color:var(--muted)}
 
 /* ---------- reader ---------- */
 .reader{display:none}
 .reader.open{display:block}
 .back-btn{border:2px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:10px 20px;font-weight:900;display:inline-flex;gap:8px;align-items:center;margin:20px 0 14px}
-.unit-hero{background:var(--surface);border:2px solid var(--line);border-radius:26px;padding:26px;box-shadow:var(--shadow)}
+.unit-hero{background:var(--surface);border:2px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
 .unit-hero .bar{height:10px;border-radius:99px;margin:-8px -8px 16px}
 .unit-hero h1{margin:0 0 4px;font-size:clamp(1.55rem,3.6vw,2.3rem);line-height:1.25;font-weight:900}
 .unit-hero .zh-big{font-size:clamp(1.25rem,3vw,1.7rem);font-weight:900;color:var(--brand);margin:0 0 10px}
 .meta-chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 0}
 .chip{background:var(--chip);border-radius:999px;padding:6px 14px;font-weight:800;font-size:.9rem}
 .section{margin:26px 0 0}
-.section h2{font-size:1.3rem;margin:0 0 12px;font-weight:900;display:flex;align-items:center;gap:10px}
+.section h2{font-size:1.35rem;margin:0 0 12px;font-weight:900;display:flex;align-items:center;gap:10px}
 .section h2 .num{background:var(--sun);color:var(--sun-ink);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:1rem;flex:0 0 34px}
 .bi{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--surface);border:2px solid var(--line);border-radius:var(--radius);overflow:hidden}
 .bi .col{padding:20px 22px}
 .bi .col + .col{border-left:2px dashed var(--line)}
-.bi .col-label{font-size:.78rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.bi .col-label{font-size:.8rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
 .bi p{margin:0 0 12px}
 .bi p:last-child{margin-bottom:0}
 .single{background:var(--surface);border:2px solid var(--line);border-radius:var(--radius);padding:20px 22px}
 .single p{margin:0 0 12px}.single p:last-child{margin-bottom:0}
 .lesson{background:var(--surface);border:2px solid var(--line);border-radius:var(--radius);padding:20px 22px;margin-bottom:14px}
 .lesson-head{display:flex;gap:12px;align-items:flex-start}
-.lesson-no{background:var(--brand);color:var(--brand-ink);font-weight:900;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex:0 0 38px;font-size:1.05rem}
-.lesson h3{margin:0;font-size:1.14rem;line-height:1.35;font-weight:900}
-.lesson .l-zh{color:var(--brand);font-weight:800;font-size:1.02rem}
+.lesson-no{background:var(--brand);color:var(--brand-ink);font-weight:900;width:38px;height:38px;border-radius:14px;display:grid;place-items:center;flex:0 0 38px;font-size:1rem}
+.lesson h3{margin:0;font-size:1.1rem;line-height:1.35;font-weight:900}
+.lesson .l-zh{color:var(--brand);font-weight:800;font-size:1rem}
 .lesson .bi{border:0;border-radius:0;background:transparent;margin-top:10px}
 .lesson .bi .col{padding:0 14px 0 0}
 .lesson .bi .col + .col{border-left:2px dashed var(--line);padding:0 0 0 14px}
@@ -205,32 +205,32 @@ img{max-width:100%;display:block}
 .md p:last-child{margin-bottom:0}
 .md-h{font-weight:900;line-height:1.35;color:var(--ink)}
 .md-h2{font-size:1.1rem;margin:22px 0 8px}
-.md-h3{font-size:1.03rem;margin:18px 0 6px}
-.md-h4{font-size:.99rem;margin:15px 0 6px}
-.md-h5{font-size:.95rem;margin:13px 0 6px}
+.md-h3{font-size:1rem;margin:18px 0 6px}
+.md-h4{font-size:1rem;margin:15px 0 6px}
+.md-h5{font-size:.9rem;margin:13px 0 6px}
 .md-h:first-child{margin-top:4px}
 .md ul,.md ol{margin:0 0 12px;padding-left:1.5em;line-height:1.7}
 .md li{margin:3px 0}
 .md li::marker{color:var(--brand);font-weight:900}
-.md-table{width:100%;border-collapse:collapse;margin:0 0 14px;font-size:.94rem;line-height:1.6}
+.md-table{width:100%;border-collapse:collapse;margin:0 0 14px;font-size:.9rem;line-height:1.6}
 .md-table th,.md-table td{border:1.5px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;overflow-wrap:break-word}
 .md-table th{background:var(--chip);font-weight:900}
 .mats{display:flex;gap:10px;flex-wrap:wrap}
-.mat{background:var(--surface);border:2px solid var(--line);border-radius:16px;padding:12px 18px;font-weight:800;display:flex;gap:10px;align-items:center}
+.mat{background:var(--surface);border:2px solid var(--line);border-radius:14px;padding:12px 18px;font-weight:800;display:flex;gap:10px;align-items:center}
 .mat svg{width:22px;height:22px;flex:0 0 22px}
 .mat small{display:block;color:var(--muted);font-weight:700}
 .mat-live{flex:1 1 100%;flex-wrap:wrap;border-color:var(--brand)}
 .mat-name{font-weight:900}
 .mat-ver{font-size:.72rem;font-weight:900;background:var(--sun);color:var(--sun-ink);border-radius:999px;padding:3px 9px;white-space:nowrap}
 .mat-links{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
-.mat-btn{display:inline-flex;align-items:center;min-height:2.75rem;padding:8px 16px;border-radius:999px;background:var(--brand);color:var(--brand-ink);font-weight:900;font-size:.92rem;text-decoration:none}
+.mat-btn{display:inline-flex;align-items:center;min-height:2.75rem;padding:8px 16px;border-radius:999px;background:var(--brand);color:var(--brand-ink);font-weight:900;font-size:.9rem;text-decoration:none}
 .mat-btn.ghost{background:var(--surface);color:var(--brand);border:2px solid var(--brand)}
 .mat-soon{font-size:.72rem;font-weight:900;background:var(--soon-bg);color:var(--soon-ink);border-radius:999px;padding:3px 9px;white-space:nowrap}
 .nav-row{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 8px}
 .nav-row .btn{flex:1 1 200px;justify-content:center;text-align:center}
 footer{margin:44px 0 0;border-top:3px solid var(--line);background:var(--surface)}
 .foot-in{padding:26px 0 34px}
-.foot-in p{margin:0 0 8px;font-weight:600;color:var(--muted);font-size:.95rem}
+.foot-in p{margin:0 0 8px;font-weight:600;color:var(--muted);font-size:.9rem}
 .foot-in b{color:var(--ink)}
 .foot-in a{color:var(--brand);font-weight:800}
 .hidden{display:none !important}
@@ -244,14 +244,14 @@ footer{margin:44px 0 0;border-top:3px solid var(--line);background:var(--surface
   .controls{position:static}
   .top-actions{margin-left:0;width:100%;flex-direction:column;align-items:stretch}
   .seg{width:100%}
-  .seg button{flex:1 1 0;padding:8px 4px;white-space:nowrap;font-size:.95rem}
+  .seg button{flex:1 1 0;padding:8px 4px;white-space:nowrap;font-size:.9rem}
   .lang-btn{justify-content:center;width:100%}
 }
 .about-h{font-size:clamp(1.55rem,3.6vw,2.3rem);line-height:1.25;font-weight:900;margin:0 0 14px}
 .about-sign{font-weight:900;margin-top:18px !important}
 .studio-line{font-weight:900;margin:22px 2px 0;line-height:1.6}
 .about-notes{margin-top:26px;background:var(--surface);border:2px solid var(--line);border-radius:var(--radius);padding:18px 22px}
-.about-notes p{margin:0 0 8px;font-weight:600;color:var(--muted);font-size:.95rem}
+.about-notes p{margin:0 0 8px;font-weight:600;color:var(--muted);font-size:.9rem}
 .about-notes p:last-child{margin-bottom:0}
 .about-notes b{color:var(--ink)}
 .about-notes a{color:var(--brand);font-weight:800}
@@ -262,52 +262,52 @@ footer{margin:44px 0 0;border-top:3px solid var(--line);background:var(--surface
 #aboutView .bi p:last-child,#aboutView .single p:last-child{margin-bottom:0}
 #aboutView .single{padding:28px 32px}
 #aboutView .studio-line{margin:30px 2px 0;line-height:1.9}
-.foot-link{background:none;border:0;color:var(--brand);font-weight:800;text-decoration:underline;padding:0;min-height:0;font-size:.92rem}
+.foot-link{background:none;border:0;color:var(--brand);font-weight:800;text-decoration:underline;padding:0;min-height:0;font-size:.9rem}
 /* ---------- install page ---------- */
 .btn-install-cta{background:var(--surface);color:var(--brand);border:2px solid var(--brand)}
 .ip-head{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:4px 0 20px}
-.ip-head .install-icon{width:64px;height:64px;flex:0 0 64px;border-radius:18px;box-shadow:var(--shadow)}
+.ip-head .install-icon{width:64px;height:64px;flex:0 0 64px;border-radius:var(--radius);box-shadow:var(--shadow)}
 .ip-head-txt{flex:1 1 260px;min-width:0}
 .ip-lede{margin:0;color:var(--muted);font-weight:600}
 .ip-onetap{margin:0 0 18px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 .ip-done{display:inline-flex;align-items:center;gap:8px;background:var(--brand-soft);color:var(--ink);border:2px solid var(--brand);border-radius:999px;padding:10px 18px;font-weight:900}
-.ip-block{background:var(--surface);border:2px solid var(--line);border-radius:26px;padding:24px 26px;box-shadow:var(--shadow);margin:0 0 18px;position:relative}
+.ip-block{background:var(--surface);border:2px solid var(--line);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow);margin:0 0 18px;position:relative}
 .ip-block.current{outline:3px solid var(--brand)}
 .ip-block.current .device-tag{display:block}
 .ip-block h2{margin:0 0 14px;font-size:clamp(1.35rem,3.4vw,1.7rem);font-weight:900;display:flex;align-items:center;gap:12px;line-height:1.3}
 .ip-block h2 svg{width:30px;height:30px;flex:0 0 30px;color:var(--brand)}
 .ip-steps{margin:0;padding-left:1.45em}
-.ip-steps li{margin:10px 0;font-weight:600;font-size:1.05rem}
+.ip-steps li{margin:10px 0;font-weight:600;font-size:1rem}
 .ip-steps li::marker{color:var(--brand);font-weight:900}
 .ip-steps li b{font-weight:900}
-.ip-wechat{margin:18px 0 2px;background:var(--warm-bg);color:var(--ink);border-radius:16px;padding:16px 20px;font-weight:700;line-height:1.65}
+.ip-wechat{margin:18px 0 2px;background:var(--warm-bg);color:var(--ink);border-radius:14px;padding:16px 20px;font-weight:700;line-height:1.65}
 .ip-wechat b{display:block;font-weight:900;margin-bottom:2px}
 .ip-free{margin:18px 0 0;color:var(--muted);font-weight:700;border-top:2px dashed var(--line);padding-top:12px}
 .ip-note{color:var(--muted);font-weight:600;margin:2px 2px 10px;display:flex;gap:8px;align-items:flex-start}
 .ip-note svg{width:20px;height:20px;flex:0 0 20px;margin-top:3px}
 
 /* ---------- gift intro (发心): quiet, bookish, centred; languages stacked, never squeezed ---------- */
-.gift{max-width:44em;margin:0 auto 26px;padding:26px 10px 6px;text-align:center;font-size:1.08rem;line-height:2}
+.gift{max-width:44em;margin:0 auto 26px;padding:26px 10px 6px;text-align:center;font-size:1.1rem;line-height:2}
 .gift p{margin:0 0 14px;font-weight:600}
 .gift p:last-child{margin-bottom:0}
-.gift p:first-child{font-weight:900;font-size:1.15rem}
-.gift .gift-col p:first-of-type{font-weight:900;font-size:1.15rem}
-.gift .col-label{font-size:.78rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;text-align:center}
+.gift p:first-child{font-weight:900;font-size:1.2rem}
+.gift .gift-col p:first-of-type{font-weight:900;font-size:1.2rem}
+.gift .col-label{font-size:.8rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;text-align:center}
 .gift-rule{width:64px;border-top:2px solid var(--line);margin:24px auto}
 .about-gift{margin:6px auto 36px;padding-bottom:10px}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 
 /* ---------- entrances bar: two doors, same content ---------- */
 .entrances{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;border-top:2px solid var(--line);border-bottom:2px solid var(--line);padding:10px 2px;margin:0 0 20px}
-.entrances .ent-note{color:var(--muted);font-weight:700;font-size:.92rem}
+.entrances .ent-note{color:var(--muted);font-weight:700;font-size:.9rem}
 .entrances .ent-links{display:flex;gap:6px 22px;flex-wrap:wrap}
-.entrances a{color:var(--brand);font-weight:900;font-size:.98rem;text-decoration:none;border-bottom:2px solid var(--brand-soft);padding-bottom:1px}
+.entrances a{color:var(--brand);font-weight:900;font-size:1rem;text-decoration:none;border-bottom:2px solid var(--brand-soft);padding-bottom:1px}
 .entrances a:hover{border-bottom-color:var(--brand)}
 
 /* ---------- follow: learn performance with Professor Wu ---------- */
-.follow{margin:46px 0 12px;background:var(--surface);border:2px solid var(--line);border-radius:26px;padding:32px 26px 30px;box-shadow:var(--shadow)}
+.follow{margin:46px 0 12px;background:var(--surface);border:2px solid var(--line);border-radius:var(--radius);padding:32px 26px 30px;box-shadow:var(--shadow)}
 .follow h2{margin:0;font-size:1.35rem;line-height:1.4;font-weight:900;text-align:center;color:var(--brand)}
-.follow .follow-sub{display:block;color:var(--muted);font-size:.94rem;font-weight:700;margin-top:5px;line-height:1.6}
+.follow .follow-sub{display:block;color:var(--muted);font-size:.9rem;font-weight:700;margin-top:5px;line-height:1.6}
 .follow-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:24px}
 .follow-card{margin:0;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
 .follow-card img{width:180px;height:auto;border-radius:14px;border:2px solid var(--line);background:#fff;padding:6px}
@@ -318,28 +318,28 @@ footer{margin:44px 0 0;border-top:3px solid var(--line);background:var(--surface
 
 /* ---------- professor's guide: long-form reading, always the Chinese original ---------- */
 .guide-entry{text-align:center;margin:0 0 28px}
-.guide-open-btn{border:2px solid var(--brand);background:var(--surface);color:var(--brand);border-radius:999px;padding:10px 28px;font-weight:900;font-size:1.02rem;line-height:1.35}
-.guide-open-sub{display:block;font-size:.85rem;font-weight:800;color:var(--muted)}
+.guide-open-btn{border:2px solid var(--brand);background:var(--surface);color:var(--brand);border-radius:999px;padding:10px 28px;font-weight:900;font-size:1rem;line-height:1.35}
+.guide-open-sub{display:block;font-size:.9rem;font-weight:800;color:var(--muted)}
 #guideView .guide-body{max-width:46em;margin:0 auto;padding-bottom:12px}
 .guide-h1{font-size:clamp(1.45rem,3.4vw,2.05rem);line-height:1.4;font-weight:900;margin:4px 0 30px}
-.guide-body h2{font-size:1.26rem;font-weight:900;color:var(--brand);line-height:1.5;margin:40px 0 14px}
-.guide-body p{margin:0 0 18px;line-height:2.05;font-size:1.07rem}
+.guide-body h2{font-size:1.35rem;font-weight:900;color:var(--brand);line-height:1.5;margin:40px 0 14px}
+.guide-body p{margin:0 0 18px;line-height:2.05;font-size:1.1rem}
 @media (max-width:760px){.follow-grid{grid-template-columns:1fr}}
 
 /* ---------- extra boards (research / family / news / hubs) ---------- */
 .boards{margin:28px 0 4px}
 button.card{font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%}
-.board-entry .board-count{align-self:flex-start;background:var(--chip);border-radius:999px;padding:4px 14px;font-weight:900;font-size:.88rem}
-.board-sub2{display:block;font-size:.94rem;color:var(--brand);font-weight:800;margin-top:3px}
+.board-entry .board-count{align-self:flex-start;background:var(--chip);border-radius:999px;padding:4px 14px;font-weight:900;font-size:.9rem}
+.board-sub2{display:block;font-size:.9rem;color:var(--brand);font-weight:800;margin-top:3px}
 .board-desc{color:var(--muted);font-weight:700;margin:0 0 16px;max-width:46em;line-height:1.6}
-.board-sec{font-size:1.28rem;font-weight:900;margin:26px 0 12px}
-.doc-card .cite{font-size:.92rem;line-height:1.6;color:var(--muted)}
+.board-sec{font-size:1.35rem;font-weight:900;margin:26px 0 12px}
+.doc-card .cite{font-size:.9rem;line-height:1.6;color:var(--muted)}
 .doc-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}
 .guide-rows{display:flex;flex-direction:column;gap:8px}
 .meta-line{color:var(--muted);font-weight:800;margin:0 0 16px}
 .news-h{font-size:1.75rem;line-height:1.32;margin:6px 0 8px;font-weight:900}
-.news-body{line-height:1.78;font-size:1.03rem;max-width:52em}
-.news-body h1,.news-body h2{font-size:1.32rem;margin:24px 0 8px;line-height:1.4}
+.news-body{line-height:1.78;font-size:1rem;max-width:52em}
+.news-body h1,.news-body h2{font-size:1.35rem;margin:24px 0 8px;line-height:1.4}
 .news-body h3,.news-body h4,.news-body h5{font-size:1.1rem;margin:20px 0 6px;line-height:1.45}
 .news-body p{margin:0 0 13px}
 .news-body ul,.news-body ol{margin:0 0 13px;padding-left:24px}
@@ -348,26 +348,36 @@ button.card{font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%
 .hub-card .meta-chips{margin:2px 0 4px}
 
 /* ---------- site-wide search ---------- */
-.site-search{margin:26px 0 4px;background:var(--surface);border:2px solid var(--line);border-radius:26px;padding:22px 22px 18px;box-shadow:var(--shadow)}
+.site-search{margin:26px 0 4px;background:var(--surface);border:2px solid var(--line);border-radius:var(--radius);padding:22px 22px 18px;box-shadow:var(--shadow)}
 .site-search h2{margin:0 0 4px;font-size:1.35rem;font-weight:900}
 .ss-sub{margin:0 0 14px;color:var(--muted);font-weight:600}
 .ss-box{border-color:var(--brand)}
 .ss-list{display:flex;flex-direction:column;gap:8px;margin-top:12px}
-.ss-row{display:flex;gap:12px;align-items:flex-start;text-align:left;background:var(--surface);border:2px solid var(--line);border-radius:16px;padding:12px 16px;width:100%;color:var(--ink);font:inherit;cursor:pointer}
+.ss-row{display:flex;gap:12px;align-items:flex-start;text-align:left;background:var(--surface);border:2px solid var(--line);border-radius:14px;padding:12px 16px;width:100%;color:var(--ink);font:inherit;cursor:pointer}
 .ss-row:active{transform:scale(.99)}
-.ss-badge{flex:0 0 auto;background:var(--brand-soft);color:var(--brand);font-size:.78rem;font-weight:900;border-radius:999px;padding:4px 11px;margin-top:2px;white-space:nowrap}
+.ss-badge{flex:0 0 auto;background:var(--brand-soft);color:var(--brand);font-size:.8rem;font-weight:900;border-radius:999px;padding:4px 11px;margin-top:2px;white-space:nowrap}
 .ss-main{flex:1 1 auto;min-width:0}
 .ss-title{display:block;font-weight:900;line-height:1.35}
-.ss-title2{display:block;font-weight:800;color:var(--brand);font-size:.95rem;line-height:1.35}
-.ss-snip{display:block;color:var(--muted);font-weight:600;font-size:.92rem;line-height:1.55;margin-top:2px}
+.ss-title2{display:block;font-weight:800;color:var(--brand);font-size:.9rem;line-height:1.35}
+.ss-snip{display:block;color:var(--muted);font-weight:600;font-size:.9rem;line-height:1.55;margin-top:2px}
 .ss-flash{outline:3px solid var(--sun);outline-offset:2px}
 
 /* ---------- site guide (本站导览) ---------- */
 .tour-rows{display:flex;flex-direction:column;gap:10px}
-.tour-row{display:flex;gap:12px;align-items:center;text-align:left;background:var(--surface);border:2px solid var(--line);border-radius:16px;padding:14px 18px;width:100%;color:var(--ink);font:inherit;cursor:pointer;box-shadow:var(--shadow)}
+.tour-row{display:flex;gap:12px;align-items:center;text-align:left;background:var(--surface);border:2px solid var(--line);border-radius:14px;padding:14px 18px;width:100%;color:var(--ink);font:inherit;cursor:pointer;box-shadow:var(--shadow)}
 .tour-row:active{transform:scale(.99)}
-.tour-count{flex:0 0 auto;background:var(--chip);border-radius:999px;padding:5px 14px;font-weight:900;font-size:.88rem;white-space:nowrap}
+.tour-count{flex:0 0 auto;background:var(--chip);border-radius:999px;padding:5px 14px;font-weight:900;font-size:.9rem;white-space:nowrap}
 @media (max-width:560px){.tour-row{flex-wrap:wrap}}
+
+/* ---------- hover feedback & link polish ---------- */
+.card{transition:transform .18s ease,border-color .18s ease}
+.card:hover{transform:translateY(-3px);border-color:var(--brand)}
+.ss-row,.tour-row,.lang-item{transition:border-color .18s ease,transform .18s ease}
+.ss-row:hover,.tour-row:hover,.lang-item:hover{border-color:var(--brand)}
+.mat-btn,.open-btn,.btn{transition:filter .15s ease}
+.mat-btn:hover,.open-btn:hover,.btn:hover{filter:brightness(1.07)}
+.doc-card .cite a{color:var(--brand);font-weight:800}
+@media (prefers-reduced-motion: reduce){.card,.ss-row,.tour-row,.lang-item,.mat-btn,.open-btn,.btn{transition:none}.card:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -696,6 +706,9 @@ var SLIDES={
 "kindergarten-machines-all-around-us":[{pdf:"1PcKbuKAcYzUPwDIFB6AGDhywVmJdiMFJ",pptx:"1kvZRGQuWlIY-oM_Fj8N1h4JmAMMtGiNS",zh:{pdf:"1qP86UVuD6YjAphsb1_gz8HRknFtt0Gx-",pptx:"1z5cPKc2aploqthm2Tw4T1YK1F9cNmsI4"}}],
 "grade-1-learning-from-patterns":[{pdf:"1guUBRF2mM8_F5_3UX1VYbtGFvbiBgDnP",pptx:"1STkhO5juPh-RSc0cavnO0Mpo_TlasVcH",zh:{pdf:"1gU0H7ayqOSuO7JbS4yYlZnsLmm4NYP27",pptx:"1fgsUpL-lG6KJiqyzsDOeJ4mK96-kx-Hp"}}],
 "grade-2-data-all-around-us":[{pdf:"1gMyDK0CobLh7MPG2s87VNNXyuBt_39nT",pptx:"1ULPW8Adtle3Rjauh4E2llRWx5snYQkSZ",zh:{pdf:"1Yqrpd-i_ebxzqQy87PKPbJM4kkEnv-vd",pptx:"1xspGOBsyduBqHWOA5AyrA8vxWOe9LDVO"}}],
+"grade-3-discovering-artificial-intelligence":[{pdf:"1qqh7OFFRxGF_S1NBtIOwaQAu2QFeoWKl",pptx:"1QjYKENWmuYFjRCUY-4ZydAiHnj3xMjDk",zh:{pdf:"1PNmFXaIZWMNIKTT5hx1hhPDSowQosaeR",pptx:"19KXvGy8Ufud3Mng5JwMYoM-o9dBve5Bh"}}],
+"grade-4-understanding-ai-decisions-and-human-responsibility":[{pdf:"15tKOpyjdFs3nVZ8WZEnFZNaxgQkbgSUp",pptx:"1VTWoAyNXuKobD_zMoeaGO-Eup59ZPdDm",zh:{pdf:"1ThI6G3ZZyvu0X4uz2cqmOBQBQ_3RqYNN",pptx:"1RLi8lEYU6MjYGlNxQqqDV8tFMxOLv_13"}}],
+"grade-5-evaluating-ai-data-and-human-decision-making":[{pdf:"1hccBhQpVqi8uZ0CjjywLpSLPkln4Hb5c",pptx:"1rwBolrQeIz2BZDNiQ1V8WjbfUXPIqb05",zh:{pdf:"1HkvD_w9o3qTvonhvIVU_8FSwh1IWV2-C",pptx:"1pnnxl-274L1m3-p0Or1eYHwSIJvn-2vW"}}],
 "ai-foundations-grades-k-2-ages-5-7":[{pdf:"11Mt3Ui1sJ4EGawBs8IGFGSHcak48-IAW",pptx:"1d8CfzHTwB1ct99W7WwlLof5ji7_hDjO9",zh:{pdf:"1KkpKG52jbl1t-Wc8E3eDOW_CjT_N6A6l",pptx:"1mDk-j8WEl20Efb38qPkEW-FAtW_uBkRq"}},{pdf:"1llew54nXSLkUtQsT31s1bjM84L2Hf3su",pptx:"1aVKgyzatgdHtaGY2zU0NpSqcAyX6cPti",lang:"es"}]
 };
 var MAT_LINK={
@@ -708,6 +721,20 @@ ko:{open:"슬라이드 열기",dl:"PPT 다운로드",openZh:"중국어 슬라이
 es:{open:"Abrir las diapositivas",dl:"Descargar el PPT",openZh:"Abrir las diapositivas en chino",dlZh:"Descargar el PPT en chino",es:"Versión en español",en:"Versión en inglés",soon:"Próximamente"},
 ru:{open:"Открыть слайды",dl:"Скачать PPT",openZh:"Открыть слайды на китайском",dlZh:"Скачать PPT на китайском",es:"Испанская версия",en:"Английская версия",soon:"Скоро"}
 };
+/* Per-unit material wiring to the professor's public course library ("Day of AI 课程库"):
+   every material row of every unit now resolves to real files there.
+   Entry shapes: d = slide-deck pairs [{pdf,pptx,label?,lang?}]; g = [pdfId, docxId] document pair;
+   p = single PDF id; z = unit resources ZIP id; f = the unit's folder id in the library
+   (folder-type rows: the library stores each unit's files together in its unit folder). */
+var MATL={"pre-kindergarten-people-nature-and-machines":{"Educator Guide":{"g":["1q0Ub-vil5MTBF9dn-4AeRFKNUn8NvWNO","1V6-p5QSkXI2iRp06pUnRPxq8NiXddTNP"]},"Student Resources":{"f":"1RM69hqV4ViaBlyD8jSL71J4WdZl2qT_E"},"Download Unit Resources (Microsoft Office)":{"z":"1kdtvnIGtheVEc_BONu8EbxAjj3rA1HZ-"}},"kindergarten-machines-all-around-us":{"Educator Guide":{"g":["1xA6ZJg9GUl85A4SDbIvv0bdFP7cIgwQY","1DLjLnuceW9_SJw_KAJV12HYC5jfUFrB9"]},"Student Resources":{"f":"1GURw9HPtf0rQ7ufcUaXOP_h2NdHvvtiG"},"Download Unit Resources (Microsoft Office)":{"z":"112aoISEZaaLlfxr7-9lAkooapXtnW21w"}},"grade-1-learning-from-patterns":{"Educator Guide":{"g":["10wFkLK3X5aNTVn4sXdfhNsVN3MFJzXg4","15QfkAPIe35SvWBCEW4xNSj8OY9dGYu8Y"]},"Resource Folder":{"f":"1RCBdmCGX5k8ZdRtQ01-ddxuAEFRQSvsM"},"Download Unit Resources (Microsoft Office)":{"z":"1W5jQbO2YcNlD5tUXH5J2MpkcBQcVQbYo"}},"grade-2-data-all-around-us":{"Educator Guide":{"g":["1bBWS1h-0zmRvncrRPAxsQ-LngAfjyfx5","1ulExn7ejmDkTfljBwYQIHsAjEUtPshfz"]},"Student Resources":{"f":"1LBFYl91ndVrZJ848dNUDBwKMB5uqKSY4"},"Download Unit Resources (Microsoft Office)":{"z":"1USJxgUok-ucN20aGedjM0SPu8d2foQ7K"}},"ai-foundations-grades-k-2-ages-5-7":{"Educator Guide":{"g":["1X7Z8dFX8FSYxFpFpjdTz8cEonj8mp0ix","1iaULSh3FbUxGh8Fby1HJW7EpnXQsSEWB"]},"Student Resources":{"f":"1r_12s285tkeAFZXvQEx4e9LhPe4o0TaC"}},"grade-3-discovering-artificial-intelligence":{"Educator Guide":{"g":["1Pq1IiwnbhDtV_2VJ_UdqnAFQceV8PEtB","15e5F03TjyOllxEe7fKZebRhf5PYA_nPX"]},"Student Resources":{"f":"1IeEIb0vAQZuUAK2IBNXcMC50PYo5s112"},"Download Unit Resources (Microsoft Office)":{"z":"1kfR8rLb74ArAOeGkSKAUzy-JDBBHnImV"}},"grade-4-understanding-ai-decisions-and-human-responsibility":{"Educator Guide":{"g":["14grWPGm2vQzhNocwY2LVDt8Fj1CpsRvA","10SDhz8JcxhLjDxoPGGXYt2M9-dRR_qH4"]},"Student Resources":{"f":"1R3ngTicjHXx5JSuoj_AchETqePz7sMqL"},"Download Unit Resources (Microsoft Office)":{"z":"113O9efHQyM9uk_O2OstQjl0hbSiNGoez"}},"grade-5-evaluating-ai-data-and-human-decision-making":{"Educator Guide":{"g":["1cQvW9O_2S3KPJf_YJgITNYCEc1w8VcSz","13EKm-mw6bkmSyr-wtr49c_9Wv8BAU-Nh"]},"Student Resources":{"f":"1csVGb1R4fFcy6_DbG2cO6LDwQ9R6-z5P"},"Download Unit Resources (Microsoft Office)":{"z":"1o5X7mJoc9W2OkSKlzy_TmrX0RUwvQ4Y-"}},"grade-6-behind-the-screens-how-ai-works":{"Slide Deck":{"d":[{"pdf":"1PxQDvIC7AOq3Rw-6wsVbw-mtAFl-S4bc","pptx":"1TMmft4LF75yp0dkq68NVBSiZu3IhLrtX"}]},"Educator Guide":{"g":["1SUVDaYnXfDVxMo0qnxk-ACudxf-I1xwF","1UxlCvSQIYTHwVAdLXoiuT8dyLz2FiB73"]},"Student Resources":{"f":"14eryB8kJh7Dx1At0VRMlXhfrEmy2MvZ4"},"Download Unit Resources (Microsoft Office)":{"z":"1tL5f0jbiAdlvoaJlMqZaHluxPFV4wa84"}},"grade-7-thinking-critically-about-ai":{"Slide Deck":{"d":[{"pdf":"1t0_ELeaVb2xvQXgmwbpM500ka97tAcx6","pptx":"1tOELXaVNYdJEI66kFWxmwLmbCQz9_Mhc"}]},"Educator Guide":{"g":["1I8j18t0dRWUBDRcpuI9qfVIIHhoW4XXL","1UdYsT_JT2kVvoWGop9zZC9VPr__JTmlO"]},"Student Resources":{"f":"1qXLAnolcEDXUe0tkDMiLx8vfDqr6eJOO"},"Download Unit Resources (Microsoft Office)":{"z":"19S908xgEYk_qO0adJZMuQE4VFH_c8mCB"}},"grade-8-ai-and-human-oversight":{"Slide Deck":{"d":[{"pdf":"1bX7HsIXKtE-C7lzZ8hQZhdBLNM-gZ-TG","pptx":"1ZcqKZuZy6O2UBjgvKlHKmRPuE6zmWOTl"}]},"Educator Guide":{"g":["1Jl48z3Kt-LlVXGaIzWsAdvxS5T_7TXOx","176YqQY0SyZ-H9QJ8kgMN172UIxZACx_K"]},"Student Resources":{"f":"1MjAI-UlhtHwjw9Gipzw__xHA7HFW-nG3"},"Download Unit Resources (Microsoft Office)":{"z":"1i1iqgHC5PhMn3466Pazf7rfapxpmq_Kl"}},"ai-foundations-for-middle-grades":{"Slide Deck":{"d":[{"pdf":"17AuZe80ZZWgHBTbRgTqIzefgwRJKptlv","pptx":"1EDg4do2xHvXjuIR_s2mrGAdXectXASpo","lang":"es"},{"pdf":"16HLb2s2cgt3tGKFiYE1ajIKxNGVMCN1g","pptx":"10lzl1ojrM3Mp10taGGajs17O-7nOdvPW"}]},"Educator Guide":{"g":["1e1wyclxTA2HAI8qjAOoxBKr8arcWs8hz","1eG2RDyvXOIkdIaehUDaatnFKTSUgxBNG"]},"Student Resources (Lessons 1-3)":{"f":"1DGnI4uINqo2F_tIGsCFZ4dvgGiDenToi"},"Student Resources (Lessons 4 & 5)":{"f":"1DGnI4uINqo2F_tIGsCFZ4dvgGiDenToi"}},"ai-for-high-school-privacy-and-ethics":{"Slide Deck":{"d":[{"pdf":"1OBdp-RzorF-ouGk-mGSXtWy7tzyMzA9Q","pptx":"1NknaMBrJnxl2a6I9CR4kKBnbU8G8l3Lg"}]},"Educator Guide":{"g":["1J1cJFSHMkXRpveZ24moS2P-ZxwchFKbo","177zWrwg7jegb0NzGx10lJNzIolPOKIN4"]},"Student Resources":{"f":"1xraFfK9xj90rPuDAHqvO2SSup6gy5scU"}},"ai-for-high-school-careers-and-identity":{"Slides":{"d":[{"pdf":"1z-ToYctVENe5qFK7tHjQlSxyvt4Ct0BV","pptx":"19ii9EmgxrX_T239cGkhT4i562Z2ZTq-_"}]},"Educator Guide":{"g":["1BW-cRJvQlM_LvwYNSvyd0F_KHRrZ5s0d","1Nt1bCqeGQK1gsFtO1vk4BbkIE5oKZUPp"]},"Student Resources":{"f":"1wgZU7RdWMZEexYJSrp3r2uypRxw19HYD"}},"grade-9-foundations-of-artificial-intelligence":{"Slide Deck":{"d":[{"pdf":"1temgRLCq0T8D1ukUkbrn-2tI2P38MOrq","pptx":"1yY6mLeNwARl6DOkiLhxq1HAXgCEAGc2x"}]},"Educator Guide":{"g":["12VG9Vzirts_OMqsClF7fJbTYy_1xAgPk","1N3caCXUYlgTEt91t07AL3kvvekEY0wCA"]},"Student Resources":{"f":"16El6PVMFfHW-xG8gzC3v9vdHlOopzMBg"}},"student-senate-ai-policy-in-schools-grades-6-12":{"Slides":{"d":[{"pdf":"1c9M9zcYGYohYx3kWt20Rf4LfN1zq2ivf","pptx":"1KBUGgiGIzlENPT_L9zLz1F5Una0DZti2"}]},"Educator Guide":{"g":["119v3IJw2ZmNriFi-6DnAmhzwJPiVVHoH","1IS3G4uGphMWJvVx-ITCGf5OE5cGcXlEM"]},"Student Resources":{"f":"1upV_QhySuzbTEAh9Rjwzvwrhrs2Wrqgu"}},"ai-student-senate-classroom-community-guides":{"Classroom Implementation Guide":{"g":["13CRUGwY9T3zeJd7YLCDTnWvRuK8NUiKT","1RJSQvdE3t0eBBTi6Cbe5HbLxTo9hwk-o"]},"Community Implementation Guide":{"g":["1vIZHB9DzZHgm9EcxmF91BZ0a-EnGrUE2","1mn9TbKMAkbdsRBOaJ4oWb-X5wyFgzIvG"]}},"ai-booklist":{"AI Booklist by Age":{"g":["1m4x3B2mg2nzBZpym2mlfYLC3YU-1vK1V","1cCVcECCurylydMdIw40KnhoxWYcsEYpq"]}},"how-do-machines-learn":{"Slides":{"d":[{"pdf":"1uhspTKUbGzyRTfl4bvfVwMSVkn3pP0ne","pptx":"1gsz4rGsmkNfTRrOk-WpqWE029CU36BzL","label":"Ages 8–10"},{"pdf":"1mzW-ehKXInvgE3hYt9V5WWZr3ErhGl7H","pptx":"12dc8caYBiF9TLH_ONqLST1zgtV4fNL4j","label":"Ages 11–13"},{"pdf":"13TvOJVbnMKZzpkLkdI3BxygVjonpJ2l1","pptx":"1lQ_QIs37vhZtNcKcFIrDd8tL_AZlGhLT","label":"Ages 14–18"}]},"Educator Guide":{"g":["1mSnvHHlmf3uwwLcB5HtCnqYvklsUTrQZ","1u4QXym47PQwVV8KB6Ho6wKkQ49jdEh7L"]},"Student Resources":{"f":"1Nddh4oa-1rlH6Mb0TYxbbqZYDFW9WyTb"}},"ai-and-the-creative-arts":{"Slides":{"d":[{"pdf":"1d6vWi4pMCRX5qqziO9J6qSiL_-vMNEUs","pptx":"1G6HR-I8l3m28qvVtNdhATbskWVnjhXmO","label":"Upper Grades"},{"pdf":"19wZbRL4ZCP34cWLlZXh0S2dzwd7yLRju","pptx":"18niB-60iYH7tyZJCG4fzN-wumhah8KwE","label":"Elementary Grades"}]},"Educator Guide":{"g":["1LVF-t7wISfJWSn28-81FJjzS8hhpcrvy","1EdI1jzhMAbT1PKdxeB4dS60OcgLwZp43"]},"Student Resources":{"f":"1-XxeL2nsdCwH7eBSyJqYaaF6s06DljW3"}},"what-is-artificial-intelligence":{"Slides":{"d":[{"pdf":"1HP0jiqRwWgXk9xk14qtyMOauUoymxcDK","pptx":"1zqawE1bjdSA3xmxxK7xMneqbR4x0z2Ts","label":"Upper Grades"},{"pdf":"15_FM9buXKfOV-nyO8Y0s2rRKyn8d5xEM","pptx":"1MATyh_ftY3qlDakN-8A6RPLJW6_fb0U3","label":"Ages 14–18"},{"pdf":"1uUx_ZB8aUz7VPNkvXOFq--YkoW7HHZFi","pptx":"1HpHUbkdHTzDZqDzET_0ZxEdP3XPUISNp","lang":"es"},{"pdf":"1tsC51ANjcSuOgeLWjWAXqVmlomcEAvmA","pptx":"1EHTHsDFdFza0u7UnVCXgI2Jy2k7w5nuO","label":"Ages 8–10"}]},"Educator Guide":{"g":["1eN35X8oWLa4eZHnVY5Pt4WUhhIBse_eB","191leXLPqYYXru6kVt7rEYupgrWWofCJC"]},"Student Resources":{"f":"1UKgMEYNdT3ssrStsKLctdNl_XP_PX4kr"}},"ai-and-elections":{"Slides":{"d":[{"pdf":"1Kflgjs6sras2SWvqEX2IUxq0bFthMj2K","pptx":"16Kv9hvN4odcYZjcsTdu8S8IvoVyI-RMu"}]},"Educator Guide":{"g":["1j_ln0y-uEgAb5t0W3Za_al4nSH_sdYIA","1E111Nmk_ZvnSXzEw2Fd_3vl0d17KulB0"]},"Student Resources":{"f":"1tXa-gcXlCXRl2sfXFPmH4zkZljkHiM34"}},"how-do-machines-create":{"Slides":{"d":[{"pdf":"1LnkOoKkZ3ccnnMurdQ0LbVH-p4mQN9hT","pptx":"1eXGhws0YI5w-HC6ChdJnbiok7PYD8pBf"}]},"Educator Guide":{"g":["1Oj5yOqOzaX-oQkyOKoUb5tsDNv6UedTi","1vX1dtCEQBO-Z-el7XRMFotW_nta-V6Aw"]},"Student Resources":{"f":"1rQZZ2_NmyuCkHMW_RzU6RplhvQDBLaBv"}},"the-writing-process-in-the-age-of-ai":{"Slides":{"d":[{"pdf":"1bniSeNZPAv2Arbh3ziB1mGdsUrxSVqy-","pptx":"1BUnzjqZ16lEVwp2h2R8Y-Ea_rkh_9V-S"}]},"Educator Guide":{"g":["19bi_bFz_1_QTCkvkCmN4_YvtdSD5elXz","1Cjy4tu2KwGOem28xPgz27Vth3lO2guVK"]},"Student Resources":{"f":"1eP6taN59WCJ4dnoQn6rYKaTxw12psJXA"}},"telling-climate-stories-with-data":{"Slides":{"d":[{"pdf":"1Nt_R_oS3ZwopiW2WZZAtM4q-A1AVwkDx","pptx":"11wwyW6KBuUxbhKyX1i4ydhOSoHzDg4eU"}]},"Educator Guide":{"g":["1ZJprUKbiZ7qYkPE1OIqZxUl67Ex3yVkM","1EyVquky5Fv5U3JZKo25q2aAzgSZyQryS"]},"Student Resources":{"f":"1e9fU7A5Gns66ArJTH5UyxtaYVhgBXY_4"}},"why-does-this-chatbot-feel-like-a-person":{"Slides":{"d":[{"pdf":"1lEvgDplQeZrwaMPf_ESgSSz3UXYJRXvm","pptx":"1KPYaplIAGnmmnBG8NfI_TcL_eCxhZgSm"}]},"Educator Guide":{"g":["1ol4nCsd3vhHbJEEMrIk13UhI13I9zUxf","16gR-cK8iYxTtK6Wtm4Im797g9w0VZmXU"]},"Resource Folder":{"f":"1HZ2-Zy91n-USNXwWrsSCPzU-OnDRFf-J"}},"transforming-faces-the-geometry-of-facial-recognition":{"Slide Deck":{"d":[{"pdf":"1dT6c_KRoTzahXnOyNboL0WZ4To0DDX_3","pptx":"1Vqn0VcHRKQlC77PSCRjnn0glTQRQIIwQ"}]},"Educator Guide":{"g":["1AEKUQX3F1dEJmR0apJ5ty9d6_2xOZR7i","1dwCz5wpg2vjBGtzBXuESL_3X6rKpiSJc"]},"Resource Folder":{"f":"1DqBZxQO8G4r_SEYEN1WVzsUNyKX0m1Cx"}},"sounds-like-you-ai-identity-and-trust":{"Slides":{"d":[{"pdf":"1IKL2ns-KwzuLf0wU3gbv_b_5O0DjjpbS","pptx":"1shkj-_16e3RQwWAhkhDNjqDK_DCWQZ4e"}]},"Educator Guide":{"g":["1PQLk5WkvfLOBlIXlxNRTwg7wKfBqOrBr","1UFa_JcXMQE_D4UdBbmIQz2UWGJfvXvLm"]},"Student Resources":{"f":"1iTRyqBDhd1rBsv0OuwOOdbK7Nvy72l9B"}},"foundation-of-computer-science-and-ai-systems":{"Slide Decks":{"d":[{"pdf":"1iYIhTWUlfjyEmErxyyjEUQAQT4G1G1fd","pptx":"1SGdlLbKoavYy1lCtjm7_vRbqDfDAnWmy","label":"Module 1"},{"pdf":"17jxL-uqJDXyRhGlF4RyOomqOLYD1VRzn","pptx":"1YQn8M4pz1QbDj2qYhmnBviln8DMg7QIJ","label":"Module 2"},{"pdf":"1jNDoNlezj8VdY7KRrfH0XRT3c-lt1P-S","pptx":"1gUP47o7Su8A4N44KGu9FdwmajzOrn79-","label":"Module 3"},{"pdf":"1RnATBzmkr1d1QBRwp4gGjgHI6LRuf7vV","pptx":"1wO9qiKJsOQLSEpqg9oaAEV2Yd0UYlcmJ","label":"Modules 4–5"}]},"Educator Guides":{"f":"1wEV5H-6WnTKgHzyHal7T9Ca3Qk0PWRvn"},"Student Resources":{"f":"1wEV5H-6WnTKgHzyHal7T9Ca3Qk0PWRvn"}},"student-voices-in-ai":{"Mentor/Educator Guide":{"g":["1zb-NK8okzYiN5PJXsNlLPD_g8s4c9bhq","1cPV4Ciqa5NbkhccNOdw8coZsOWPfyph3"]},"Resource Folders":{"f":"18wI8_ZPywyd8d6QHp7Hv21NbOFLK1yWx"}},"human-machine-exploring-poetry-emotion-and-voice":{"Slides":{"d":[{"pdf":"1rmOwBod-IWPPpF5EFKQfq-pG1_wXm9YL","pptx":"1JeH5DKYRhCFy3W7btd4sW1Tq_wPNxsD2"}]},"Educator Guide":{"g":["1_zDpPNnjSzmFYPLgj2rrNSVHNgyi3Kjj","1AFtHdyQmU6NHVDsv8Zx0kMyrXJMqDJtG"]},"Student Resources":{"f":"1OwSBDaZeLQCjUYvxDJKq3q2KYp4A8kv0"}},"ai-effort-and-your-brain":{"Slides":{"d":[{"pdf":"1wmUF8HPic0fiBZrAsT47mSWkMoWHE_D3","pptx":"1J-JCYtyCrqD1AQGja6AT6psPhUI9nY0m"}]},"Educator Guide":{"g":["1C-SMUzDHdj26STZTm5VUYHIxRMuMIViV","1KA0PBHl9WroUgcxTP2LtHtgHeBbopFB_"]},"Student Resources":{"f":"18ATLepRDcEyX6-MCQpKreMVaXuMXIM5S"}},"work-in-the-age-of-ai":{"Slides":{"d":[{"pdf":"1KELtTbrnxEzPw70BdpPsF46tw7hiosSv","pptx":"14ZqoBqTUt4jX2KFNfPNpEJnfXGWe5R-X"}]},"Educator Guide":{"g":["15-8tQmIAZByR-3Dr_sTPeRTtuA3ubMyC","1vkYwD_rMuknleC0ZvxO_0dSYdwKEPMMe"]},"Student Resources":{"f":"1yg0AJeEKmANpTBQGWefx-7qe46kiZWUH"}},"from-data-to-decision-ai-surveillance-and-human-responsibility":{"Slides":{"d":[{"pdf":"1Zcobgg_Om_UAwOofviNTILMgydLJ6eXC","pptx":"1RTSlIMkCYPVfW-fBOod3htBh-XfBJDba"}]},"Educator Guide":{"g":["1i3Xo1ljXtcKskeHgdgmqG0LOzesvQGED","1GzTBIPTsKMd2dg0FRKFIpMPL20dio204"]},"Student Resources":{"f":"18iRwKSupzA7ZBKuv1OTHKMxTPRcyf2dZ"}},"truth-tricks-and-ai-learning-to-verify-information":{"Slides":{"d":[{"pdf":"14PmQZyOe-JVyNcZ62Z1vchiuiLa2ZjX6","pptx":"1EyAVAQEXfDMFA1X5pbeWnS0hiTiPaWlF"}]},"Educator Guide":{"g":["1cW-cyd-We6MakZcH8gMOk98IEzsFNQAH","18Ejml_a_cYev3E5xfxzCvoauIyepc040"]},"Student Resources":{"f":"1QaTF_C-P5TxtbJFeU4yXyrtLhRM_wZQU"}},"the-cognitive-card-game":{"Slide Deck":{"d":[{"pdf":"1lRupjiKoLz-J7Ixo1AkLC_IeisSI_sac","pptx":"1FQ-hkIa8NBggRp2aZJufxGNJOn3xWjck"}]},"Educator Guide":{"g":["19LiDYBSKpSsxkvlF6iE343oZC6BnKp6l","1WJguq_F9LZ6VaBq69axHPx-GpgbA7C72"]},"Cards to Print":{"p":"1wK8liYSkztSdabCiyqqUR0CpqMfRUrfB"}},"how-do-machines-learn-with-coding":{"Slides":{"d":[{"pdf":"1jRb8jkmY3zeldDZZ4xgty-IudoXi9n42","pptx":"1hCkJKhe8jCzhmLOBYuMAhhRP_JC7GjTC"},{"pdf":"1IJsKyC3ENNoVYT2EJSiB67KCCeW3mre7","pptx":"1-Ni13IlyPlhWWeN1NUjkvEVBd3hQkyLs","label":"Make It Fly"}]},"Educator Guide":{"g":["1WplKqFX2fhLRGzhO-zfvXE47ck53qcvH","1BANa4zeRp5MdqaCgZTT5UG7eUybEvwfc"]},"Student Coding Resources":{"f":"13uy4-RMpP0NA6nTU4NwA8Q1FBGblI20Z"}},"generative-ai-with-mit-app-inventor":{"Slide Deck":{"d":[{"pdf":"1YdM6NWptH9aXdBj3xR4jauIBXIH3OZjA","pptx":"1I4L1CL6NeHVHiVxDzIOTKfKV_SZMNP3M"}]},"Educator Guide":{"g":["1PzhqAFIcpXTCh2Lf-DEenAfdSqKp1JaF","10aCD3v8Pp0xsUA4BEYENKxgmujg7MCst"]}},"how-are-we-quantified-by-ai":{"Slide Deck":{"d":[{"pdf":"1O_Gcgm9N6GSfrFhLRaZdFiwZ860lk02x","pptx":"1No3nR_iIkgn-zU56sWXx2ryp2p4kk70g"}]},"Educator Guide":{"g":["1ivoIZMoUpBrUAMi6Kit9ReBlkwyJKESw","1yxUZrZUiPV84E4weZByMf3_WjpbajUy1"]},"Student Workbook":{"d":[{"pdf":"1sgUB_4UUtzAUnyuvz8a6C5UqdKLTFCad","pptx":"1NrAzHDR-EeWh2jC1UWWI0GPfyzr8tyuY"}]}},"ecobits-explorers-environmental-data-collection-and-analysis-using-microbits":{"Slides":{"d":[{"pdf":"1waqdhhHBXiLFP3hfvz3yg-XpsjeT8V0D","pptx":"12XK-KMuCvDG6vd5bikM1ye-XdU7noBqW"}]},"Educator Guide":{"g":["1Fxjb8ZCLHEoPbcZ2hnuLKWeiHZn9KICe","1hR0mmlfGrh0fdFEhFXt2fbLQpp9SIuVk"]},"Student Resources":{"f":"1kLn_NUlSpsFsegE5lS0PiyITFnUiY1yv"}},"human-rights-and-artificial-intelligence":{"Slides":{"d":[{"pdf":"1slhBiwlQnWQtnf_i_N5Z8Lw7VdDkf72e","pptx":"1RrBmS60bacz9FseKwo8DL-AfZ7YJYXoO"}]},"Educator Guide":{"g":["1g_LLh-ecRVpyCqReNLuctg6m3Yy9_RjT","12wpZskhNp_6jXHQ14IhQydQzpR_sljhx"]},"Student Resources":{"f":"1CVstImc4pMOm_KRoD_lHQbsysLUyWuE1"}},"vocabulary-cards":{"Printable Cards":{"p":"1VrFdRmcrHr3O7QzVKsST1TXeeTQzX_BC"},"Educator Guide":{"g":["15QquHbJKQAKE6q8tTRVnUXUbOsyZOM1V","1WspSk5hd_sDPjfvs-g35XK2iorvGgQti"]}},"ai-literacy-in-15-minutes-or-less":{"Slides":{"d":[{"pdf":"15hrQv-RceN0dioL4A3tRZ9nWzotna7G-","pptx":"1uY8r8SL3OKT1T2v6xmEc4wIL5qFC4Jbb","label":"Elementary"},{"pdf":"1Zf6F_1L2ZilQ7iFhnmfIYE_3rO5Sfe1S","pptx":"1_gyaZ16tklgWZVFIWKPXJoKMmxnD2XZg","label":"Middle School"}]},"Educator Guide":{"g":["1efTxyT8rhawIYAIdLITa0N9CwPFzDxyl","1pNv6gJPCy5fWv3aziZGeGCip05DvULSk"]},"Student Resources":{"f":"1_OpqgR7zouXi2oIxU-EOTK-jKFpfHoEr"}},"making-sense-of-our-surroundings":{"Slides":{"d":[{"pdf":"114iXxpC1wviMQJXE5GzKoYo1zCzxty1O","pptx":"1ee2zJG7Ra20YKeUMwnYCV-RS4ho7APl0"}]},"Educator Guide":{"g":["10Vyps48xGBfWDwkMdiGILZnr6f1pejo9","1huXwOj2fJAZWbKlpbVEuzRQE3xqwGo_B"]},"Student Resources":{"f":"1hlG8xpc47x-j5cEWSdqJ119ma9PaVeJd"}},"women-trailblazers-in-ai-and-computer-science":{"Slides":{"d":[{"pdf":"1N42IFTHd_FmtGNNktM5VgYTjd3yacins","pptx":"14Ibtca36EhFjfne6dbGCujEFCAHKHDur"}]},"Educator Guide":{"g":["1LdP5L9jDL3_GUkkE74gm_rzKHwDlGX3S","1NsETghk-9qkogmWBmnOFTngJI4J2atg1"]},"Student Resources":{"f":"1kM39EehO4S45F0Odm60gOYES28c8nqdV"}},"ethical-use-of-ai-exploration":{"Slides":{"d":[{"pdf":"1MazFZbxTwh5MAUxEo7xLdk2q8xCYtdDS","pptx":"1ap-JDL1aUhbg6ojYK78kTjkpjLOfUQJI"}]},"Educator Guide":{"g":["1LD-ruMeC2wYN32MKZj09c30Iz0fS24eA","12y_ssXxQiur273U4YZAcBu6ghUFsTyxO"]},"Student Resources":{"f":"19Ujq4FLzTdN1xoNWntDixI5SftixLj8m"}},"ai-ethics-debate":{"Slides":{"d":[{"pdf":"1gtGJD6mui0idb9qcNIr93gx04DjiuNc1","pptx":"1mPgNLOFOZfBba4jko74QJ-0Izl4c7gP9"}]},"Educator Guide":{"g":["1qmwBGX2wOIhAGUYqjdHgbgDDNyuTreH-","1ZnQ3KUN-7ml2ZLaAqk3KmEE5W_Q63cqH"]},"Student Resources":{"f":"14mzYm0MDDHQhRDbmtyXvnjSOvFtVGGZI"}},"thebrainbehindthebot":{"Slides":{"d":[{"pdf":"1sDEBCrC-I2NsQhuQmPQOn4PIAbcp6j1X","pptx":"1mzaJ5-RCpBLmUpfexraUS2wtCNsO2nkF"}]},"Educator Guide":{"g":["1Oo2qVH3A08EUQt0Euj-UUV0YlrdJjQON","1mCkW9BP0pZGowkWKp6OW2CuOFHvPhA_s"]},"Student Resources":{"f":"1aDOC3zUhiS8W3Px29-xJxeg9nSWIyCcA"}},"the-impact-of-ai-on-the-environment":{"Slides":{"d":[{"pdf":"1LqjB25nQ50zj-Rdk2xGgVH14bKkSvU5v","pptx":"1ZBkI3Hxrc47zGkgapllxi1rwQ7LKsEqt"}]},"Educator Guide":{"g":["1JG8xrFz4wWYoW4dBrZCMWjgIxMQcuYbp","1sgZ4cpis009crAXTatPE9Hktw2BA4qQh"]},"Student Resources":{"f":"1agGtzum9Ufa4U9TRBHOcm6mcw85zMJpT"}}};
+MAT_LINK.en.openDoc="Open";MAT_LINK.en.dlDoc="Download";MAT_LINK.en.lib="Open in the course library";
+MAT_LINK.zh.openDoc="打开";MAT_LINK.zh.dlDoc="下载";MAT_LINK.zh.lib="在课程库打开";
+MAT_LINK.fr.openDoc="Ouvrir";MAT_LINK.fr.dlDoc="Télécharger";MAT_LINK.fr.lib="Ouvrir dans la bibliothèque du cours";
+MAT_LINK.de.openDoc="Öffnen";MAT_LINK.de.dlDoc="Herunterladen";MAT_LINK.de.lib="In der Kursbibliothek öffnen";
+MAT_LINK.ja.openDoc="開く";MAT_LINK.ja.dlDoc="ダウンロード";MAT_LINK.ja.lib="コースライブラリで開く";
+MAT_LINK.ko.openDoc="열기";MAT_LINK.ko.dlDoc="다운로드";MAT_LINK.ko.lib="코스 라이브러리에서 열기";
+MAT_LINK.es.openDoc="Abrir";MAT_LINK.es.dlDoc="Descargar";MAT_LINK.es.lib="Abrir en la biblioteca del curso";
+MAT_LINK.ru.openDoc="Открыть";MAT_LINK.ru.dlDoc="Скачать";MAT_LINK.ru.lib="Открыть в библиотеке курса";
 var LANGS=[
 {code:"en",name:"English",native:"English",ready:true,color:"#2B4BD8"},
 {code:"zh",name:"Chinese",native:"中文",ready:true,color:"#E0483E"},
@@ -1183,10 +1210,38 @@ function slideMats(name,slug,L){
       +'<a class="mat-btn ghost" href="'+driveDl(e.pptx)+'" target="_blank" rel="noopener">'+esc(ml.dl)+"</a>"+zhBtns+"</span></div>";
   }).join("");
 }
+function driveFolder(id){return "https://drive.google.com/drive/folders/"+id;}
+function matEntry(name,e,L){
+  var ml=MAT_LINK[L]||MAT_LINK.en;
+  var head=FILE_ICON+'<span class="mat-name">'+esc(name)+"</span>";
+  if(e.d){
+    return e.d.map(function(de){
+      var chip=de.label?'<span class="mat-ver">'+esc(de.label)+"</span>":(e.d.length>1?'<span class="mat-ver">'+esc(de.lang==="es"?ml.es:ml.en)+"</span>":"");
+      return '<div class="mat mat-live">'+head+chip+'<span class="mat-links"><a class="mat-btn" href="'+driveView(de.pdf)+'" target="_blank" rel="noopener">'+esc(ml.open)+'</a><a class="mat-btn ghost" href="'+driveDl(de.pptx)+'" target="_blank" rel="noopener">'+esc(ml.dl)+"</a></span></div>";
+    }).join("");
+  }
+  var btns="";
+  if(e.g){
+    btns='<a class="mat-btn" href="'+driveView(e.g[0])+'" target="_blank" rel="noopener">'+esc(ml.openDoc)+" PDF</a>"
+      +(e.g[1]?'<a class="mat-btn ghost" href="'+driveDl(e.g[1])+'" target="_blank" rel="noopener">'+esc(ml.dlDoc)+" DOCX</a>":"");
+  }else if(e.p){
+    btns='<a class="mat-btn" href="'+driveView(e.p)+'" target="_blank" rel="noopener">'+esc(ml.openDoc)+" PDF</a>"
+      +'<a class="mat-btn ghost" href="'+driveDl(e.p)+'" target="_blank" rel="noopener">'+esc(ml.dlDoc)+" PDF</a>";
+  }else if(e.z){
+    btns='<a class="mat-btn" href="'+driveDl(e.z)+'" target="_blank" rel="noopener">'+esc(ml.dlDoc)+" ZIP</a>";
+  }else if(e.f){
+    btns='<a class="mat-btn" href="'+driveFolder(e.f)+'" target="_blank" rel="noopener">'+esc(ml.lib)+"</a>";
+  }
+  return '<div class="mat mat-live">'+head+'<span class="mat-links">'+btns+"</span></div>";
+}
+var DECK_ROWS={"Slide Deck":1,"Slides":1,"Slide Decks":1};
 function matsList(mats,raw,slug,L){
   var ml=MAT_LINK[L]||MAT_LINK.en;
   return mats.map(function(m,i){
-    if(raw&&raw[i]==="Slide Deck"&&SLIDES[slug])return slideMats(m,slug,L);
+    var r=raw?raw[i]:m;
+    if(DECK_ROWS[r]&&SLIDES[slug])return slideMats(m,slug,L);
+    var e=(typeof MATL!=="undefined"&&MATL[slug])?MATL[slug][r]:null;
+    if(e)return matEntry(m,e,L);
     return '<div class="mat">'+FILE_ICON+"<span>"+esc(m)+'</span><span class="mat-soon">'+esc(ml.soon)+"</span></div>";
   }).join("");
 }
@@ -1480,6 +1535,14 @@ ko:{boardsTitle:"더 살펴보기",boardsSub:"수업을 넘어: 연구, 가정, 
 es:{boardsTitle:"Más para explorar",boardsSub:"Más allá de las lecciones: investigación, familias y noticias del mundo",researchT:"Investigación e informes",researchD:"Tres informes anuales de impacto, la hoja resumen para líderes escolares, la ley STUDENTS FIRST y artículos de investigación de RAISE",familyT:"Kit para familias",familyD:"El kit de alfabetización en IA para familias, creado con Common Sense Media: documentos, tres videos y guías familiares en varios idiomas",newsT:"Noticias y novedades",newsD:"Texto completo de las noticias de Day of AI (inglés original)",hubsT:"Centros globales del programa",hubsD:"Centros del programa Day of AI en 17 países y regiones",openDoc:"Abrir",dlDoc:"Descargar",watch:"Ver los videos",readFull:"Leer el artículo completo",backHome:"← Volver al inicio",backNews:"← Volver a noticias",origEn:"Texto original en inglés",noFullText:"Sin texto completo público",famDocs:"Documentos del kit",famVideos:"Videos y guías familiares",guidesWord:"Guías familiares"},
 ru:{boardsTitle:"Ещё разделы",boardsSub:"За пределами уроков: исследования, семьи и мировые новости",researchT:"Исследования и отчёты",researchD:"Три годовых отчёта о результатах, одностраничный обзор для руководителей школ, закон STUDENTS FIRST и научные статьи RAISE",familyT:"Семейный набор",familyD:"Набор по ИИ-грамотности для семей, созданный вместе с Common Sense Media: документы, три видео и семейные руководства на нескольких языках",newsT:"Новости",newsD:"Полные тексты новостей Day of AI (английский оригинал)",hubsT:"Мировые центры программы",hubsD:"Центры программы Day of AI в 17 странах и регионах",openDoc:"Открыть",dlDoc:"Скачать",watch:"Смотреть видео",readFull:"Читать полностью",backHome:"← На главную",backNews:"← К списку новостей",origEn:"Английский оригинал",noFullText:"Публичный полный текст отсутствует",famDocs:"Документы набора",famVideos:"Видео и семейные руководства",guidesWord:"Семейные руководства"}
 };
+BST.zh.hubVisit="直达来源";BST.zh.gamesT="游戏与互动";BST.zh.gamesD="Day of AI 官方课堂竞答游戏 Trivia Time：老师带全班一起玩，在答题中认识 AI。6 个现在可以玩，12 个已归档下线。";BST.zh.gamesPlay="去玩这个游戏";BST.zh.gamesHow="读出题目、全班讨论、集体作答；答对越快分越高，每题最高 1000 分。";BST.zh.gamesGone="已下线（源站已归档）";
+BST.en.hubVisit="Visit the hub";BST.en.gamesT="Games & Interactives";BST.en.gamesD="Day of AI's official Trivia Time classroom quiz games, played together as a whole class: 6 are playable now, 12 have been archived.";BST.en.gamesPlay="Play this game";BST.en.gamesHow="Read each question aloud, discuss it as a class, then answer as a group — faster correct answers score more, up to 1,000 points per question.";BST.en.gamesGone="Archived — no longer playable";
+BST.fr.hubVisit="Voir le centre";BST.fr.gamesT="Jeux et activités interactives";BST.fr.gamesD="Les jeux de quiz officiels Trivia Time de Day of AI, à jouer avec toute la classe : 6 sont jouables, 12 ont été archivés.";BST.fr.gamesPlay="Jouer à ce jeu";BST.fr.gamesHow="Lisez chaque question à voix haute, discutez-en en classe, puis répondez en groupe — plus la bonne réponse est rapide, plus elle rapporte de points (1 000 par question au maximum).";BST.fr.gamesGone="Archivé — n'est plus jouable";
+BST.de.hubVisit="Zum Programmzentrum";BST.de.gamesT="Spiele & Interaktives";BST.de.gamesD="Die offiziellen Trivia-Time-Quizspiele von Day of AI für die ganze Klasse: 6 sind jetzt spielbar, 12 wurden archiviert.";BST.de.gamesPlay="Dieses Spiel spielen";BST.de.gamesHow="Jede Frage laut vorlesen, in der Klasse besprechen und gemeinsam beantworten — schnellere richtige Antworten geben mehr Punkte, bis zu 1.000 pro Frage.";BST.de.gamesGone="Archiviert — nicht mehr spielbar";
+BST.ja.hubVisit="拠点ページへ";BST.ja.gamesT="ゲームとインタラクティブ";BST.ja.gamesD="Day of AI公式のクラス向けクイズゲーム「Trivia Time」：6本は今すぐ遊べ、12本はアーカイブ済みです。";BST.ja.gamesPlay="このゲームで遊ぶ";BST.ja.gamesHow="問題を声に出して読み、クラスで話し合ってからグループで答えます。正解が速いほど高得点、1問最大1,000点。";BST.ja.gamesGone="アーカイブ済み（現在は遊べません）";
+BST.ko.hubVisit="허브 방문하기";BST.ko.gamesT="게임과 인터랙티브";BST.ko.gamesD="Day of AI 공식 교실 퀴즈 게임 Trivia Time: 지금 6개를 즐길 수 있고 12개는 보관되었습니다.";BST.ko.gamesPlay="이 게임 하기";BST.ko.gamesHow="문제를 소리 내어 읽고 반 친구들과 토론한 뒤 함께 답하세요. 빨리 맞힐수록 점수가 높고, 문제당 최대 1,000점입니다.";BST.ko.gamesGone="보관됨 — 더 이상 플레이할 수 없음";
+BST.es.hubVisit="Visitar el centro";BST.es.gamesT="Juegos e interactivos";BST.es.gamesD="Los juegos oficiales de preguntas Trivia Time de Day of AI para jugar en clase: 6 están disponibles y 12 han sido archivados.";BST.es.gamesPlay="Jugar a este juego";BST.es.gamesHow="Lean cada pregunta en voz alta, coméntenla en clase y respondan en grupo: las respuestas correctas más rápidas valen más, hasta 1.000 puntos por pregunta.";BST.es.gamesGone="Archivado: ya no se puede jugar";
+BST.ru.hubVisit="Перейти к центру";BST.ru.gamesT="Игры и интерактив";BST.ru.gamesD="Официальные классные викторины Day of AI «Trivia Time»: 6 игр доступны сейчас, 12 отправлены в архив.";BST.ru.gamesPlay="Играть в эту игру";BST.ru.gamesHow="Зачитайте каждый вопрос вслух, обсудите его всем классом и отвечайте группой: чем быстрее правильный ответ, тем больше очков — до 1 000 за вопрос.";BST.ru.gamesGone="В архиве — больше недоступна";
 function BT(){return BST[langA]||BST.en;}
 function BT2(){return (pair&&langB!==langA)?(BST[langB]||BST.en):null;}
 function pickL(o,base){
@@ -1500,7 +1563,7 @@ var RESEARCH=[
 {key:"school-leaders-one-pager",title_en:"School Leaders One-Pager",title_zh:"校长一页纸",desc_en:"A one-page introduction to Day of AI for school leaders, as a PDF and an editable Word document.",desc_zh:"面向学校领导者的一页纸介绍，提供 PDF 版与可编辑的 Word 版。",files:[{id:"1PqjyJaqZutZXl9BAtwStMeSuTzpq3eRo",fmt:"PDF"},{id:"1pbzF2EK6qWg1xlvTmseEnKY4L7Ja9xmS",fmt:"DOCX"}]},
 {key:"students-first-act",title_en:"The STUDENTS FIRST Act",title_zh:"《STUDENTS FIRST 法案》",desc_en:"The full text of the STUDENTS FIRST Act (S.2026), the bill drafted through the Day of AI Student Senate programme.",desc_zh:"《STUDENTS FIRST 法案》（S.2026）全文——由 Day of AI 学生参议院项目起草的法案文本。",files:[{id:"1mwR7MZ-zWGprX9emEirZSyHMy54RgLDQ",fmt:"PDF"}]},
 {key:"hollands-breazeal-2024",title_en:"Establishing AI Literacy before Adopting AI",title_zh:"《在采用 AI 之前先建立 AI 素养》",desc_en:"Hollands & Breazeal, The Science Teacher 91(2), 35–42 (2024): establishing AI literacy before adopting AI in schools.",desc_zh:"Hollands 与 Breazeal 发表于《The Science Teacher》91(2)，35–42 页（2024）的论文：主张在学校采用 AI 之前先建立 AI 素养。",files:[{id:"1RNFzLkI3JL7YTIfj8Z2W2eq-XsgJXJoN",fmt:"PDF"}]},
-{key:"breazeal-2023",title_en:"Day of AI: Innovating Pedagogical Practices to Bring AI Literacy to Classrooms at Scale",title_zh:"《Day of AI：创新教学实践，将 AI 素养大规模带入课堂》",desc_en:"Conference paper, AIET 2023.",desc_zh:"AIET 2023 会议论文。",cite:"Breazeal, C., Du, X., Abelson, H., Klopfer, E., & Park, H.W. (2023). Day of AI: Innovating Pedagogical Practices to Bring AI Literacy to Classrooms at Scale. In Schlippe, T., Cheng, E.C.K., & Wang, T. (eds), Artificial Intelligence in Education Technologies: New Development and Innovative Practices (AIET 2023), Lecture Notes on Data Engineering and Communications Technologies, vol. 190, pp. 267–281. Springer, Singapore. DOI: 10.1007/978-981-99-7947-9_20"}
+{key:"breazeal-2023",title_en:"Day of AI: Innovating Pedagogical Practices to Bring AI Literacy to Classrooms at Scale",title_zh:"《Day of AI：创新教学实践，将 AI 素养大规模带入课堂》",desc_en:"Conference paper, AIET 2023.",desc_zh:"AIET 2023 会议论文。",cite:"Breazeal, C., Du, X., Abelson, H., Klopfer, E., & Park, H.W. (2023). Day of AI: Innovating Pedagogical Practices to Bring AI Literacy to Classrooms at Scale. In Schlippe, T., Cheng, E.C.K., & Wang, T. (eds), Artificial Intelligence in Education Technologies: New Development and Innovative Practices (AIET 2023), Lecture Notes on Data Engineering and Communications Technologies, vol. 190, pp. 267–281. Springer, Singapore. DOI: 10.1007/978-981-99-7947-9_20",doi:"10.1007/978-981-99-7947-9_20",doiUrl:"https://link.springer.com/chapter/10.1007/978-981-99-7947-9_20"}
 ];
 var FAM_DOCS=[
 {key:"family-implementation-guide",title_en:"Family Toolkit Implementation Guide",title_zh:"家庭工具包实施指南",desc_en:"The implementation guide for the AI Literacy Toolkit for Families, created by Day of AI with Common Sense Media.",desc_zh:"《家庭 AI 素养工具包》实施指南，由 Day of AI 与 Common Sense Media 合作推出。",files:[{id:"1GWnqLcAHFtAhzctY0RN0-UnXmLcvXv2I",fmt:"PDF"}]},
@@ -1523,6 +1586,7 @@ function boardHead(titleKey,descKey,count){
   h+='<p class="board-desc">'+esc(t[descKey])+'</p>';
   return h;
 }
+var GAMES=[{name:"Winter Wonderland - December 6",url:"https://dayofai.org/games/trivia/winter-wonderland-november-29",play:1},{name:"How Computers Learn",url:"https://dayofai.org/games/trivia/how-computers-learn",play:1},{name:"The Nature of Humans and of AI",url:"https://dayofai.org/games/trivia/the-nature-of-humans-and-of-ai",play:1},{name:"Reasoning",url:"https://dayofai.org/games/trivia/reasoning",play:1},{name:"Data",url:"https://dayofai.org/games/trivia/data",play:1},{name:"The Choice to Use AI",url:"https://dayofai.org/games/trivia/the-choice-to-use-ai",play:1},{name:"Week of November 29",url:"https://dayofai.org/games/trivia/week-of-november-29",play:0},{name:"Friendsgiving November 22",url:"https://dayofai.org/games/trivia/friendsgiving-november-15-28",play:0},{name:"Week of November 8",url:"https://dayofai.org/games/trivia/week-of-november-8",play:0},{name:"Week of November 1",url:"https://dayofai.org/games/trivia/week-of-november-1",play:0},{name:"Halloween Edition",url:"https://dayofai.org/games/trivia/halloween-edition",play:0},{name:"Week of October 19",url:"https://dayofai.org/games/trivia/week-of-october-19",play:0},{name:"World Food Day",url:"https://dayofai.org/games/trivia/world-food-day",play:0},{name:"Week of October 5th",url:"https://dayofai.org/games/trivia/week-of-october-5th",play:0},{name:"Week of September 28th",url:"https://dayofai.org/games/trivia/week-of-september-28th",play:0},{name:"Week of September 21st",url:"https://dayofai.org/games/trivia/week-of-september-21th",play:0},{name:"Week of September 14th",url:"https://dayofai.org/games/trivia/week-of-september-14th",play:0},{name:"Week of September 7th",url:"https://dayofai.org/games/trivia/week-of-september-7th",play:0}];
 function renderBoardNav(){
   var grid=document.getElementById("boardNav"); if(!grid)return;
   var t=BT(), t2=BT2();
@@ -1533,7 +1597,8 @@ function renderBoardNav(){
     ["research","researchT","researchD",RESEARCH.length],
     ["family","familyT","familyD",FAM_DOCS.length+FAM_VIDEOS.length],
     ["news","newsT","newsD",NEWS.length],
-    ["hubs","hubsT","hubsD",HUBS.length]
+    ["hubs","hubsT","hubsD",HUBS.length],
+    ["games","gamesT","gamesD",GAMES.length]
   ];
   grid.innerHTML=defs.map(function(d){
     var sub=(t2&&t2[d[1]]&&t2[d[1]]!==t[d[1]])?'<span class="board-sub2">'+esc(t2[d[1]])+'</span>':"";
@@ -1556,7 +1621,12 @@ function docCard(o){
   var dsub=pickL2(o,"desc");
   if(dsub)h+='<p class="meta">'+esc(dsub)+'</p>';
   if(o.cite){
-    h+='<p class="cite">'+esc(o.cite)+'</p><p><span class="mat-soon">'+esc(t.noFullText)+'</span></p>';
+    var citeHtml=esc(o.cite);
+    if(o.doi){
+      var doiTxt=esc("DOI: "+o.doi);
+      citeHtml=citeHtml.replace(doiTxt,'DOI: <a href="'+o.doiUrl+'" target="_blank" rel="noopener">'+esc(o.doi)+'</a>');
+    }
+    h+='<p class="cite">'+citeHtml+'</p><p><span class="mat-soon">'+esc(t.noFullText)+'</span></p>';
   }
   if(o.files){
     h+='<div class="doc-actions">'+o.files.map(function(f){
@@ -1609,7 +1679,8 @@ function hubsHtml(){
       }).join("")+'</div>';
     }
     return '<article class="card hub-card" id="hub-'+hi+'"><span class="bar" style="background:var(--brand)"></span><h3>'+esc(hb.name)+'</h3>'
-      +chips+'<p class="meta">'+esc(hb.summary)+'</p></article>';
+      +chips+'<p class="meta">'+esc(hb.summary)+'</p>'
+      +'<p class="doc-actions"><a class="mat-btn" href="'+hb.url+'" target="_blank" rel="noopener" data-hit="open" data-key="hub-'+hi+'">'+esc(BT().hubVisit)+'</a></p></article>';
   }).join("");
   return boardHead("hubsT","hubsD",HUBS.length)+'<div class="cards">'+cards+'</div>';
 }
@@ -1617,6 +1688,20 @@ function bindBoard(view){
   view.querySelectorAll("[data-home]").forEach(function(b){b.addEventListener("click",closeReader);});
   view.querySelectorAll("[data-news]").forEach(function(b){b.addEventListener("click",function(){openNewsPost(b.getAttribute("data-news"));});});
   view.querySelectorAll("[data-hit]").forEach(function(a){a.addEventListener("click",function(){hit(a.getAttribute("data-hit"),a.getAttribute("data-key")||"");});});
+}
+function gamesHtml(){
+  var t=BT();
+  var cards=GAMES.map(function(g,gi){
+    var h='<article class="card game-card" id="game-'+gi+'"><span class="bar" style="background:var(--brand)"></span><h3>'+esc(g.name)+'</h3>';
+    if(g.play){
+      h+='<p class="meta">'+esc(t.gamesHow)+'</p>'
+        +'<p class="doc-actions"><a class="mat-btn" href="'+g.url+'" target="_blank" rel="noopener" data-hit="open" data-key="game-'+gi+'">'+esc(t.gamesPlay)+'</a></p>';
+    }else{
+      h+='<p><span class="mat-soon">'+esc(t.gamesGone)+'</span></p>';
+    }
+    return h+'</article>';
+  }).join("");
+  return boardHead("gamesT","gamesD",GAMES.length)+'<div class="cards">'+cards+'</div>';
 }
 function renderBoard(key,scroll){
   boardOpen=key;
@@ -1627,6 +1712,7 @@ function renderBoard(key,scroll){
   else if(key==="family")h+=familyHtml();
   else if(key==="news")h+=newsListHtml();
   else if(key==="hubs")h+=hubsHtml();
+  else if(key==="games")h+=gamesHtml();
   view.innerHTML=h;
   view.classList.add("open");
   bindBoard(view);
