@@ -74,6 +74,28 @@
       if (b) b.click();
     }
   } catch (e) {}
+  /* Day of AI 板块直达：/day-of-ai/?board=<research|family|news|hubs|games>[&news=<slug>][#条目锚点]。
+     板块与条目都是该站已公开页上原有的按钮与锚点，这里只代读者点开并定位。 */
+  try {
+    var qp = new URLSearchParams(location.search), board = qp.get('board'), news = qp.get('news');
+    if (board && /^[a-z]+$/.test(board)) {
+      var tries = 0, timer = setInterval(function () {
+        var b = document.querySelector('[data-board="' + board + '"]');
+        if (!b) { if (++tries > 40) clearInterval(timer); return; }
+        clearInterval(timer); b.click();
+        setTimeout(function () {
+          if (news) {
+            var nb = document.querySelector('[data-news="' + news.replace(/"/g, '') + '"]');
+            if (nb) { nb.click(); return; }
+          }
+          if (location.hash.length > 1) {
+            var el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+            if (el) el.scrollIntoView({ behavior: 'instant', block: 'center' });
+          }
+        }, 800);
+      }, 250);
+    }
+  } catch (e) {}
   /* 动态渲染的条目锚点：载入后按 # 再定位一次。 */
   if (location.hash.length > 1) {
     var target = document.getElementById(decodeURIComponent(location.hash.slice(1)));

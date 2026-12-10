@@ -35,6 +35,7 @@ footer{border-top:1px solid var(--line);margin-top:52px;padding:26px 0 42px;colo
 <section id="results"></section>
 <section><h2 id="h-stations"></h2><div class="chips" id="stations"></div></section>
 <section><h2 id="h-persons"></h2><p class="note" id="persons-note"></p><div class="chips" id="persons"></div></section>
+<section><h2 id="h-works"></h2><p class="note" id="works-note"></p><div class="chips" id="works"></div></section>
 <section><h2 id="h-methods"></h2><div id="methods"></div></section>
 </main>
 <footer><p id="foot"></p></footer>
@@ -48,7 +49,8 @@ var S=en?{
  t:'Catalogue and Search',home:'Zetao Wu AI Theatre Library',
  scope:'One public index for the sections now open: their names, sub-sections, methods, and the titles of works and entries, with markers, by the words in each public entry, for the people and methods it mentions. It does not contain sections not yet open, nor the full text of books or course lessons — for full text, use the search inside each section.',
  ph:'A person, a method, a work, a title…',go:'Search',stations:'Open sections',persons:'People',
- personsNote:'Each name leads to everything in the open sections that belongs to or mentions that person, and from there back into any section.',
+ personsNote:'Each name leads to the entries in the open sections that mention that person — for the five masters, their own section entire as well — and from there back into any section. Mentions are marked by the words in each public entry.',
+ works:'Works',worksNote:'One entrance per work, for the works whose entries can be gathered with certainty: editions, productions, films and research stay listed entry by entry, never merged into one version. Works not yet gathered here remain searchable by title.',
  methods:'Methods',results:'Results',none:'Nothing in the open sections matches. Sections not yet open have no entrance here.',
  shown:function(n,total){return n<total?('Showing '+n+' of '+total+'.'):total+' entries.'},
  all:function(n){return 'The index now holds '+n+' public titles.'},
@@ -57,7 +59,8 @@ var S=en?{
  t:'全馆目录与搜索',home:'吴泽涛AI戏剧图书馆',
  scope:'已开放栏目共用同一份公开索引：各栏名称、栏目、方法、作品与条目标题，并按条目公开文字中的用词标明提到的人物与方法。未开放的栏目不在内，书刊与课程正文不在内——查正文请用各栏自己的站内检索。',
  ph:'人物、方法、作品、标题……',go:'搜索',stations:'现已开放',persons:'人物',
- personsNote:'点一个名字，见已开放各栏中属于他或提到他的全部条目，并可从那里走回任何一栏。',
+ personsNote:'点一个名字，见已开放各栏中提到他的条目——五位大师并含其本栏全部条目——并可从那里走回任何一栏。提及按条目公开文字中的用词标记。',
+ works:'作品',worksNote:'一作品一个入口，先收可确证归拢的：版本、演出、影像与研究逐条分列，不并作一版。尚未归拢的作品仍可按标题搜到。',
  methods:'方法',results:'结果',none:'已开放栏目中没有相符的。未开放的栏目在这里没有入口。',
  shown:function(n,total){return n<total?('共 '+total+' 条，先列 '+n+' 条。'):'共 '+total+' 条。'},
  all:function(n){return '索引现收公开标题 '+n+' 条。'},
@@ -67,7 +70,7 @@ document.documentElement.lang=en?'en':'zh-CN';
 document.title=S.t+'｜'+S.home;
 function set(id,v){document.getElementById(id).textContent=v}
 set('t',S.t);set('scope',S.scope);set('go',S.go);set('h-stations',S.stations);
-set('h-persons',S.persons);set('persons-note',S.personsNote);set('h-methods',S.methods);set('foot',S.foot);
+set('h-persons',S.persons);set('persons-note',S.personsNote);set('h-works',S.works);set('works-note',S.worksNote);set('h-methods',S.methods);set('foot',S.foot);
 var home=document.getElementById('home');home.textContent=S.home;home.href='/'+L;
 var q=document.getElementById('q');q.placeholder=S.ph;q.setAttribute('aria-label',S.ph);
 var st={};X.stations.forEach(function(s){st[s.id]=s});
@@ -75,6 +78,7 @@ function name(o){return en?(o.en||o.zh):o.zh}
 function chip(parent,href,text){var a=document.createElement('a');a.href=href;a.textContent=text;parent.appendChild(a);return a}
 X.stations.forEach(function(s){chip(document.getElementById('stations'),s.url,name(s))});
 X.persons.forEach(function(p){chip(document.getElementById('persons'),'/catalogue/?person='+p.id+(en?'&lang=en':''),name(p))});
+(X.works||[]).forEach(function(w){chip(document.getElementById('works'),'/catalogue/?work='+w.id+(en?'&lang=en':''),name(w))});
 var mbox=document.getElementById('methods');
 X.stations.forEach(function(s){
  var ms=X.methods.filter(function(m){return m.station===s.id});if(!ms.length)return;
@@ -83,9 +87,10 @@ X.stations.forEach(function(s){
  ms.forEach(function(m){chip(c,'/catalogue/?method='+m.id+(en?'&lang=en':''),name(m))});
 });
 /* entries: [station,kind,secZh,secEn,zh,en,url,persons,methods] */
-function render(list,heading){
+function render(list,heading,note){
  var box=document.getElementById('results');box.innerHTML='';
  var h=document.createElement('h2');h.textContent=heading;box.appendChild(h);
+ if(note){var np=document.createElement('p');np.className='note';np.textContent=note;box.appendChild(np)}
  if(!list.length){var p=document.createElement('p');p.textContent=S.none;box.appendChild(p);set('count','');return}
  var shown=list.slice(0,2000);set('count',S.shown(shown.length,list.length));
  X.stations.forEach(function(s){
@@ -103,13 +108,16 @@ function render(list,heading){
   box.appendChild(ul);
  });
 }
-var person=P.get('person'),method=P.get('method'),query=(P.get('q')||'').trim();
+var person=P.get('person'),method=P.get('method'),work=P.get('work'),query=(P.get('q')||'').trim();
 if(person){
  var p=X.persons.filter(function(x){return x.id===person})[0];
  if(p)render(X.entries.filter(function(e){return (','+e[7]+',').indexOf(','+person+',')>=0}),name(p));
 }else if(method){
  var m=X.methods.filter(function(x){return x.id===method})[0];
  if(m)render(X.entries.filter(function(e){return (','+e[8]+',').indexOf(','+method+',')>=0||e[6]===m.url}),name(m)+' · '+name(st[m.station]));
+}else if(work){
+ var w=(X.works||[]).filter(function(x){return x.id===work})[0];
+ if(w){var by={};X.entries.forEach(function(e){by[e[6]]=e});render(w.urls.map(function(u){return by[u]}).filter(Boolean),name(w),en?w.noteEn:w.noteZh)}
 }else if(query){
  q.value=query;
  var terms=query.toLowerCase().split(/\s+/);
