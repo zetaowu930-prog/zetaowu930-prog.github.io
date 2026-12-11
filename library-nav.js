@@ -69,9 +69,12 @@
   /* Day of AI 单元直达：/day-of-ai/?unit=<slug> 打开该单元。 */
   try {
     var unit = new URLSearchParams(location.search).get('unit');
-    if (unit) {
-      var b = document.querySelector('[data-open="' + unit.replace(/"/g, '') + '"]');
-      if (b) b.click();
+    if (here === 'day-of-ai' && unit && /^[a-z0-9-]+$/.test(unit)) {
+      var ut = 0, utimer = setInterval(function () {
+        var b = document.querySelector('[data-open="' + unit + '"]');
+        if (!b) { if (++ut > 40) clearInterval(utimer); return; }
+        clearInterval(utimer); b.click();
+      }, 250);
     }
   } catch (e) {}
   /* Day of AI 板块直达：/day-of-ai/?board=<research|family|news|hubs|games>[&news=<slug>][#条目锚点]。
