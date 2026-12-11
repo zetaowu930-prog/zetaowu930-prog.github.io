@@ -1,0 +1,51 @@
+{
+  "name": "Day of AI 双语课程",
+  "short_name": "Day of AI",
+  "description": "MIT RAISE 的 Day of AI 免费课程 · 中英双语对照学习 — A free bilingual (English–Chinese) Day of AI curriculum from MIT RAISE for kids from Pre-K to high school.",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "id": "/day-of-ai/",
+  "start_url": "/day-of-ai/",
+  "scope": "/day-of-ai/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F4F7FF",
+  "theme_color": "#2B4BD8",
+  "categories": [
+    "education",
+    "kids",
+    "books"
+  ],
+  "icons": [
+    {
+      "src": "assets/icon-144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
