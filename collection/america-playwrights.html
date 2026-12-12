@@ -1,6 +1,6 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>美国戏剧人物 · 剧作家与音乐剧作者 · 吴泽涛AI戏剧图书馆</title><style>body{font-family:'Noto Serif SC','Songti SC',Georgia,serif;max-width:980px;margin:0 auto;padding:24px 18px 60px;line-height:1.75;color:#222;font-size:16px}a{color:#14665c}article{border-top:1px solid #ddd;padding:14px 0}h1{font-size:28px;font-weight:600;line-height:1.3}h2{font-size:20px;font-weight:600}h3{font-size:17px;font-weight:600}input{padding:9px;font:inherit;margin:4px 0}input[type=search]{width:100%;box-sizing:border-box}.n{color:#666;font-size:14px}.entrance{background:#eef5f2;border:1px solid #14665c;border-radius:12px;padding:16px 20px;margin:24px 0}.letters a{margin-right:10px;font-weight:600}li{margin:4px 0}</style></head><body><script src="/library-nav.js"></script><p><a href="index.html">本馆目录</a> · <a href="search.html">搜索与筛选</a> · <a href="people.html">人物 A–Z、概念与机构</a> · <a href="america-people.html">美国戏剧人物</a></p><h1>美国戏剧人物 · 剧作家与音乐剧作者</h1>
 <p>这一页的人，来源中都明确记下了这一项工作。点名字，回美国戏剧人物总名录看生卒（如有）、作品或舞台记录（如有）和资料入口。</p>
-<h2>名录 <span class="n">162 人</span></h2>
+<h2>名录 <span class="n"><span data-ac="total">162</span> 人</span></h2>
 <p><input type="search" id="q" placeholder="在这一页找人：输入英文名、别名或中文暂译" aria-label="在这一页找人"></p><p id="qn" class="n"></p>
 <section class="azsec"><h3>A</h3><ul>
 <li data-search="adolph green  剧作家与音乐剧作者"><a href="america-people.html#us-adolph-green">Adolph Green</a></li>
@@ -218,4 +218,10 @@ q.addEventListener('input',()=>{const s=q.value.trim().toLowerCase();let n=0;
 document.querySelectorAll('[data-search]').forEach(el=>{const show=!s||el.dataset.search.includes(s);el.style.display=show?'':'none';if(show)n++;});
 document.querySelectorAll('.azsec').forEach(sec=>{sec.style.display=[...sec.querySelectorAll('li')].some(li=>li.style.display!=='none')?'':'none';});
 qn.textContent=s?('找到 '+n+' 人'):'';});
-</script></body></html>
+</script><script>(function(){var A=[].slice.call(document.querySelectorAll("article")),L=[].slice.call(document.querySelectorAll("li[data-search]"));
+function ext(a){return !!a.querySelector('a[href^="http"]')}
+function h2n(i){var h=document.querySelectorAll("h2")[i],n=0,e=h;while(e){e=e.nextElementSibling;if(!e||e.tagName==="H2")break;if(e.tagName==="ARTICLE")n++;n+=e.querySelectorAll?e.querySelectorAll("article").length:0}return n}
+var C={total:A.length||L.length,ext:A.filter(ext).length,noext:A.filter(function(a){return !ext(a)}).length,person:A.filter(function(a){return a.dataset.entityType==="person"}).length,rest0:A.length-h2n(0)};
+document.querySelectorAll("[data-ac]").forEach(function(x){var k=x.dataset.ac,v=k.indexOf("h2:")===0?h2n(+k.slice(3)):k.indexOf("cat:")===0?A.filter(function(a){return a.dataset.acCat===k.slice(4)}).length:C[k];x.textContent=v.toLocaleString("en-US")});
+document.querySelectorAll("[data-ac-fetch]").forEach(function(x){fetch(x.dataset.acFetch).then(function(r){return r.text()}).then(function(u){var d=new DOMParser().parseFromString(u,"text/html"),n=d.querySelectorAll(x.dataset.acSel||"article").length;if(n)x.textContent=n.toLocaleString("en-US")}).catch(function(){})});
+})();</script></body></html>
