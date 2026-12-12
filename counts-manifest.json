@@ -5,8 +5,8 @@
   "day-of-ai/index.html": "collection/t0.html"
  },
  "search": {
-  "total": 21572,
-  "col": 16801,
+  "total": 21585,
+  "col": 16814,
   "let": 887,
   "am": 2244,
   "e": 1640
@@ -277,7 +277,7 @@
   },
   "collection/search.html": {
    "kind": "search",
-   "count": 21572
+   "count": 21585
   },
   "collection/stanislavski-letters.html": {
    "kind": "counted",
@@ -316,12 +316,12 @@
   },
   "collection/t2-1-1.html": {
    "kind": "counted",
-   "count": 86,
+   "count": 88,
    "sel": "article"
   },
   "collection/t2-2-1.html": {
    "kind": "counted",
-   "count": 447,
+   "count": 449,
    "sel": "article"
   },
   "collection/t2-2-2.html": {
@@ -341,7 +341,7 @@
   },
   "collection/t3-1-1.html": {
    "kind": "counted",
-   "count": 114,
+   "count": 116,
    "sel": "article"
   },
   "collection/t3-1-2.html": {
@@ -381,7 +381,7 @@
   },
   "collection/t3-2-1.html": {
    "kind": "counted",
-   "count": 28,
+   "count": 29,
    "sel": "article"
   },
   "collection/t3-2-2.html": {
@@ -411,7 +411,7 @@
   },
   "collection/t5-2-1.html": {
    "kind": "counted",
-   "count": 322,
+   "count": 324,
    "sel": "article"
   },
   "collection/t5-2-2.html": {
@@ -451,7 +451,7 @@
   },
   "collection/t6-1-1.html": {
    "kind": "counted",
-   "count": 167,
+   "count": 168,
    "sel": "article"
   },
   "collection/t6-1-2.html": {
@@ -476,7 +476,7 @@
   },
   "collection/t7-1-1.html": {
    "kind": "counted",
-   "count": 294,
+   "count": 296,
    "sel": "article"
   },
   "collection/t7-2-1.html": {
@@ -501,7 +501,7 @@
   },
   "collection/t9-1-1.html": {
    "kind": "counted",
-   "count": 147,
+   "count": 148,
    "sel": "article"
   },
   "collection/t9-1-2.html": {
