@@ -423,7 +423,21 @@ button.card{font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%
 .live-stat span{display:block;font-size:.9rem;color:var(--muted);font-weight:800;margin-top:4px}
 .live-stat .ls-sub{font-size:.8rem;font-weight:700}
 </style>
-</head>
+<!-- linkfix-style v3 --><style>
+span.tag,span.entry-type,span.badge,span.chip,span.device-tag,.mat-soon{
+ border:0!important;background:transparent!important;border-radius:0!important;
+ padding:0!important;box-shadow:none!important}
+span.tag{font-size:13px;opacity:.72;margin-right:8px}
+span.entry-type{font-size:12px;opacity:.75;margin-right:8px}
+a.linkfix-main{display:inline-block;margin:8px 6px 8px 0;padding:9px 18px;
+ border-radius:999px;font-size:17px;font-weight:700;line-height:1.35;
+ text-decoration:none;background:#0b5cad;color:#fff!important;border:2px solid #0b5cad}
+a.linkfix-main:hover,a.linkfix-main:focus{text-decoration:underline}
+a.linkfix-main span.tag,a.linkfix-main span.entry-type{border:0;padding:0;
+ font-size:inherit;opacity:1;color:inherit;margin-right:0}
+a.linkfix-catalogue{background:transparent;color:inherit!important;border-color:currentColor}
+a.linkfix-src{font-size:17px;font-weight:700;text-underline-offset:3px}
+</style></head>
 <body>
 <!-- wu-frame:start -->
 <style data-wu-frame-style>
