@@ -10,57 +10,51 @@
     ],
     [
         "collection",
-        "戏剧家",
-        "Theatre Makers",
-        "/collection/index.html#s1"
-    ],
-    [
-        "collection",
-        "表演、导演与演员训练",
-        "Acting, Directing and Training",
-        "/collection/index.html#s2"
-    ],
-    [
-        "collection",
-        "戏剧史与世界戏剧",
-        "Theatre History and World Theatre",
-        "/collection/index.html#s3"
-    ],
-    [
-        "collection",
-        "戏剧文学",
-        "Dramatic Literature",
-        "/collection/index.html#s4"
-    ],
-    [
-        "collection",
-        "表演形态",
-        "Performance Forms",
-        "/collection/index.html#s5"
-    ],
-    [
-        "collection",
-        "剧场艺术与演出",
-        "Stagecraft and Performance",
-        "/collection/index.html#s6"
-    ],
-    [
-        "collection",
-        "戏剧教育与应用戏剧",
-        "Drama Education and Applied Theatre",
-        "/collection/index.html#s7"
+        "契诃夫 · 斯坦尼斯拉夫斯基 · 梅耶荷德 · 瓦赫坦戈夫 · 布莱希特",
+        "Chekhov · Stanislavski · Meyerhold · Vakhtangov · Brecht",
+        "/collection/index.html#five"
     ],
     [
         "collection",
         "人工智能与戏剧",
         "Artificial Intelligence and Theatre",
-        "/collection/index.html#s8"
+        "/collection/index.html#ai"
     ],
     [
         "collection",
-        "戏剧学与参考工具",
-        "Theatre Studies and Reference",
-        "/collection/index.html#s9"
+        "戏剧辞书",
+        "Theatre Dictionaries",
+        "/collection/index.html#dict"
+    ],
+    [
+        "collection",
+        "训练",
+        "Training",
+        "/collection/index.html#training"
+    ],
+    [
+        "collection",
+        "世界各地的戏剧",
+        "Theatre Around the World",
+        "/collection/index.html#world"
+    ],
+    [
+        "collection",
+        "戏曲、偶剧、舞蹈与歌剧",
+        "Forms of Performance",
+        "/collection/index.html#forms"
+    ],
+    [
+        "collection",
+        "舞台美术与演出",
+        "Stagecraft and Performance",
+        "/collection/index.html#stage"
+    ],
+    [
+        "collection",
+        "儿童教育与戏剧治疗",
+        "Education and Therapy",
+        "/collection/index.html#edu"
     ],
     [
         "collection",
@@ -103,7 +97,7 @@
     var home = document.createElement('a'); home.className = 'wu-home';
     home.href = '/' + L; home.textContent = en ? 'Zetao Wu AI Theatre Library' : '吴泽涛AI戏剧图书馆';
     var cat = document.createElement('a'); cat.className = 'wu-cat';
-    cat.href = '/collection/'; cat.textContent = en ? 'Collection · People · Search' : '馆内分类 · 人物 · 搜索';
+    cat.href = '/collection/'; cat.textContent = en ? 'Collection · People · Search' : '本馆目录 · 人物 · 搜索';
     var form = document.createElement('form'); form.action = '/collection/search.html'; form.method = 'get';
     if (en) { var h = document.createElement('input'); h.type = 'hidden'; h.name = 'lang'; h.value = 'en'; form.appendChild(h); }
     var input = document.createElement('input'); input.type = 'search'; input.name = 'q';
