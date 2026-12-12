@@ -106,7 +106,7 @@ books,104,Systemic Dramaturgy: A Handbook for the Digital Age,https://zetaowu930
 books,105,Voidopolis,https://zetaowu930-prog.github.io/ai-theatre/#i-cf543b2a60d2,Unverified,目录指向 MIT Press 增强现实图书，页面请求失败，未核实公开整书。,2026-12-12
 books,106,"The Worlds I See: Curiosity, Exploration, and Discovery at the Dawn of AI",https://zetaowu930-prog.github.io/ai-theatre/#i-9bd51e746593,Unverified,目录指向 Macmillan 书介，页面访问失败，未核实授权开放的完整回忆录。,2026-12-12
 books,107,La comunicación literaria y teatral en la aldea global con la inteligencia artificial pisando los talones,https://zetaowu930-prog.github.io/ai-theatre/#i-9bee51955352,Unverified,目录指向格拉纳达大学讲座小册 PDF，本次返回 503，全文完整性尚未核实。,2026-12-12
-journals,1,International Journal of Performance Arts and Digital Media,https://zetaowu930-prog.github.io/ai-theatre/#lit-journal-0,Unverified,《国际表演艺术与数字媒体期刊》第22卷第1期创意机器人专号。出版平台受限，未核实整期开放。,2026-12-12
+journals,1,International Journal of Performance Arts and Digital Media,https://zetaowu930-prog.github.io/ai-theatre/#lit-journal-0,Unverified,《国际表演艺术与数字媒体期刊》第21卷第2期可查阿姆斯特丹大学存档的人工智能档案研究单篇。第22卷第1期创意机器人专号整期未核实。,2026-12-12
 journals,2,TDR: The Drama Review,https://zetaowu930-prog.github.io/ai-theatre/#lit-journal-1,Unverified,TDR 期刊目录及《Training Humans Not Machines》《Performing AI》两篇论文可读。整期权限未核实。,2026-12-12
 journals,3,Contemporary Theatre Review,https://zetaowu930-prog.github.io/ai-theatre/#lit-journal-2,Unverified,《当代戏剧评论》第33卷第1–2期可查 Joe Parslow 数字变装论文作者存档，未核实整期开放。,2026-12-12
 journals,4,Performance Research,https://zetaowu930-prog.github.io/ai-theatre/#lit-journal-3,Unverified,《Performance Research》第29卷第4–5期的音乐剧人工智能论文受出版平台访问限制，未核实公开全文。,2026-12-12
@@ -131,7 +131,7 @@ journals,22,《戏剧艺术》（上海戏剧学院学报）,https://zetaowu930-
 journals,23,《北京舞蹈学院学报》,https://zetaowu930-prog.github.io/ai-theatre/#lit-journal-27,Unverified,《北京舞蹈学院学报》期刊目录可查，2026年第3期人工智能与舞蹈专题全文权限未核实。,2026-12-12
 journals,24,Journal of Artificial Intelligence Research,https://zetaowu930-prog.github.io/ai-theatre/#i-62891eb63446,Unverified,《Journal of Artificial Intelligence Research》原记录指向第87卷所在刊网，重访返回503，未核实开放过刊。,2026-12-12
 journals,25,Artificial Intelligence Journal,https://zetaowu930-prog.github.io/ai-theatre/#i-f54e126f1cc1,Unverified,《Artificial Intelligence》原链接为期刊介绍。重访返回503，未核实开放整期。,2026-12-12
-journals,26,Computational Linguistics,https://zetaowu930-prog.github.io/ai-theatre/#i-d6ea6227b9fd,Unverified,《Computational Linguistics》刊网和 ACL 过刊入口重访返回503，未核实开放卷期。,2026-12-12
+journals,26,Computational Linguistics,https://zetaowu930-prog.github.io/ai-theatre/#i-d6ea6227b9fd,Unverified,《Computational Linguistics》2026年第52卷第1至3期共33篇。ACL 官方开放档案索引逐篇列有 PDF 校验值，未逐个下载。 档案索引已核，正文页面返回 503，未核实全文访问。,2026-12-12
 papers,1,THEaiTRE: Artificial Intelligence to Write a Theatre Play,https://zetaowu930-prog.github.io/ai-theatre/#lit-paper-1,https://arxiv.org/pdf/2006.14668,已核实公开全文。arXiv 预印本，PDF 共 5 页。,2026-12-12
 papers,2,Towards Intelligent Interactive Theatre: Drama Management as a way of Handling Performance,https://zetaowu930-prog.github.io/ai-theatre/#lit-paper-2,https://arxiv.org/pdf/1909.10371,已核实公开全文。arXiv 预印本，PDF 共 6 页。,2026-12-12
 papers,3,Improvised Comedy as a Turing Test,https://zetaowu930-prog.github.io/ai-theatre/#lit-paper-3,https://arxiv.org/pdf/1711.08819,已核实公开全文。arXiv 预印本，PDF 共 4 页。,2026-12-12
@@ -306,7 +306,7 @@ papers,171,数智技术与人文艺术的交融：后人类主义视域下中国
 conferences,1,IFTR 2025 Performing Carnival!（含 From Archive to AI 联合分会）,https://zetaowu930-prog.github.io/ai-theatre/#lit-conf-0,Unverified,IFTR 2025 兰开斯特大学存档为单场报告记录与一页标题页，未核实论文集。,2026-12-12
 conferences,2,IFTR 2026 What Theatre Does?（舞美工作组）,https://zetaowu930-prog.github.io/ai-theatre/#lit-conf-1,Unverified,IFTR 2026 舞美组原链接已显示2027年内容，未核实墨尔本会议原文。,2026-12-12
 conferences,3,TaPRA 2026：Performance and New Technologies,https://zetaowu930-prog.github.io/ai-theatre/#lit-conf-2,Unverified,TaPRA 2026 可查表演与新技术工作组征稿、会议介绍和主办方说明，未核实公开论文集。,2026-12-12
-conferences,4,MOCO 2026 第10届 Movement and Computing,https://zetaowu930-prog.github.io/ai-theatre/#lit-conf-3,Unverified,MOCO 2026 官网列出 ACM 论文集 DOI 10.1145/3802842。未能复核各篇公开全文。,2026-12-12
+conferences,4,MOCO 2026 第10届 Movement and Computing,https://zetaowu930-prog.github.io/ai-theatre/#lit-conf-3,Unverified,MOCO 2026 官网列出 ACM 论文集 DOI 10.1145/3802842。另附 MIT 项目页链接的会议论文，论文集全文访问未核实。,2026-12-12
 conferences,5,SIBMAS 2026 Shifting Stages,https://zetaowu930-prog.github.io/ai-theatre/#lit-conf-4,Unverified,SIBMAS 2026 可查雷克雅未克会议报道与征稿，未核实论文集。,2026-12-12
 conferences,6,Prague Quadrennial 2023 RARE（第15届）,https://zetaowu930-prog.github.io/ai-theatre/#lit-conf-5,Unverified,2023年布拉格四年展可查官方征集及预告，未核实论文集。,2026-12-12
 conferences,7,ACuTe Peripheries of Performing Arts & New Technologies,https://zetaowu930-prog.github.io/ai-theatre/#lit-conf-6,Unverified,ACuTe 毕尔巴鄂研讨会公开76页活动手册，未核实论文集。,2026-12-12
@@ -326,10 +326,10 @@ conferences,20,数智交互戏剧设计学术交流,https://zetaowu930-prog.gith
 conferences,21,中国演剧的守正与创新学术研讨会,https://zetaowu930-prog.github.io/ai-theatre/#lit-conf-26,Unverified,中央戏剧学院2026年中国演剧研讨会报道公开，未核实完整论文集。,2026-12-12
 conferences,22,ASTR 2025 Conference: Generative Acts,https://zetaowu930-prog.github.io/ai-theatre/#cont1210-conf-01,Unverified,ASTR 2025《Generative Acts》征稿页遇访问验证，未核实公开论文集。,2026-12-12
 conferences,23,CATR2026: 50th Anniversary Conference — Inheritances in Transition,https://zetaowu930-prog.github.io/ai-theatre/#cont1210-conf-02,Unverified,CATR 2026 公开英法双语征稿与分会招募文件，未核实论文集。,2026-12-12
-conferences,24,ACT I – EXPLORING EXPANSION: AI PRACTICES IN THEATER AND BEYOND,https://zetaowu930-prog.github.io/ai-theatre/#i-dd1a00642e60,Unverified,Ars Electronica 2025《ACT I》原链接为讲谈节目。重访返回503，未核实发言全文。,2026-12-12
+conferences,24,ACT I – EXPLORING EXPANSION: AI PRACTICES IN THEATER AND BEYOND,https://zetaowu930-prog.github.io/ai-theatre/#i-dd1a00642e60,Unverified,Ars Electronica 2025《Staged Realities》节目列出 ACT I 主讲人及内容，未核实发言全文。,2026-12-12
 conferences,25,Simposi Internacional Estudis Escènics: Arts en viu i tecnologies incertes（2024）,https://zetaowu930-prog.github.io/ai-theatre/#i-1f4e1c3cdaa8,Unverified,2024年巴塞罗那舞台研究研讨会原链接为加泰罗尼亚语议程。重访返回503，未核实论文集。,2026-12-12
 conferences,26,"Film, Video, Digital and AI in Theatre Stages（2025）",https://zetaowu930-prog.github.io/ai-theatre/#i-71770e159ee5,Unverified,2025年克卢日戏剧会议原链接为 Fiona Bunea 的会议综述摘要，重访返回503，未核实论文集。,2026-12-12
-conferences,27,ACL 2026：第64届计算语言学协会年会,https://zetaowu930-prog.github.io/ai-theatre/#i-7da29b9e4a9e,Unverified,ACL 2026 官网与 ACL Anthology 会议汇编入口重访返回503，未能核实论文集。,2026-12-12
+conferences,27,ACL 2026：第64届计算语言学协会年会,https://zetaowu930-prog.github.io/ai-theatre/#i-7da29b9e4a9e,Unverified,ACL 2026 第1至4及第6卷共2644篇。ACL 官方开放档案索引逐篇列有 PDF 校验值，未逐个下载。第5卷仅为教程摘要。 档案索引已核，正文页面返回 503，未核实全文访问。,2026-12-12
 conferences,28,SIGGRAPH 2026,https://zetaowu930-prog.github.io/ai-theatre/#i-4a92125ed477,Unverified,SIGGRAPH 2026 原链接为技术论文亮点，会议技术论文入口重访返回503，未核实论文集。,2026-12-12
 conferences,29,TEI 2027 The Body in Space,https://zetaowu930-prog.github.io/ai-theatre/#lit-conf-27,Unverified,TEI 2027 尚未举行。公开艺术与表演轨征稿，未核实论文集。,2026-12-12
 conferences,30,CHI 2027,https://zetaowu930-prog.github.io/ai-theatre/#lit-conf-28,Unverified,CHI 2027 尚未举行。已公布日期、地点及工作坊征集说明，未核实论文集。,2026-12-12
