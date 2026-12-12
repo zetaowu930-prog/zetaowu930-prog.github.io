@@ -5,17 +5,17 @@
   var ST = [
     ['day-of-ai','Day of AI 双语课程','Day of AI Courses','/day-of-ai/'],
     ['ai-theatre','AI戏剧前沿研究','AI Theatre Research','/ai-theatre/'],
-    ['chekhov','迈克尔·契诃夫','Michael Chekhov','/chekhov/'],
-    ['stanislavski','斯坦尼斯拉夫斯基','Stanislavski','/stanislavski/'],
-    ['meyerhold','梅耶荷德','Meyerhold','/meyerhold/'],
-    ['vakhtangov','瓦赫坦戈夫','Vakhtangov','/vakhtangov/'],
-    ['brecht','布莱希特','Brecht','/brecht/'],
-    ['collection',"Day of AI","Day of AI",'/collection/d01.html'],
-    ['collection',"迈克尔·契诃夫","迈克尔·契诃夫",'/collection/d02.html'],
-    ['collection',"斯坦尼斯拉夫斯基","斯坦尼斯拉夫斯基",'/collection/d03.html'],
-    ['collection',"梅耶荷德","梅耶荷德",'/collection/d04.html'],
-    ['collection',"瓦赫坦戈夫","瓦赫坦戈夫",'/collection/d05.html'],
-    ['collection',"布莱希特","布莱希特",'/collection/d06.html'],
+    ['chekhov','迈克尔·契诃夫（专藏）','Michael Chekhov (Collection)','/chekhov/'],
+    ['stanislavski','斯坦尼斯拉夫斯基（专藏）','Stanislavski (Collection)','/stanislavski/'],
+    ['meyerhold','梅耶荷德（专藏）','Meyerhold (Collection)','/meyerhold/'],
+    ['vakhtangov','瓦赫坦戈夫（专藏）','Vakhtangov (Collection)','/vakhtangov/'],
+    ['brecht','布莱希特（专藏）','Brecht (Collection)','/brecht/'],
+    ['collection',"Day of AI（资料）","Day of AI（资料）",'/collection/d01.html'],
+    ['collection',"迈克尔·契诃夫（资料）","迈克尔·契诃夫（资料）",'/collection/d02.html'],
+    ['collection',"斯坦尼斯拉夫斯基（资料）","斯坦尼斯拉夫斯基（资料）",'/collection/d03.html'],
+    ['collection',"梅耶荷德（资料）","梅耶荷德（资料）",'/collection/d04.html'],
+    ['collection',"瓦赫坦戈夫（资料）","瓦赫坦戈夫（资料）",'/collection/d05.html'],
+    ['collection',"布莱希特（资料）","布莱希特（资料）",'/collection/d06.html'],
     ['collection',"中国","中国",'/collection/d07.html'],
     ['collection',"亚洲","亚洲",'/collection/d08.html'],
     ['collection',"俄罗斯","俄罗斯",'/collection/d09.html'],
@@ -55,7 +55,8 @@
     ['collection',"戏剧考古","戏剧考古",'/collection/d43.html'],
     ['collection',"新名词的多维看法","新名词的多维看法",'/collection/d44.html'],
     ['collection',"声音训练","声音训练",'/collection/d45.html'],
-    ['collection',"流派与运动","流派与运动",'/collection/d46.html']];
+    ['collection',"流派与运动","流派与运动",'/collection/d46.html'],
+    ['collection',"搜索馆内资料","搜索馆内资料",'/collection/search.html']];
   var here = (location.pathname.split('/').filter(Boolean)[0] || '');
   function isEn() {
     if (document.body && document.body.classList.contains('lang-en')) return true;
