@@ -9,7 +9,8 @@
     ['stanislavski','斯坦尼斯拉夫斯基','Stanislavski','/stanislavski/'],
     ['meyerhold','梅耶荷德','Meyerhold','/meyerhold/'],
     ['vakhtangov','瓦赫坦戈夫','Vakhtangov','/vakhtangov/'],
-    ['brecht','布莱希特','Brecht','/brecht/']];
+    ['brecht','布莱希特','Brecht','/brecht/'],
+    ['collection','全部已开放板块','All Open Sections','/collection/']];
   var here = (location.pathname.split('/').filter(Boolean)[0] || '');
   function isEn() {
     if (document.body && document.body.classList.contains('lang-en')) return true;
