@@ -1,0 +1,70 @@
+name: 条数自动重算
+
+# 任何内容 push 到 main -> 按实卡重算 counts-manifest.json -> 只提交这个
+# 生成文件 -> 显式请求一次 Pages 构建。页面 JS（library-counts.js）读
+# manifest 更新页框/徽标/板块/Day/搜索总数，人手不再改数字。
+#
+# 三个已核实的 GitHub 规则（官方文档，见交付 REPORT）：
+# 1. GITHUB_TOKEN 推的提交不触发任何 workflow —— 天然防自触发循环，
+#    paths-ignore 只是第二道保险（防日后有人换 PAT）。
+# 2. GITHUB_TOKEN 推的提交也不触发 Pages 构建 —— 所以最后一步必须用
+#    API 显式请求构建，否则新 manifest 要等下一次真人 push 才上线。
+# 3. 不用 [skip ci]：它对本 workflow 多余（规则 1 已防循环），且会让
+#    提交信息带上跳过标记、语义含混；防循环靠 token 规则 + paths-ignore。
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - counts-manifest.json
+      - collection/search-index.json
+      - 'collection/search-entries-*.json'
+      - collection/search.html
+      - collection/search.js
+      - collection/people-enhance.js
+  workflow_dispatch: {}
+
+permissions:
+  contents: write   # 只为提交 counts-manifest.json
+  pages: write      # 只为 POST /pages/builds 请求构建
+
+concurrency:
+  group: library-counts
+  cancel-in-progress: false   # 串行排队，不取消：每一轮都按当时最新 main 算
+
+jobs:
+  counts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: 核 Pages 是分支发布（legacy），否则响亮失败不静默陈旧
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          src="$(gh api "repos/$GITHUB_REPOSITORY/pages" \
+            --jq '.build_type + " " + (.source.branch // "-") + " " + (.source.path // "-")')"
+          echo "Pages: $src"
+          if [ "$src" != "legacy main /" ]; then
+            echo "FAIL: Pages 不是 main 根目录分支发布，POST /pages/builds 不适用；" >&2
+            echo "须改走 deploy-pages 方案（见 REPORT 备选），本轮不提交。" >&2
+            exit 1
+          fi
+
+      - name: 重算 manifest 并只提交生成文件（并行 push 被拒则拉最新重算）
+        id: update
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          bash tools/update_library.sh main
+
+      - name: 显式请求 Pages 构建（bot 提交本身不触发构建）
+        if: steps.update.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          echo "已请求 Pages 按 main 最新提交构建（与真人 push 的构建串行排队）。"
