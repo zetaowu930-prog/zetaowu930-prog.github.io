@@ -459,11 +459,33 @@ def main():
     meta = {"generated": "",
             "urlBase": "collection/", "totals": totals,
             "note": "cards=计数页实卡总和（同一资料在多栏出现则多张卡）；关系只认显式链接"}
-    index = {"meta": meta, "pages": pages, "entities": entities, "entries": entries}
     out.mkdir(parents=True, exist_ok=True)
+    # Entries are sharded so no generated file is too large for the
+    # repository upload channel. Order is preserved exactly; search.js
+    # concatenates entryFiles in manifest order.
+    for stale in out.glob("search-entries-*.json"):
+        stale.unlink()
+    chunks, chunk, chunk_bytes = [], [], 2
+    for entry in entries:
+        encoded = json.dumps(entry, ensure_ascii=False, separators=(",", ":")).encode()
+        if chunk and chunk_bytes + len(encoded) + 1 > 1_200_000:
+            chunks.append(chunk); chunk, chunk_bytes = [], 2
+        chunk.append(entry); chunk_bytes += len(encoded) + 1
+    if chunk or not chunks:
+        chunks.append(chunk)
+    entry_files, entry_bytes = [], 0
+    for i, part in enumerate(chunks, 1):
+        name = f"search-entries-{i:02d}.json"
+        data = json.dumps(part, ensure_ascii=False, separators=(",", ":")).encode()
+        (out / name).write_bytes(data)
+        entry_files.append(name); entry_bytes += len(data)
+    index = {"meta": meta, "pages": pages, "entities": entities,
+             "entryFiles": entry_files}
     blob = json.dumps(index, ensure_ascii=False, separators=(",", ":")).encode()
     (out / "search-index.json").write_bytes(blob)
-    sizes = {"jsonBytes": len(blob), "jsonGzipBytes": len(gzip.compress(blob, 9))}
+    sizes = {"jsonBytes": len(blob) + entry_bytes,
+             "manifestBytes": len(blob), "entryFiles": entry_files,
+             "jsonGzipBytes": len(gzip.compress(blob, 9))}
     for js in ("search.js", "people-enhance.js"):
         shutil.copy2(HERE / js, out / js)
         sizes[js] = (out / js).stat().st_size

@@ -110,8 +110,13 @@ def read_search_index(path):
     据此分 let/am/col。读不懂就抛错，不退回旧数。
     """
     data = json.loads(path.read_text(encoding="utf-8"))
-    if isinstance(data, dict) and isinstance((data.get("meta") or {}).get("totals"), dict) and isinstance(data.get("entries"), list):
-        b=_breakdown(data["entries"], data.get("entities") or [])
+    if isinstance(data, dict) and isinstance((data.get("meta") or {}).get("totals"), dict):
+        entries=data.get("entries")
+        if entries is None:
+            entries=[]
+            for name in data.get("entryFiles") or []:
+                entries.extend(json.loads((path.parent/name).read_text(encoding="utf-8")))
+        b=_breakdown(entries, data.get("entities") or [])
         b["total"]=int(data["meta"]["totals"]["searchable"]); return b
     if isinstance(data, dict) and isinstance(data.get("counts"), dict):
         c = data["counts"]

@@ -60,8 +60,15 @@ if(typeof document!=="undefined"){
 document.addEventListener("DOMContentLoaded",function(){
   var $=function(i){return document.getElementById(i);};
   function el(tag,text,href){var x=document.createElement(tag);if(text!=null)x.textContent=text;if(href)x.href=href;return x;}
-  fetch("search-index.json").then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
-  .then(function(d){
+  function getJson(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(u+" "+r.status);return r.json();});}
+  getJson("search-index.json").then(function(d){
+    if(d.entries)return d;
+    return Promise.all((d.entryFiles||[]).map(getJson)).then(function(parts){
+      d.entries=[]; parts.forEach(function(x){d.entries=d.entries.concat(x);});
+      if(d.entries.length!==d.meta.totals.entries)throw new Error("索引条数不全");
+      return d;
+    });
+  }).then(function(d){
     prepare(d);
     var T=d.meta.totals;
     document.querySelectorAll("[data-wu-search-total]").forEach(function(x){

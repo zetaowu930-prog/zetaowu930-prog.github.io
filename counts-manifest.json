@@ -1,0 +1,556 @@
+{
+ "version": 1,
+ "note": "自动生成，勿手改：tools/build_counts_manifest.py（口径见其 docstring）",
+ "aliases": {
+  "day-of-ai/index.html": "collection/t0.html"
+ },
+ "search": {
+  "total": 20449,
+  "col": 15678,
+  "let": 887,
+  "am": 2244,
+  "e": 1640
+ },
+ "search_from": "collection/search-index.json",
+ "pages": {
+  "ai-theatre/index.html": {
+   "kind": "counted",
+   "count": 2673,
+   "sel": "article"
+  },
+  "catalogue/index.html": {
+   "kind": "directory",
+   "count": 0
+  },
+  "collection/america-acting-training.html": {
+   "kind": "counted",
+   "count": 134,
+   "sel": "li[data-search]"
+  },
+  "collection/america-actors.html": {
+   "kind": "counted",
+   "count": 107,
+   "sel": "li[data-search]"
+  },
+  "collection/america-body-voice-improv.html": {
+   "kind": "counted",
+   "count": 59,
+   "sel": "li[data-search]"
+  },
+  "collection/america-choreography.html": {
+   "kind": "counted",
+   "count": 78,
+   "sel": "li[data-search]"
+  },
+  "collection/america-community-theatre.html": {
+   "kind": "counted",
+   "count": 86,
+   "sel": "li[data-search]"
+  },
+  "collection/america-directors.html": {
+   "kind": "counted",
+   "count": 29,
+   "sel": "li[data-search]"
+  },
+  "collection/america-education-theory.html": {
+   "kind": "counted",
+   "count": 53,
+   "sel": "li[data-search]"
+  },
+  "collection/america-people.html": {
+   "kind": "counted",
+   "count": 1399,
+   "sel": "article"
+  },
+  "collection/america-playwrights.html": {
+   "kind": "counted",
+   "count": 162,
+   "sel": "li[data-search]"
+  },
+  "collection/america-producing.html": {
+   "kind": "counted",
+   "count": 14,
+   "sel": "li[data-search]"
+  },
+  "collection/america-puppetry.html": {
+   "kind": "counted",
+   "count": 19,
+   "sel": "li[data-search]"
+  },
+  "collection/america-stage-design.html": {
+   "kind": "counted",
+   "count": 104,
+   "sel": "li[data-search]"
+  },
+  "collection/c26.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/c27.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/c28.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/c29.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/c30.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/c31.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/c32.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/c33.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/c34.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/c35.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/c36.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/c37.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/c38.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/c39.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d01.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d02.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d03.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d04.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d05.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d06.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d07.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d08.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d09.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d10.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d11.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d12.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d13.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d14.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d15.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d16.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d17.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d18.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d19.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d20.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d21.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d22.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d23.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d24.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d25.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d40.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d41.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d42.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d43.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d44.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d45.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/d46.html": {
+   "kind": "retired",
+   "count": 0
+  },
+  "collection/index.html": {
+   "kind": "directory",
+   "count": 55
+  },
+  "collection/people.html": {
+   "kind": "counted",
+   "count": 1640,
+   "sel": "article"
+  },
+  "collection/search.html": {
+   "kind": "search",
+   "count": 20449
+  },
+  "collection/stanislavski-letters.html": {
+   "kind": "counted",
+   "count": 887,
+   "sel": "article"
+  },
+  "collection/t0.html": {
+   "kind": "counted",
+   "count": 632,
+   "sel": "article"
+  },
+  "collection/t1-1-1.html": {
+   "kind": "counted",
+   "count": 933,
+   "sel": "article"
+  },
+  "collection/t1-1-2.html": {
+   "kind": "counted",
+   "count": 388,
+   "sel": "article"
+  },
+  "collection/t1-1-3.html": {
+   "kind": "counted",
+   "count": 612,
+   "sel": "article"
+  },
+  "collection/t1-1-4.html": {
+   "kind": "counted",
+   "count": 445,
+   "sel": "article"
+  },
+  "collection/t1-2-1.html": {
+   "kind": "counted",
+   "count": 1248,
+   "sel": "article"
+  },
+  "collection/t2-1-1.html": {
+   "kind": "counted",
+   "count": 86,
+   "sel": "article"
+  },
+  "collection/t2-2-1.html": {
+   "kind": "counted",
+   "count": 447,
+   "sel": "article"
+  },
+  "collection/t2-2-2.html": {
+   "kind": "counted",
+   "count": 540,
+   "sel": "article"
+  },
+  "collection/t2-3-1.html": {
+   "kind": "counted",
+   "count": 12,
+   "sel": "article"
+  },
+  "collection/t2-4-1.html": {
+   "kind": "counted",
+   "count": 16,
+   "sel": "article"
+  },
+  "collection/t3-1-1.html": {
+   "kind": "counted",
+   "count": 114,
+   "sel": "article"
+  },
+  "collection/t3-1-2.html": {
+   "kind": "counted",
+   "count": 130,
+   "sel": "article"
+  },
+  "collection/t3-1-3.html": {
+   "kind": "counted",
+   "count": 485,
+   "sel": "article"
+  },
+  "collection/t3-1-4.html": {
+   "kind": "counted",
+   "count": 595,
+   "sel": "article"
+  },
+  "collection/t3-1-5.html": {
+   "kind": "counted",
+   "count": 78,
+   "sel": "article"
+  },
+  "collection/t3-1-6.html": {
+   "kind": "counted",
+   "count": 29,
+   "sel": "article"
+  },
+  "collection/t3-1-7.html": {
+   "kind": "counted",
+   "count": 31,
+   "sel": "article"
+  },
+  "collection/t3-1-8.html": {
+   "kind": "counted",
+   "count": 32,
+   "sel": "article"
+  },
+  "collection/t3-2-1.html": {
+   "kind": "counted",
+   "count": 28,
+   "sel": "article"
+  },
+  "collection/t3-2-2.html": {
+   "kind": "counted",
+   "count": 10,
+   "sel": "article"
+  },
+  "collection/t3-3-1.html": {
+   "kind": "counted",
+   "count": 18,
+   "sel": "article"
+  },
+  "collection/t4-1-1.html": {
+   "kind": "counted",
+   "count": 107,
+   "sel": "article"
+  },
+  "collection/t5-1-1.html": {
+   "kind": "counted",
+   "count": 120,
+   "sel": "article"
+  },
+  "collection/t5-1-2.html": {
+   "kind": "counted",
+   "count": 231,
+   "sel": "article"
+  },
+  "collection/t5-2-1.html": {
+   "kind": "counted",
+   "count": 322,
+   "sel": "article"
+  },
+  "collection/t5-2-2.html": {
+   "kind": "counted",
+   "count": 52,
+   "sel": "article"
+  },
+  "collection/t5-3-1.html": {
+   "kind": "counted",
+   "count": 137,
+   "sel": "article"
+  },
+  "collection/t5-3-2.html": {
+   "kind": "counted",
+   "count": 54,
+   "sel": "article"
+  },
+  "collection/t5-3-3.html": {
+   "kind": "counted",
+   "count": 32,
+   "sel": "article"
+  },
+  "collection/t5-4-1.html": {
+   "kind": "counted",
+   "count": 26,
+   "sel": "article"
+  },
+  "collection/t5-4-2.html": {
+   "kind": "counted",
+   "count": 20,
+   "sel": "article"
+  },
+  "collection/t5-4-3.html": {
+   "kind": "counted",
+   "count": 29,
+   "sel": "article"
+  },
+  "collection/t6-1-1.html": {
+   "kind": "counted",
+   "count": 167,
+   "sel": "article"
+  },
+  "collection/t6-1-2.html": {
+   "kind": "counted",
+   "count": 28,
+   "sel": "article"
+  },
+  "collection/t6-2-1.html": {
+   "kind": "counted",
+   "count": 139,
+   "sel": "article"
+  },
+  "collection/t6-2-2.html": {
+   "kind": "counted",
+   "count": 30,
+   "sel": "article"
+  },
+  "collection/t6-3-1.html": {
+   "kind": "counted",
+   "count": 300,
+   "sel": "article"
+  },
+  "collection/t7-1-1.html": {
+   "kind": "counted",
+   "count": 294,
+   "sel": "article"
+  },
+  "collection/t7-2-1.html": {
+   "kind": "counted",
+   "count": 281,
+   "sel": "article"
+  },
+  "collection/t7-3-1.html": {
+   "kind": "counted",
+   "count": 9,
+   "sel": "article"
+  },
+  "collection/t8-1-1.html": {
+   "kind": "counted",
+   "count": 816,
+   "sel": "article"
+  },
+  "collection/t8-2-1.html": {
+   "kind": "counted",
+   "count": 24,
+   "sel": "article"
+  },
+  "collection/t9-1-1.html": {
+   "kind": "counted",
+   "count": 147,
+   "sel": "article"
+  },
+  "collection/t9-1-2.html": {
+   "kind": "counted",
+   "count": 67,
+   "sel": "article"
+  },
+  "collection/t9-1-3.html": {
+   "kind": "counted",
+   "count": 88,
+   "sel": "article"
+  },
+  "collection/t9-2-1.html": {
+   "kind": "counted",
+   "count": 6,
+   "sel": "article"
+  },
+  "collection/t9-3-1.html": {
+   "kind": "counted",
+   "count": 187,
+   "sel": "article"
+  },
+  "collection/t9-3-2.html": {
+   "kind": "counted",
+   "count": 235,
+   "sel": "article"
+  },
+  "collection/t9-3-3.html": {
+   "kind": "counted",
+   "count": 301,
+   "sel": "article"
+  },
+  "collection/t9-3-4.html": {
+   "kind": "counted",
+   "count": 1685,
+   "sel": "article"
+  },
+  "collection/t9-4-1.html": {
+   "kind": "counted",
+   "count": 162,
+   "sel": "article"
+  },
+  "day-of-ai/index.html": {
+   "kind": "spa",
+   "count": 632
+  },
+  "index.html": {
+   "kind": "home",
+   "count": null
+  }
+ }
+}
