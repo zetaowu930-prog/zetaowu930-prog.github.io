@@ -5,8 +5,8 @@
   "day-of-ai/index.html": "collection/t0.html"
  },
  "search": {
-  "total": 21262,
-  "col": 16491,
+  "total": 21544,
+  "col": 16773,
   "let": 887,
   "am": 2244,
   "e": 1640
@@ -277,7 +277,7 @@
   },
   "collection/search.html": {
    "kind": "search",
-   "count": 21262
+   "count": 21544
   },
   "collection/stanislavski-letters.html": {
    "kind": "counted",
@@ -291,7 +291,7 @@
   },
   "collection/t1-1-1.html": {
    "kind": "counted",
-   "count": 933,
+   "count": 1215,
    "sel": "article"
   },
   "collection/t1-1-2.html": {
@@ -545,6 +545,18 @@
    "sel": "article"
   },
   "collection/verification/theatre-texts-301.html": {
+   "kind": "tool0",
+   "count": 0
+  },
+  "collection/verification/theatre-texts-batch-10.html": {
+   "kind": "tool0",
+   "count": 0
+  },
+  "collection/verification/theatre-texts-batch-11.html": {
+   "kind": "tool0",
+   "count": 0
+  },
+  "collection/verification/theatre-texts-batch-12.html": {
    "kind": "tool0",
    "count": 0
   },
