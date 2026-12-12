@@ -1,62 +1,122 @@
-/* 吴泽涛AI戏剧图书馆 · 各栏目共用的馆级导航，全部板块平铺直达（同一份文件）。
-   Shared library bar for every open section. Search goes to the one public
-   index at /catalogue/ (library-index.js). Open sections only. */
+/* 吴泽涛AI戏剧图书馆 · 各栏目共用的馆级导航，馆前 Day of AI + 九大类 + 人物与搜索（同一份文件）。
+   Shared library bar for every open section. Search goes to /collection/search.html. Open sections only. */
 (function () {
   var ST = [
-    ['day-of-ai','Day of AI 双语课程','Day of AI Courses','/day-of-ai/'],
-    ['ai-theatre','AI戏剧前沿研究','AI Theatre Research','/ai-theatre/'],
-    ['chekhov','迈克尔·契诃夫（专藏）','Michael Chekhov (Collection)','/chekhov/'],
-    ['stanislavski','斯坦尼斯拉夫斯基（专藏）','Stanislavski (Collection)','/stanislavski/'],
-    ['meyerhold','梅耶荷德（专藏）','Meyerhold (Collection)','/meyerhold/'],
-    ['vakhtangov','瓦赫坦戈夫（专藏）','Vakhtangov (Collection)','/vakhtangov/'],
-    ['brecht','布莱希特（专藏）','Brecht (Collection)','/brecht/'],
-    ['collection',"Day of AI（资料）","Day of AI（资料）",'/collection/d01.html'],
-    ['collection',"迈克尔·契诃夫（资料）","迈克尔·契诃夫（资料）",'/collection/d02.html'],
-    ['collection',"斯坦尼斯拉夫斯基（资料）","斯坦尼斯拉夫斯基（资料）",'/collection/d03.html'],
-    ['collection',"梅耶荷德（资料）","梅耶荷德（资料）",'/collection/d04.html'],
-    ['collection',"瓦赫坦戈夫（资料）","瓦赫坦戈夫（资料）",'/collection/d05.html'],
-    ['collection',"布莱希特（资料）","布莱希特（资料）",'/collection/d06.html'],
-    ['collection',"中国","中国",'/collection/d07.html'],
-    ['collection',"亚洲","亚洲",'/collection/d08.html'],
-    ['collection',"俄罗斯","俄罗斯",'/collection/d09.html'],
-    ['collection',"欧洲","欧洲",'/collection/d10.html'],
-    ['collection',"美洲","美洲",'/collection/d11.html'],
-    ['collection',"大洋洲","大洋洲",'/collection/d12.html'],
-    ['collection',"美国表演与导演方法","美国表演与导演方法",'/collection/d13.html'],
-    ['collection',"身体训练","身体训练",'/collection/d14.html'],
-    ['collection',"表演神经科学与认知戏剧学","表演神经科学与认知戏剧学",'/collection/d15.html'],
-    ['collection',"偶剧","偶剧",'/collection/d16.html'],
-    ['collection',"戏曲","戏曲",'/collection/d17.html'],
-    ['collection',"亚洲传统戏剧","亚洲传统戏剧",'/collection/d18.html'],
-    ['collection',"面具与哑剧","面具与哑剧",'/collection/d19.html'],
-    ['collection',"舞台美术与表演设计","舞台美术与表演设计",'/collection/d20.html'],
-    ['collection',"儿童戏剧教育","儿童戏剧教育",'/collection/d21.html'],
-    ['collection',"戏剧治疗、心理剧与剧场干预","戏剧治疗、心理剧与剧场干预",'/collection/d22.html'],
-    ['collection',"与戏剧相连的学科","与戏剧相连的学科",'/collection/d23.html'],
-    ['collection',"人工智能时代的戏剧","人工智能时代的戏剧",'/collection/d24.html'],
-    ['collection',"戏剧词典","戏剧词典",'/collection/d25.html'],
-    ['collection',"戏剧期刊与整刊目录","戏剧期刊与整刊目录",'/collection/c26.html'],
-    ['collection',"视听目录","视听目录",'/collection/c27.html'],
-    ['collection',"制作、演出事件与场所记录","制作、演出事件与场所记录",'/collection/c28.html'],
-    ['collection',"训练院校、项目与教材","训练院校、项目与教材",'/collection/c29.html'],
-    ['collection',"儿童、偶剧、治疗与跨学科","儿童、偶剧、治疗与跨学科",'/collection/c30.html'],
-    ['collection',"档案、博物馆与图像","档案、博物馆与图像",'/collection/c31.html'],
-    ['collection',"戏剧史、古典戏剧与古代剧场","戏剧史、古典戏剧与古代剧场",'/collection/c32.html'],
-    ['collection',"剧本与剧本文献","剧本与剧本文献",'/collection/c33.html'],
-    ['collection',"各国与地区戏剧","各国与地区戏剧",'/collection/c34.html'],
-    ['collection',"戏剧词典、百科与参考工具","戏剧词典、百科与参考工具",'/collection/c35.html'],
-    ['collection',"表演与导演大师","表演与导演大师",'/collection/c36.html'],
-    ['collection',"人工智能时代的戏剧（目录）","人工智能时代的戏剧（目录）",'/collection/c37.html'],
-    ['collection',"机构仓储与开放研究","机构仓储与开放研究",'/collection/c38.html'],
-    ['collection',"国家图书馆与联合目录","国家图书馆与联合目录",'/collection/c39.html'],
-    ['collection',"舞蹈与舞剧","舞蹈与舞剧",'/collection/d40.html'],
-    ['collection',"歌剧与音乐戏剧","歌剧与音乐戏剧",'/collection/d41.html'],
-    ['collection',"戏剧、戏剧观与审美原则","戏剧、戏剧观与审美原则",'/collection/d42.html'],
-    ['collection',"戏剧考古","戏剧考古",'/collection/d43.html'],
-    ['collection',"新名词的多维看法","新名词的多维看法",'/collection/d44.html'],
-    ['collection',"声音训练","声音训练",'/collection/d45.html'],
-    ['collection',"流派与运动","流派与运动",'/collection/d46.html'],
-    ['collection',"搜索馆内资料","搜索馆内资料",'/collection/search.html']];
+    [
+        "day-of-ai",
+        "Day of AI 双语课程",
+        "Day of AI Courses",
+        "/day-of-ai/"
+    ],
+    [
+        "ai-theatre",
+        "AI戏剧前沿研究",
+        "AI Theatre Research",
+        "/ai-theatre/"
+    ],
+    [
+        "chekhov",
+        "迈克尔·契诃夫（专藏站）",
+        "Michael Chekhov (Collection)",
+        "/chekhov/"
+    ],
+    [
+        "stanislavski",
+        "斯坦尼斯拉夫斯基（专藏站）",
+        "Stanislavski (Collection)",
+        "/stanislavski/"
+    ],
+    [
+        "meyerhold",
+        "梅耶荷德（专藏站）",
+        "Meyerhold (Collection)",
+        "/meyerhold/"
+    ],
+    [
+        "vakhtangov",
+        "瓦赫坦戈夫（专藏站）",
+        "Vakhtangov (Collection)",
+        "/vakhtangov/"
+    ],
+    [
+        "brecht",
+        "布莱希特（专藏站）",
+        "Brecht (Collection)",
+        "/brecht/"
+    ],
+    [
+        "collection",
+        "馆前 · Day of AI 资料",
+        "Entrance · Day of AI",
+        "/collection/t0.html"
+    ],
+    [
+        "collection",
+        "戏剧家专藏",
+        "Theatre Makers",
+        "/collection/index.html#s1"
+    ],
+    [
+        "collection",
+        "表演、导演与演员训练",
+        "Acting, Directing and Training",
+        "/collection/index.html#s2"
+    ],
+    [
+        "collection",
+        "戏剧史与世界戏剧",
+        "Theatre History and World Theatre",
+        "/collection/index.html#s3"
+    ],
+    [
+        "collection",
+        "戏剧文学",
+        "Dramatic Literature",
+        "/collection/index.html#s4"
+    ],
+    [
+        "collection",
+        "表演形态",
+        "Performance Forms",
+        "/collection/index.html#s5"
+    ],
+    [
+        "collection",
+        "剧场艺术与演出",
+        "Stagecraft and Performance",
+        "/collection/index.html#s6"
+    ],
+    [
+        "collection",
+        "戏剧教育与应用戏剧",
+        "Drama Education and Applied Theatre",
+        "/collection/index.html#s7"
+    ],
+    [
+        "collection",
+        "人工智能与戏剧",
+        "Artificial Intelligence and Theatre",
+        "/collection/index.html#s8"
+    ],
+    [
+        "collection",
+        "戏剧学与参考工具",
+        "Theatre Studies and Reference",
+        "/collection/index.html#s9"
+    ],
+    [
+        "collection",
+        "人物 A–Z、概念与机构",
+        "People A–Z, Concepts and Institutions",
+        "/collection/people.html"
+    ],
+    [
+        "collection",
+        "搜索与筛选",
+        "Search and Filters",
+        "/collection/search.html"
+    ]
+];
   var here = (location.pathname.split('/').filter(Boolean)[0] || '');
   function isEn() {
     if (document.body && document.body.classList.contains('lang-en')) return true;
@@ -85,8 +145,8 @@
     var home = document.createElement('a'); home.className = 'wu-home';
     home.href = '/' + L; home.textContent = en ? 'Zetao Wu AI Theatre Library' : '吴泽涛AI戏剧图书馆';
     var cat = document.createElement('a'); cat.className = 'wu-cat';
-    cat.href = '/catalogue/' + L; cat.textContent = en ? 'Catalogue · People · Methods · Search' : '全馆目录 · 人物 · 方法 · 搜索';
-    var form = document.createElement('form'); form.action = '/catalogue/'; form.method = 'get';
+    cat.href = '/collection/'; cat.textContent = en ? 'Collection · People · Search' : '馆内分类 · 人物 · 搜索';
+    var form = document.createElement('form'); form.action = '/collection/search.html'; form.method = 'get';
     if (en) { var h = document.createElement('input'); h.type = 'hidden'; h.name = 'lang'; h.value = 'en'; form.appendChild(h); }
     var input = document.createElement('input'); input.type = 'search'; input.name = 'q';
     input.placeholder = en ? 'Search the library' : '搜索图书馆';
