@@ -1,0 +1,76 @@
+/id="i-cf8d474739e4"/ { /data-review-id="m47"/! s|</h3>|&<p class="text-check" data-review-id="m47"><strong>已核实 · 影像研究文章全文</strong>　COLTA 原文从剧场电影插入史写至 1930 年代的变化。核实的是文章，未核实影片全本。</p>|; }
+/id="i-95d9e64b9244"/ { /data-review-id="m57"/! s|</h3>|&<p class="text-check" data-review-id="m57"><strong>已核实 · 专题文章全文</strong>　COLTA 原文含列文斯基与博格丹诺夫谈训练的段落，至采访署名。未核实全部影片逐字稿。</p>|; }
+/id="i-0ac16bc32fc3"/ { /data-review-id="m58"/! s|</h3>|&<p class="text-check" data-review-id="m58"><strong>已核实 · 访谈全文</strong>　《Театръ》列文斯基访谈从求学经历至末句“总有继续前进的空间”。非课堂速记。</p>|; }
+/id="i-15837088704e"/ { /data-review-id="m60"/! s|</h3>|&<p class="text-check" data-review-id="m60"><strong>全文未核实</strong>　埃克塞特大学 Chronos 是录像说明与目录，未核实完整课堂记录。</p>|; }
+/id="i-fdaaed0e0e9d"/ { /data-review-id="m61"/! s|</h3>|&<p class="text-check" data-review-id="m61"><strong>全文未核实</strong>　Chronos 有录像内容介绍，未核实逐段分析的完整讲稿。</p>|; }
+/id="i-230d675ed998"/ { /data-review-id="m130"/! s|</h3>|&<p class="text-check" data-review-id="m130"><strong>已核实 · 论文全文</strong>　法文期刊正文、注释、图版说明至图 11，后附引用格式与作者简介。</p>|; }
+/id="i-443fd5e7adc1"/ { /data-review-id="m135"/! s|</h3>|&<p class="text-check" data-review-id="m135"><strong>全文未核实</strong>　武汉大学讨论记录以待续收尾，北外页面介绍出版物，未核实目标论文全篇。</p>|; }
+/id="i-5f7b7330fb42"/ { /data-review-id="m149"/! s|</h3>|&<p class="text-check" data-review-id="m149"><strong>全文未核实</strong>　现有网址指向 2017 年 5 月归档列表，未核实单篇完整研究。</p>|; }
+/id="i-edb240b69500"/ { /data-review-id="m168"/! s|</h3>|&<p class="text-check" data-review-id="m168"><strong>已核实 · 校方报道全文</strong>　2007 年 2 月 15 日校方报道，核至 Alexander Hall 场地说明。非演出台本。</p>|; }
+/id="i-911015a11f40"/ { /data-review-id="m172"/! s|</h3>|&<p class="text-check" data-review-id="m172"><strong>已核实 · 剧院回顾文章全文</strong>　亚历山德琳斯基剧院二十周年回顾，从 2022 年纪念日写至表情与细微动作。非剧本。</p>|; }
+/id="i-e2019219caa2"/ { /data-review-id="m228"/! s|</h3>|&<p class="text-check" data-review-id="m228"><strong>已核实 · 导演自述全文</strong>　利兹大学 Michael Craig 原文，含生物力学拍摄说明与末段练习介绍。影片仅有选段。</p>|; }
+/id="i-568d3e952740"/ { /data-review-id="m235"/! s|</h3>|&<p class="text-check" data-review-id="m235"><strong>已核实 · 项目说明全文</strong>　伦敦国王学院 3DVisA，核至 Rachel Hann 署名及 2009 年 4 月 14 日更新记录。非学位论文。</p>|; }
+/id="i-6cdd2faa1d2f"/ { /data-review-id="m445"/! s|</h3>|&<p class="text-check" data-review-id="m445"><strong>全文未核实</strong>　所给网址是多篇论文的归档页，未核实工作坊研究全文。</p>|; }
+/id="i-0769a5b8cb95"/ { /data-review-id="m533"/! s|</h3>|&<p class="text-check" data-review-id="m533"><strong>已核实 · 论文全文</strong>　期刊网站原文从人工智能模型讨论至书目和注释 4，末引 Hofstadter 第 169 页。</p>|; }
+/id="restored-brecht-item-E15-02"/ { /data-review-id="b164"/! s|</h3>|&<p class="text-check" data-review-id="b164"><strong>已核实 · 报告全文</strong>　E-CIBS 的 Imbrigotta 报告，从 10 月 9 日活动至结论及作者简介。</p>|; }
+/id="restored-brecht-item-DB-04"/ { /data-review-id="b173"/! s|</h3>|&<p class="text-check" data-review-id="b173"><strong>已核实 · 文章全文</strong>　武汉大学邹元江原文，末段提出回到戏曲艺术自身的表演语境。非布莱希特原著。</p>|; }
+/id="restored-brecht-item-W5-IBS18"/ { /data-review-id="b181"/! s|</h3>|&<p class="text-check" data-review-id="b181"><strong>已核实 · 报告全文</strong>　E-CIBS 从维多利亚市会场写至会议成果出版计划。非论文合集。</p>|; }
+/id="restored-brecht-item-C3-04"/ { /data-review-id="b189"/! s|</h3>|&<p class="text-check" data-review-id="b189"><strong>已核实 · 访谈全文</strong>　Contemporary Theatre Review 访谈，从 Boyle 与 Bogad 的对话至魅力行动讨论及两人简介。</p>|; }
+/id="restored-brecht-item-E5-03"/ { /data-review-id="b191"/! s|</h3>|&<p class="text-check" data-review-id="b191"><strong>已核实 · 报告全文</strong>　E-CIBS 2016 年纪要，含 Kushner 对谈、演出记录及结尾对布莱希特遗产的评价。</p>|; }
+/id="restored-brecht-item-E9-02"/ { /data-review-id="b194"/! s|</h3>|&<p class="text-check" data-review-id="b194"><strong>已核实 · 报告全文</strong>　E-CIBS 第六届活动回顾，含从文本到身体的讨论，止于听众回应。</p>|; }
+/id="restored-brecht-item-E10-03"/ { /data-review-id="b195"/! s|</h3>|&<p class="text-check" data-review-id="b195"><strong>已核实 · 报告全文</strong>　E-CIBS 会议报告，从学者与实践者参会写至末段交流总结。</p>|; }
+/id="restored-brecht-item-E11-02"/ { /data-review-id="b196"/! s|</h3>|&<p class="text-check" data-review-id="b196"><strong>已核实 · 报告全文</strong>　E-CIBS 原文含开场、各项发言及结尾关于形式传统的总结。</p>|; }
+/id="restored-brecht-item-W5-IBS-CLIMATE-WS"/ { /data-review-id="b295"/! s|</h3>|&<p class="text-check" data-review-id="b295"><strong>全文未核实</strong>　可读的是大会回顾，未核实会前工作坊独立讲义或完整逐字稿。</p>|; }
+/id="i-8b6849cf0df0"/ { /data-review-id="b462"/! s|</h3>|&<p class="text-check" data-review-id="b462"><strong>已核实 · 论文全文</strong>　SciELO 葡文原文，核对 Rosenfeld 论述和末段关于批判思维的讨论。</p>|; }
+/id="restored-vak-item-M-05"/ { /data-review-id="v62"/! s|</h3>|&<p class="text-check" data-review-id="v62"><strong>全文未核实</strong>　《Театръ》列出线上剧目播映安排，不能由节目表核实剧本或字幕全文。</p>|; }
+/id="restored-vak-item-VK20261211-14"/ { /data-review-id="v169"/! s|</h3>|&<p class="text-check" data-review-id="v169"><strong>已核实 · 论文全文</strong>　OpenEdition 意大利语原文，含正文、脚注、作者资料。文字采用 CC BY-NC-ND 4.0，插图另计。</p>|; }
+/id="restored-vak-item-T1-07"/ { /data-review-id="v196"/! s|</h3>|&<p class="text-check" data-review-id="v196"><strong>全文未核实</strong>　所附文章为持续更新的放映指南，未核实各剧完整台本。</p>|; }
+/id="restored-vak-item-X5-06"/ { /data-review-id="v271"/! s|</h3>|&<p class="text-check" data-review-id="v271"><strong>已核实 · 研究文章全文</strong>　In geveb 的 Jennifer A. Stern 文章，核至服装设计图说及作者介绍。未核实照片复制权。</p>|; }
+/id="i-edfe6806993c"/ { /data-review-id="b26"/! s|</h3>|&<p class="text-check" data-review-id="b26"><strong>全文未核实</strong>　Criterion 五月片单介绍影片，未核实完整剧本。</p>|; }
+/id="i-28bda02dc2e7"/ { /data-review-id="b56"/! s|</h3>|&<p class="text-check" data-review-id="b56"><strong>全文未核实</strong>　马萨诸塞大学页面是 Tetzlaff 生平和片目，未核实排练逐字稿。</p>|; }
+/id="i-0e7c81ce7997"/ { /data-review-id="b62"/! s|</h3>|&<p class="text-check" data-review-id="b62"><strong>已核实 · 影片资料册全本</strong>　13 页法文资料，从 Philippe Vincent 片名页至作者介绍。原剧未完成，非完整剧本。</p>|; }
+/id="restored-brecht-item-W5-THALHEIMER2017"/ { /data-review-id="b130"/! s|</h3>|&<p class="text-check" data-review-id="b130"><strong>已核实 · 剧季册全本</strong>　柏林剧团 2017/18 年度手册共 55 页，含第 17–18 幅剧目资料，末页列剧团网址。非剧本。</p>|; }
+/id="restored-brecht-item-W5-CASTORF2019"/ { /data-review-id="b131"/! s|</h3>|&<p class="text-check" data-review-id="b131"><strong>已核实 · 剧季册全本</strong>　柏林剧团 2018/19 年度手册共 92 页，含 Galilei 演出介绍及末页服务信息。非台本。</p>|; }
+/id="restored-brecht-item-W5-GLOBE2026"/ { /data-review-id="b132"/! s|</h3>|&<p class="text-check" data-review-id="b132"><strong>全文未核实</strong>　九页新闻稿主要宣布艺术总监卸任，未核实 Jordan 译本全文。</p>|; }
+/id="restored-brecht-item-W6-WITS-AG3005"/ { /data-review-id="b135"/! s|</h3>|&<p class="text-check" data-review-id="b135"><strong>全文未核实</strong>　威特沃特斯兰大学 26 页查档指南不含各藏件全文。</p>|; }
+/id="restored-brecht-item-W6-NSD-1969"/ { /data-review-id="b136"/! s|</h3>|&<p class="text-check" data-review-id="b136"><strong>全文未核实</strong>　所附 35 页文件题署 Sangeet Natak Akademi，未确认所列学院独立年报完整性。</p>|; }
+/id="restored-brecht-item-E2-10"/ { /data-review-id="b143"/! s|</h3>|&<p class="text-check" data-review-id="b143"><strong>全文未核实</strong>　15 页课程目录列课程与联络信息，未核实课程讲义。</p>|; }
+/id="restored-brecht-item-B3-CPL-GOODMAN"/ { /data-review-id="b145"/! s|</h3>|&<p class="text-check" data-review-id="b145"><strong>全文未核实</strong>　芝加哥公共图书馆按系列说明文件范围，未核实藏件全文。</p>|; }
+/id="restored-brecht-item-E3-03"/ { /data-review-id="b146"/! s|</h3>|&<p class="text-check" data-review-id="b146"><strong>已核实 · 剧评汇编全文</strong>　德文期刊网页从首演评述至 Fritz Erpenbeck 署名，后附图片说明。非剧本。</p>|; }
+/id="restored-brecht-item-C3-06"/ { /data-review-id="b190"/! s|</h3>|&<p class="text-check" data-review-id="b190"><strong>已核实 · 论文所在期刊全本</strong>　Dreigroschenheft 2018 年第 4 期，56 页，含正文和末页奥格斯堡活动广告。</p>|; }
+/id="restored-brecht-item-E8-02"/ { /data-review-id="b193"/! s|</h3>|&<p class="text-check" data-review-id="b193"><strong>已核实 · 节目单全件</strong>　主办方两面节目单，含项目负责人、2 月 10 日起活动和末段乐器介绍。非会议论文。</p>|; }
+/id="restored-brecht-item-W3-KOUDELA"/ { /data-review-id="b221"/! s|</h3>|&<p class="text-check" data-review-id="b221"><strong>全文未核实</strong>　可读 16 页至文献表，未核实该转载本的公开授权。</p>|; }
+/id="restored-brecht-item-W5-KWF-HAUPTMANN"/ { /data-review-id="b235"/! s|</h3>|&<p class="text-check" data-review-id="b235"><strong>全文未核实</strong>　基金会文件从封面至第 13 页，仅见选页，未核实整期或完整权利文件。</p>|; }
+/id="restored-brecht-item-W6-DIE-PROBE1965"/ { /data-review-id="b267"/! s|</h3>|&<p class="text-check" data-review-id="b267"><strong>全文未核实</strong>　电影大学网页为多篇文章入口，未核实影片剧本。</p>|; }
+/id="restored-brecht-item-W3-BE-TOGO"/ { /data-review-id="b290"/! s|</h3>|&<p class="text-check" data-review-id="b290"><strong>已核实 · 剧季手册全本</strong>　柏林剧团 2023 年 8 月至 2024 年 1 月手册，27 页，第 15–16 幅涉及活动，末列出版资料。非课程逐字稿。</p>|; }
+/id="restored-brecht-item-W3-OSNABRUECK"/ { /data-review-id="b291"/! s|</h3>|&<p class="text-check" data-review-id="b291"><strong>全文未核实</strong>　28 页学期课程资料含课程安排，未核实单门教学全文。</p>|; }
+/id="restored-brecht-item-E3-05"/ { /data-review-id="b300"/! s|</h3>|&<p class="text-check" data-review-id="b300"><strong>全文未核实</strong>　27 幅课程手册止于第 53–54 页，未核实专题讲稿。</p>|; }
+/id="restored-brecht-item-W2-15"/ { /data-review-id="b316"/! s|</h3>|&<p class="text-check" data-review-id="b316"><strong>已核实 · 放映评论全文</strong>　Boston Phoenix 评论含短片分析与结尾观影建议，非影片脚本。</p>|; }
+/id="restored-brecht-item-W2-19"/ { /data-review-id="b318"/! s|</h3>|&<p class="text-check" data-review-id="b318"><strong>已核实 · 放映评论全文</strong>　Boston Phoenix 对布莱希特放映系列的完整评论，末段建议继续观看。非馆方节目册。</p>|; }
+/id="restored-brecht-item-D10-INA-UI"/ { /data-review-id="b321"/! s|</h3>|&<p class="text-check" data-review-id="b321"><strong>已核实 · 研究导读全文</strong>　法国比较文学学会 Florence Fix 文章，第 1–7 页，含作品介绍与书目。未核实 INA 影像完整台词。</p>|; }
+/id="restored-brecht-item-W2X-BYU6"/ { /data-review-id="b373"/! s|</h3>|&<p class="text-check" data-review-id="b373"><strong>已核实 · 教案全文</strong>　学校戏剧教育库第六课，含结对步骤、评分与末段延期表演安排。</p>|; }
+/id="i-81dfe02ed814"/ { /data-review-id="b449"/! s|</h3>|&<p class="text-check" data-review-id="b449"><strong>已核实 · 节目单全件</strong>　捷克剧院档案扫描 10 幅，含剧院名、布莱希特后记、末页保险广告。非剧本。</p>|; }
+/id="i-cb99edfaa431"/ { /data-review-id="b450"/! s|</h3>|&<p class="text-check" data-review-id="b450"><strong>已核实 · 演出单全件</strong>　剧院档案扫描 3 幅，从剧名与译者至 1970 年 10 月 16 日演出信息。非剧本。</p>|; }
+/id="i-586850618c7c"/ { /data-review-id="b451"/! s|</h3>|&<p class="text-check" data-review-id="b451"><strong>全文未核实</strong>　三幅扫描可辨舞台与唱词，止于歌词，未能确认末幅即完整节目单终页。</p>|; }
+/id="i-b170754c79a7"/ { /data-review-id="b457"/! s|</h3>|&<p class="text-check" data-review-id="b457"><strong>全文未核实</strong>　见 1986 年 11 月 27 日报纸转载，未核实转载授权。</p>|; }
+/id="i-a08423e16db3"/ { /data-review-id="b458"/! s|</h3>|&<p class="text-check" data-review-id="b458"><strong>全文未核实</strong>　见 1989 年 3 月 16 日报纸转载，未核实转载授权。</p>|; }
+/id="i-5676d1de0809"/ { /data-review-id="b515"/! s|</h3>|&<p class="text-check" data-review-id="b515"><strong>已核实 · 短文全文</strong>　堪萨斯大学期刊库，第 78 页独立短文，从交流倡议至 Sara Joffré 署名。<a href="https://journals.ku.edu/latr/article/download/451/426" rel="noopener">阅读短文全文</a></p>|; }
+/id="i-103138b55c10"/ { /data-review-id="m28"/! s|</h3>|&<p class="text-check" data-review-id="m28"><strong>全文未核实</strong>　可读俄文生平材料及注释，未核实目标英文译本全文及授权。</p>|; }
+/id="i-f9c62c80e63f"/ { /data-review-id="m92"/! s|</h3>|&<p class="text-check" data-review-id="m92"><strong>已核实 · 教学文章全文</strong>　GetActress 网页含练习示范与射箭分析，末段强调准确性。非历史原谱。</p>|; }
+/id="i-2c2facbd0b95"/ { /data-review-id="m93"/! s|</h3>|&<p class="text-check" data-review-id="m93"><strong>已核实 · 教学文章全文</strong>　Offbook 原文含 dactyl、射箭及结尾练习建议，末接网站推广内容。</p>|; }
+/id="i-c5ae66f3234b"/ { /data-review-id="m451"/! s|</h3>|&<p class="text-check" data-review-id="m451"><strong>已核实 · 剧评全文</strong>　North Bay Stage and Screen 原文从开篇评价至演出时间和评论者简介。非剧本。</p>|; }
+/id="i-ea825a0bfa6b"/ { /data-review-id="m515"/! s|</h3>|&<p class="text-check" data-review-id="m515"><strong>全文未核实</strong>　CLIR 页面列历年资助项目，未核实全部材料的逐字稿。</p>|; }
+/id="i-45b0381393cc"/ { /data-review-id="m523"/! s|</h3>|&<p class="text-check" data-review-id="m523"><strong>全文未核实</strong>　本轮取得的是第 107 页 Clive Barker 讣告，不能作为皮奇斯论文。</p>|; }
+/id="i-565bdde08ba3"/ { /data-review-id="m524"/! s|</h3>|&<p class="text-check" data-review-id="m524"><strong>全文未核实</strong>　下载件为 Clive Barker 讣告，DOI 末尾 000011，未核实诺明顿论文。</p>|; }
+/id="i-bb789ed8c994"/ { /data-review-id="m542"/! s|</h3>|&<p class="text-check" data-review-id="m542"><strong>已核实 · 卷首文章全文</strong>　GITIS 2024 年第 3 期，第 10–13 页。核对扎斯拉夫斯基署名、正文及结尾英文引用格式。<a href="https://en.gitis.art/upload/iblock/f68/9m4snch6k8nicf7al07f218m32to1qgq.pdf" rel="noopener">阅读卷首文章全文</a></p>|; }
+/id="restored-vak-item-P-11"/ { /data-review-id="v94"/! s|</h3>|&<p class="text-check" data-review-id="v94"><strong>已核实 · 访谈全文</strong>　《莫斯科晚报》原文，核对图兰朵角色问答及结尾家庭合作话题，后接演员简介。</p>|; }
+/id="restored-vak-item-P-13"/ { /data-review-id="v96"/! s|</h3>|&<p class="text-check" data-review-id="v96"><strong>已核实 · 新书报道全文</strong>　《莫斯科共青团员报》三书发布报道，核至 2026 年 10 月活动结语。未核实编年史整书。</p>|; }
+/id="restored-vak-item-R-11"/ { /data-review-id="v118"/! s|</h3>|&<p class="text-check" data-review-id="v118"><strong>已核实 · 2010年第三版全本</strong>　剧院官网扎哈瓦著作，322 页，核对莫斯科版题名页及末幅合影名单。1927 和 1930 年版本仍未核实。</p>|; }
+/id="restored-vak-item-T2-20"/ { /data-review-id="v252"/! s|</h3>|&<p class="text-check" data-review-id="v252"><strong>已核实 · 报道全文</strong>　Region Plus 的 Troupe Deserving Bravo，含小品和舞蹈课堂描述及结语。非课程逐字稿。</p>|; }
+/id="restored-vak-item-VK20261211-04"/ { /data-review-id="v288"/! s|</h3>|&<p class="text-check" data-review-id="v288"><strong>已核实 · 专题文章全文</strong>　Culture.pl 的 Obarska 文章，核至科恩兄弟影片的讨论和 2020 年 8 月署名。图片另有权利限制。</p>|; }
+/id="i-523cdd7d9583"/ { /data-review-id="b67"/! s|</h3>|&<p class="text-check" data-review-id="b67"><strong>全文未核实</strong>　现有 Essential Drama 页面汇集视频和外部练习链接，未核实各项材料全文。</p>|; }
+/id="restored-brecht-item-V5-08"/ { /data-review-id="b280"/! s|</h3>|&<p class="text-check" data-review-id="b280"><strong>已核实 · 教学文章全文</strong>　The Drama Teacher 的 50 项活动，含每项教学目的至末项当代议题反思。仅核实网页文字。</p>|; }
+/id="restored-brecht-item-W2-05"/ { /data-review-id="b306"/! s|</h3>|&<p class="text-check" data-review-id="b306"><strong>全文未核实</strong>　页面提供视频选择与其他资料入口，未核实视频逐字稿。</p>|; }
+/id="restored-brecht-item-VW2-04"/ { /data-review-id="b356"/! s|</h3>|&<p class="text-check" data-review-id="b356"><strong>已核实 · 教学对照表全件</strong>　The Drama Teacher 原表共 41 行，含表头及 40 项差异，最后一项为剧作家的角色。</p>|; }
+/id="restored-brecht-item-VW5-02"/ { /data-review-id="b365"/! s|</h3>|&<p class="text-check" data-review-id="b365"><strong>全文未核实</strong>　所列示范和练习分散在多个链接中，未核实整套教学文本。</p>|; }
+/id="restored-brecht-item-D10-DRAMA-TEACHER"/ { /data-review-id="b369"/! s|</h3>|&<p class="text-check" data-review-id="b369"><strong>全文未核实</strong>　可见分组练习和结尾讨论，但未能逐项确认题名所称 40 个独立练习。</p>|; }
