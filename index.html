@@ -131,6 +131,9 @@ var C=/*wu-counter-config*/{"enabled": true, "endpoint": "https://script.google.
 if(!C.enabled){return;}
 var el=document.querySelector("[data-wu-visits]"); if(!el) return;
 if(location.hostname!==C.hostname){el.textContent="本入口不计数"; return;}
+/* 首页顶部与底部累计访问必须同源同数：顶部不再单独读 library 一站的数，
+   由本页底部统计脚本用同一份 action=stats 响应（八站合计）同时填两处。 */
+if(C.mode==="read-only-existing"){return;}
 function fail(){el.textContent="计数服务未接入";}
 var seq=0;
 function jsonp(params,done){
@@ -182,12 +185,14 @@ jsonp("action=capabilities",function(cap){
 <h3 data-i18n="dayTitle">Day of AI 双语课程</h3>
 <p data-i18n="dayDesc">面向学校与家庭的人工智能课程，中英文并呈，收录课程单元、教师指南与学习材料。</p>
 <span class="lib-enter" data-i18n="dayEnter">进入课程</span>
-</a> <span data-wu-count-for="collection/t0.html" data-wu-fetch="collection/t0.html" data-wu-sel="article" data-wu-format="full" style="display:inline-block;background:#0e4d45;color:#fff;font-size:20px;font-weight:900;line-height:1.3;padding:2px 12px;border-radius:999px;margin:2px 4px;vertical-align:middle;white-space:nowrap">共 632 条</span>
+<span data-wu-count-for="collection/t0.html" data-wu-fetch="collection/t0.html" data-wu-sel="article" data-wu-format="full" style="display:inline-block;width:auto;height:auto;align-self:auto;justify-self:auto;background:#0e4d45;color:#fff;font-size:20px;font-weight:900;line-height:1.3;padding:2px 12px;border-radius:999px;margin:16px 0 0 14px;vertical-align:middle;white-space:nowrap">共 632 条</span>
+</a>
 <a class="lib-feature" href="/ai-theatre/">
 <h3 data-i18n="aiTitle">AI戏剧前沿研究</h3>
 <p data-i18n="aiDesc">人工智能进入剧作、排演、表演与剧场制作之后出现的作品、研究和机构实践。</p>
 <span class="lib-enter" data-i18n="aiEnter">进入研究</span>
-</a> <span data-wu-count-for="ai-theatre/index.html" data-wu-fetch="ai-theatre/index.html" data-wu-sel="article" data-wu-format="full" style="display:inline-block;background:#0e4d45;color:#fff;font-size:20px;font-weight:900;line-height:1.3;padding:2px 12px;border-radius:999px;margin:2px 4px;vertical-align:middle;white-space:nowrap">共 2,642 条</span>
+<span data-wu-count-for="ai-theatre/index.html" data-wu-fetch="ai-theatre/index.html" data-wu-sel="article" data-wu-format="full" style="display:inline-block;width:auto;height:auto;align-self:auto;justify-self:auto;background:#0e4d45;color:#fff;font-size:20px;font-weight:900;line-height:1.3;padding:2px 12px;border-radius:999px;margin:16px 0 0 14px;vertical-align:middle;white-space:nowrap">共 2,642 条</span>
+</a>
 </div>
 </section>
 <section id="lib-open" aria-labelledby="lib-open-title">
@@ -404,6 +409,8 @@ jsonp("action=capabilities",function(cap){
     });
     if (!any) return;
     document.getElementById('lib-stat-views').textContent = views.toLocaleString('en-US');
+    var topVisits = document.querySelector('[data-wu-visits]');
+    if (topVisits && location.hostname === 'zetaowu930-prog.github.io') topVisits.textContent = views.toLocaleString('en-US') + ' 次';
     document.getElementById('lib-stat-downloads').textContent = downloads.toLocaleString('en-US');
     document.getElementById('lib-stat-scope').textContent = en()
       ? 'Currently counted: ' + scope.join(', ') + '. The figures are the cumulative totals already recorded by the counting service (this visit not included); sections not yet connected to the counter, and visits before they were connected, are not included. The counter records no name, account, IP address or device identifier, and sets no cookie.'
@@ -448,7 +455,7 @@ jsonp("action=capabilities",function(cap){
 
   /* ---- 统计：先读，读到 library 才记本次访问 ---- */
   jsonp('action=stats', function (data) {
-    if (!data || !data.sites) return;              // 失败：整窗保持隐藏
+    if (!data || !data.sites) { var t = document.querySelector('[data-wu-visits]'); if (t && location.hostname === 'zetaowu930-prog.github.io') t.textContent = '计数服务未接入'; return; } // 失败：底部整窗隐藏，顶部如实说未接入
     statsData = data; renderStats();
     if (data.sites.library) {                       // 唯一发 hit 的条件
       try { new Image().src = BASE + '?action=hit&site=library&kind=view'; } catch (e) {}
