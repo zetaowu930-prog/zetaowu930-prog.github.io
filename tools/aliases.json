@@ -1,0 +1,11 @@
+{
+  "_note": "编辑别名表，按 data-entity-id 键入；生成器自动合并。五大师等条目承旧搜索索引 D[11] 已有的别名字符串拆分，未新编译名。不收会串人的单姓（如契诃夫）。新增人物在此加一行即可，不改代码。",
+  "person:konstantin-stanislavski": ["斯坦尼斯拉夫斯基", "Konstantin Stanislavsky", "Константин Сергеевич Станиславский", "Станиславский", "Stanislavski", "Stanislavsky"],
+  "person:michael-chekhov": ["Michael Chekhov", "Михаил Александрович Чехов", "Михаил Чехов", "麦克尔·契诃夫"],
+  "person:vsevolod-meyerhold": ["梅耶荷德", "梅耶荷尔德", "梅耶霍尔德", "Vsevolod Meyerhold", "Всеволод Эмильевич Мейерхольд", "Мейерхольд", "Meyerhold"],
+  "person:yevgeny-vakhtangov": ["瓦赫坦戈夫", "Yevgeny Vakhtangov", "Evgeny Vakhtangov", "Евгений Багратионович Вахтангов", "Вахтангов", "Vakhtangov"],
+  "person:bertolt-brecht": ["贝尔托·布莱希特", "布莱希特", "Bertolt Brecht"],
+  "person:nikolai-demidov": ["杰米多夫", "Nikolai Demidov", "Николай Васильевич Демидов"],
+  "method:psychodrama": ["psychodrama", "Психодрама"],
+  "method:drama-therapy": ["drama therapy", "Theatertherapie"]
+}

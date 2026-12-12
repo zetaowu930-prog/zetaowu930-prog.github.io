@@ -1,0 +1,12 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>搜索与筛选 · 吴泽涛AI戏剧图书馆</title><style>body{font-family:'Noto Serif SC','Songti SC',Georgia,serif;max-width:980px;margin:0 auto;padding:24px 18px 60px;line-height:1.75;color:#222;font-size:16px}a{color:#14665c}h1{font-size:28px;line-height:1.3}h2{font-size:20px}input,select{padding:9px;font:inherit;margin:4px 6px 4px 0}input[type=search]{width:100%;box-sizing:border-box}.n{color:#666;font-size:14px}li{margin:10px 0}.chip{display:inline-block;border:1px solid #14665c;border-radius:999px;padding:0 10px;margin:2px 6px 2px 0;font-size:14px;text-decoration:none}button{padding:8px 16px;font:inherit;cursor:pointer}</style></head><body>
+{{FRAME}}
+<script src="/library-nav.js"></script><p><a href="index.html">本馆目录</a> · <a href="search.html">搜索与筛选</a> · <a href="people.html">人物 A–Z、概念与机构</a></p><h1>搜索与筛选</h1>
+<p>在本馆各栏目条目里按关键词查找（题名与正文都查，多个词用空格分开），可按栏目和获取方式筛选；分类全貌见<a href="index.html">本馆目录</a>，人物也可走<a href="people.html">人物 A–Z</a>。</p>
+<p id="totals" data-wu-search-total-raw="{{TOTAL_RAW}}">共可查 <span data-wu-search-total>{{TOTAL}}</span> 张卡片：各栏目条目 {{ENTRIES}} 条，人物、概念与机构名册 {{ENTITIES}} 个。</p>
+<section id="person"></section>
+<input id="q" type="search" placeholder="输入题名、人物或关键词（多个词用空格分开，条目说明也查）">
+<p><label>栏目 <select id="fpage"><option value="">全部栏目</option></select></label>
+<label>获取方式 <select id="fcat"><option value="">全部</option></select></label></p>
+<p id="n"></p><ul id="r"></ul><h2 id="eh" hidden>人物、概念与机构</h2><ul id="er"></ul>
+<script src="search.js"></script>
+</body></html>

@@ -164,3 +164,25 @@
     if (target) setTimeout(function () { target.scrollIntoView(); }, 60);
   }
 })();
+/* 追加到现有 library-nav.js 末尾（116 页已引用它，不逐页改 HTML）。
+   按 library-nav.js 自己的地址找站根，镜像/子路径也对。 */
+(function () {
+  var me = document.currentScript;
+  if (!me || !me.src) return;
+  var s = document.createElement('script');
+  s.src = new URL('library-counts.js', me.src).href;
+  document.head.appendChild(s);
+})();
+(function(){if(/\/collection\/people\.html$/.test(location.pathname)){var s=document.createElement('script');s.src='people-enhance.js';s.defer=true;document.head.appendChild(s);}})();
+(function(){var c=document.createElement('style');c.textContent='span[data-wu-count-for],span[data-wu-count-sum]{display:inline-block!important;background:#eef3f1!important;color:#14665c!important;font-size:14px!important;font-weight:600!important;line-height:1.5!important;padding:0 8px!important;border-radius:999px!important;margin:2px 2px!important;vertical-align:middle!important;white-space:nowrap!important}.wu-quick{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;line-height:1.8}';document.head.appendChild(c);})();
+
+(function(){function run(){var hs=[].slice.call(document.querySelectorAll('h2'));if(!hs.length||!document.querySelector('article'))return;
+var all=[].slice.call(document.querySelectorAll('h2,article'));
+hs.forEach(function(h,i){if(h.querySelector('.wu-section-count')||/[0-9,]+\s*(条|封|个)/.test(h.textContent))return;
+var s=all.indexOf(h),n=0;for(var j=s+1;j<all.length;j++){if(all[j].tagName==='H2')break;n++}
+var sp=document.createElement('span');sp.className='wu-section-count';
+sp.style.cssText='font-size:14px;color:#14665c;background:#eef3f1;border-radius:999px;padding:0 8px;margin-left:10px;font-weight:600;white-space:nowrap';
+if(/书信索引/.test(h.textContent)&&/t1-1-1/.test(location.pathname)){sp.setAttribute('data-wu-count-for','collection/stanislavski-letters.html');sp.textContent='共 887 封';}
+else if(n>0){sp.textContent='共 '+n.toLocaleString('en-US')+' 条';}
+else return;h.appendChild(sp);});}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();})();
