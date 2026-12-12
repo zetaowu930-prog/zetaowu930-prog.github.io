@@ -4,55 +4,13 @@
   var ST = [
     [
         "day-of-ai",
-        "Day of AI 双语课程",
+        "Day of AI双语课程",
         "Day of AI Courses",
-        "/day-of-ai/"
-    ],
-    [
-        "ai-theatre",
-        "AI戏剧前沿研究",
-        "AI Theatre Research",
-        "/ai-theatre/"
-    ],
-    [
-        "chekhov",
-        "迈克尔·契诃夫（专藏站）",
-        "Michael Chekhov (Collection)",
-        "/chekhov/"
-    ],
-    [
-        "stanislavski",
-        "斯坦尼斯拉夫斯基（专藏站）",
-        "Stanislavski (Collection)",
-        "/stanislavski/"
-    ],
-    [
-        "meyerhold",
-        "梅耶荷德（专藏站）",
-        "Meyerhold (Collection)",
-        "/meyerhold/"
-    ],
-    [
-        "vakhtangov",
-        "瓦赫坦戈夫（专藏站）",
-        "Vakhtangov (Collection)",
-        "/vakhtangov/"
-    ],
-    [
-        "brecht",
-        "布莱希特（专藏站）",
-        "Brecht (Collection)",
-        "/brecht/"
-    ],
-    [
-        "collection",
-        "Day of AI双语课程资料",
-        "Day of AI course materials",
         "/collection/t0.html"
     ],
     [
         "collection",
-        "戏剧家专藏",
+        "戏剧家",
         "Theatre Makers",
         "/collection/index.html#s1"
     ],
@@ -128,13 +86,13 @@
     '#wu-lib-bar{background:#14665c;color:#fff;font-family:"Noto Serif SC","Songti SC",Georgia,serif;padding:10px 18px 8px}' +
     '#wu-lib-bar a{color:#fff;text-decoration:none}#wu-lib-bar a:hover,#wu-lib-bar a:focus-visible{text-decoration:underline;text-underline-offset:3px}' +
     '#wu-lib-bar .wu-row{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;max-width:1180px;margin:0 auto}' +
-    '#wu-lib-bar .wu-home{font-size:18px;font-weight:700;letter-spacing:.08em}' +
+    '#wu-lib-bar .wu-home{font-size:18px;font-weight:600;letter-spacing:.08em}' +
     '#wu-lib-bar .wu-cat{border:1px solid rgba(255,255,255,.75);border-radius:999px;padding:2px 14px;font-size:14.5px}' +
     '#wu-lib-bar form{display:flex;gap:6px;margin-left:auto}' +
     '#wu-lib-bar input{border:0;border-radius:999px;padding:5px 14px;font:inherit;font-size:14.5px;min-width:170px}' +
     '#wu-lib-bar button{border:1px solid rgba(255,255,255,.75);background:transparent;color:#fff;border-radius:999px;padding:3px 14px;font:inherit;font-size:14.5px;cursor:pointer}' +
-    '#wu-lib-bar nav{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:3px 14px;max-width:1180px;margin:7px auto 0;font-size:14.5px;line-height:1.55}' +
-    '#wu-lib-bar nav a[aria-current]{font-weight:700;text-decoration:underline;text-underline-offset:3px}';
+    '#wu-lib-bar nav{display:flex;flex-wrap:wrap;gap:3px 18px;max-width:1180px;margin:7px auto 0;font-size:14.5px;line-height:1.55}' +
+    '#wu-lib-bar nav a{white-space:nowrap;font-weight:400}#wu-lib-bar nav a[aria-current]{font-weight:400}';
   document.head.appendChild(css);
   var bar = document.createElement('div'); bar.id = 'wu-lib-bar';
   document.body.insertBefore(bar, document.body.firstChild);
