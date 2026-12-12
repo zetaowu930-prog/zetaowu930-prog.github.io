@@ -1,0 +1,3524 @@
+{
+  "synced_t8_cards": 203,
+  "synced_urls": 294,
+  "new_items": [
+    "poetics",
+    "craig",
+    "natyasastra",
+    "mylife",
+    "kleist",
+    "dayai2024-unverified",
+    "braicht",
+    "dakghar"
+  ],
+  "report": [
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Artificial Intelligence – Intelligent Art?: Human-Machine Interaction and Creati",
+      "id": "lit-book-91",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-91",
+      "status": "mounted",
+      "urls": [
+        "https://www.transcript-verlag.de/shopMedia/openaccess/pdf/oa9783839469224.pdf",
+        "https://www.inlibra.com/document/download/pdf/uuid/cec77a2a-6512-3ef1-9e61-4cbdd7e4aa95"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "西班牙四地数字孪生接受度",
+      "id": "entry-249",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-249",
+      "status": "mounted",
+      "urls": [
+        "https://www.mdpi.com/2673-4060/6/4/148/",
+        "https://www.mdpi.com/2673-4060/6/4/148/pdf",
+        "https://mdpi-res.com/d_attachment/world/world-06-00148/article_deploy/world-06-00148.pdf?version=1762420548"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Creating Personalities for Synthetic Actors: Towards Autonomous Personality Agen",
+      "id": "lit-book-19",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-19",
+      "status": "mounted",
+      "urls": [
+        "https://ofai.at/papers/oefai-tr-97-02.pdf",
+        "https://www.cs.cmu.edu/~dhuber/papers/ksl-96-13.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Embodied Conversational Agents",
+      "id": "lit-book-20",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-20",
+      "status": "mounted",
+      "urls": [
+        "https://www.media.mit.edu/gnl/publications/ECA_Cassell.chapter.to_handout.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "机器人戏剧比较分析",
+      "id": "entry-053",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-053",
+      "status": "mounted",
+      "urls": [
+        "https://www.researchgate.net/publication/353784217_ROBOTIC_THEATRE_COMPARATIVE_ANALYSIS_OF_HUMAN_AND_MECHANIZED_ACTIVITIES_IN_THE_CREATIVE_PROCESS",
+        "https://journals.vilniustech.lt/index.php/CS/article/view/13545",
+        "https://journals.vilniustech.lt/index.php/CS/article/download/13545/10656"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "A Constructed Response: Designing and Choreographing Robot Arm Movements in Coll",
+      "id": "supp-3",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#supp-3",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/html/2505.23090v1/figs/Fig1.png"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Performing AI: Labor and Complexity on the Contemporary Stage",
+      "id": "lit-paper-56",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-paper-56",
+      "status": "mounted",
+      "urls": [
+        "https://doi.org/10.1017/S1054204323000588",
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3D73888ACE0F68254A32E154552243B2/S1054204323000588a.pdf/performing-ai-labor-and-complexity-on-the-contemporary-stage.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "一、AGI 什么时候来？先问：你说的 AGI 是什么",
+      "id": "ai-future-0",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#ai-future-0",
+      "status": "mounted",
+      "urls": [
+        "https://dn721809.ca.archive.org/0/items/a-path-towards-autonomous-machine-intelligence/Yann%20LeCun%20-%20A%20Path%20Towards%20Autonomous%20Machine%20Intelligence%20Version%200.9.2,%202022-06-27.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Zhanguzhinova 等，Artificial Intelligence as a Creative Tool in Generative Costume",
+      "id": "i-d7223b958b5c",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-d7223b958b5c",
+      "status": "mounted",
+      "urls": [
+        "https://keruenjournal.kz/main/article/download/1358/678"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "虚拟制作的舞美回归",
+      "id": "entry-090",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-090",
+      "status": "mounted",
+      "urls": [
+        "https://mdpi-res.com/d_attachment/arts/arts-15-00054/article_deploy/arts-15-00054.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "SAG-AFTRA 2023 电视/电影合同摘要：数字替身的同意与报酬",
+      "id": "entry-135",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-135",
+      "status": "mounted",
+      "urls": [
+        "https://www.sagaftra.org/sites/default/files/sa_documents/TV-Theatrical_23_Summary_Agreement_Final.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "R.U.R. 美国 Theatre Guild 巡演剧照，1928–1929",
+      "id": "i-8068c671c6be",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-8068c671c6be",
+      "status": "mounted",
+      "urls": [
+        "https://commons.wikimedia.org/wiki/File:Capek_RUR.jpg"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "人間型ロボットのキャラクタ表現のための対話の振る舞い制御モデル",
+      "id": "i-1408434aafc6",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-1408434aafc6",
+      "status": "mounted",
+      "urls": [
+        "https://www.jstage.jst.go.jp/article/tjsai/33/5/33_C-I37/_pdf/-char/ja",
+        "https://www.jstage.jst.go.jp/article/tjsai/33/5/33_C-I37/_pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "L&#x27;inquiétante étrangeté du robot-acteur sur la scène de théâtre",
+      "id": "lit-paper-26",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-paper-26",
+      "status": "mounted",
+      "urls": [
+        "https://shs.cairn.info/article/NRE_033_0107/pdf?lang=fr"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Future Audiences – Theatre Experiences in the Time of Immersive Technologies",
+      "id": "lit-paper-45",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-paper-45",
+      "status": "mounted",
+      "urls": [
+        "https://zenodo.org/records/14623550",
+        "https://zenodo.org/records/14623550/preview/2023-dissertation_msc-di-davidkelly_DIGITAL.pdf",
+        "https://zenodo.org/records/14623550/files/2023-dissertation_msc-di-davidkelly_DIGITAL.pdf?download=1"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Tangible Scenography as a Holistic Design Method for Human-Robot Interaction",
+      "id": "lit-paper-5",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-paper-5",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2405.19449v2",
+        "https://arxiv.org/pdf/2405.19449",
+        "https://arxiv.org/html/2405.19449"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "仿生人戏剧《再见》的创作与上演",
+      "id": "entry-120",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-120",
+      "status": "mounted",
+      "urls": [
+        "https://mdpi-res.com/d_attachment/futureinternet/futureinternet-09-00075/article_deploy/futureinternet-09-00075.pdf",
+        "https://www.mdpi.com/1999-5903/9/4/75/pdf",
+        "https://mdpi-res.com/futureinternet/futureinternet-09-00075/article_deploy/html/images/futureinternet-09-00075-g001-550.jpg"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "StageDesigner：由剧本生成舞美",
+      "id": "entry-074",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-074",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/html/2503.02595v1",
+        "https://arxiv.org/abs/2503.02595",
+        "https://deadsmither5.github.io/2025/01/03/StageDesigner/",
+        "https://deadsmither5.github.io/2025/01/03/StageDesigner/demo.mp4"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "“You act as Human, and I will act as AI”: Technological Rehearsals at the Interf",
+      "id": "supp-9",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#supp-9",
+      "status": "mounted",
+      "urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A4D39EEF6CD037EB577D1FFBD814D921/S1054204324000042a.pdf/div-class-title-you-act-as-human-and-i-will-act-as-ai-div.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Actor &amp; Avatar: A Scientific and Artistic Catalog",
+      "id": "lit-book-84",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-84",
+      "status": "mounted",
+      "urls": [
+        "https://dn721801.ca.archive.org/0/items/oapen-20.500.12657-74753/9783839467619.pdf",
+        "https://archive.org/download/oapen-20.500.12657-74753/9783839467619.pdf",
+        "https://www.transcript-verlag.de/media/pdf/02/e6/0c/oa9783839467619.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "AIST++ 舞蹈动作—音乐数据集",
+      "id": "entry-278",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-278",
+      "status": "mounted",
+      "urls": [
+        "https://ar5iv.labs.arxiv.org/html/2101.08779"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "美国版权局《版权与人工智能》第二部分：可版权性",
+      "id": "entry-136",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-136",
+      "status": "mounted",
+      "urls": [
+        "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "虚拟数字人技术与应用",
+      "id": "lit-book-100",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-100",
+      "status": "mounted",
+      "urls": [
+        "https://www.tup.tsinghua.edu.cn/upload/books/yz/101581-01.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Research in Drama Education: The Journal of Applied Theatre and Performance",
+      "id": "lit-journal-5",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-journal-5",
+      "status": "mounted",
+      "urls": [
+        "https://eprints.qut.edu.au/251872/1/177742601.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Artificial Intelligence in Creative Industries: Psychological and Social Implica",
+      "id": "supp-26",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#supp-26",
+      "status": "mounted",
+      "urls": [
+        "https://researchlrc.wiut.uz/media/attachments/2026/08/07/artificial-intelligence-in-creative-industries_26_08_07_17_14_10.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Dóra Horváth，〈Curtain call for AI: Transforming theatre through technology〉，Sust",
+      "id": "i-778be78057c8",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-778be78057c8",
+      "status": "mounted",
+      "urls": [
+        "https://real.mtak.hu/224986/1/Curtain%20call%20for%20AI.pdf",
+        "https://unipub.lib.uni-corvinus.hu/11438/1/1-s2.0-S2666188825003132-main.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "歌剧观众面部情绪效价",
+      "id": "entry-087",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-087",
+      "status": "mounted",
+      "urls": [
+        "https://mdpi-res.com/d_attachment/sensors/sensors-23-02688/article_deploy/sensors-23-02688.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Skip-BART：自动舞台灯光是规则还是生成",
+      "id": "entry-076",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-076",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2506.01482v2",
+        "https://ar5iv.labs.arxiv.org/html/2506.01482",
+        "https://github.com/RS2002/Skip-BART"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Rep Radio S13E06 — Algorithmic Theater: Annie Dorsen",
+      "id": "pkg2-13",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#pkg2-13",
+      "status": "mounted",
+      "urls": [
+        "https://download1078.mediafire.com/1gxtz90g4i9gS59Dh-oOU6TP0aTpVSEhfP6VI9qfM61vctGtfSCNIf4k_gNVO4Q6_tiEdO8gXQ8Zbgbx8gsmfzUms5bUGkkYkLYbU2BUkG6EJmY6qBxhVost5pgH00oMDDqeFaxU8g8KH_3qbphygQ6i5Db1F49M0DSbgcxhvQs/d3xohx6mcsold1v/RR_S13E06+-+Algorithmic+Theater+-+Annie+Dorsen.m4a"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Yazbahar，“Ben, Dijital Şair OpenAI”…，Edebî Eleştiri Dergisi 7(2)，2023",
+      "id": "i-549a1930b1bf",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-549a1930b1bf",
+      "status": "mounted",
+      "urls": [
+        "https://dergipark.org.tr/tr/download/issue-full-file/80642",
+        "https://dergipark.org.tr/tr/download/article-file/3359217"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Avatars, personnages et acteurs virtuels",
+      "id": "lit-book-46",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-46",
+      "status": "mounted",
+      "urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9782760537798-fm/pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Blast Theory《Cat Royale》（2023）",
+      "id": "entry-184",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-184",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2410.22462",
+        "https://link.springer.com/content/pdf/10.1007/978-981-96-3525-2_6.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Similarité en intension vs en extension : à la croisée de l&#x27;informatique et",
+      "id": "lit-paper-9",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-paper-9",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/0912.4879v1",
+        "https://arxiv.org/pdf/0912.4879",
+        "https://arxiv.org/pdf/0912.4879#page=4"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "ACM Transactions on Computer-Human Interaction",
+      "id": "lit-journal-14",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-journal-14",
+      "status": "mounted",
+      "urls": [
+        "https://research.gold.ac.uk/id/eprint/31949/1/TOCHI_2021__Minor_Revision_Boiling_accepted.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Internetauftritte. Eine Theatergeschichte der neuen Medien",
+      "id": "lit-book-47",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-47",
+      "status": "mounted",
+      "urls": [
+        "https://media2.hugendubel.de/shop/coverscans/229PDF/22999772_afdb9049-71eb-4b02-a35e-ea94dd3ae0af.pdf",
+        "https://www.inlibra.com/document/download/pdf/uuid/b3e560ec-0a73-3547-89cd-f99446351f5a"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "作为媒介的人工智能：表演艺术转型",
+      "id": "entry-118",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-118",
+      "status": "mounted",
+      "urls": [
+        "https://dergipark.org.tr/tr/download/article-file/5232899",
+        "https://cdn.istanbul.edu.tr/file/JTA6CLJ8T5/EFF1DDB258254BE48DCB1F726BC2A1A7"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "AI in Art Practices and Research Conference 2024",
+      "id": "lit-conf-11",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-conf-11",
+      "status": "mounted",
+      "urls": [
+        "https://unatc.ro/devunatc/wp-content/uploads/2024/02/UNATC-CONFERENCE-BROCHURE-AI-in-Art-Practices-and-Research-2024.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Re-enacting the Bodily Self on Stage: Embodied Cognition Meets Psychoanalysis",
+      "id": "lit-paper-41",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-paper-41",
+      "status": "mounted",
+      "urls": [
+        "https://doi.org/10.3389/fpsyg.2019.00492",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6460994/pdf/fpsyg-10-00492.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Frontiers in Human Neuroscience",
+      "id": "lit-journal-19",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-journal-19",
+      "status": "mounted",
+      "urls": [
+        "https://www.frontiersin.org/research-topics/8240/pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Harold Cohen: AARON Feb 3–May 19, 2024（新闻稿页）",
+      "id": "i-e76b3a740ca9",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-e76b3a740ca9",
+      "status": "mounted",
+      "urls": [
+        "https://whitneymedia.org/assets/generic_file/2943/Harold_Cohen__AARON_Press_Release_1.29.24.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "《ABBA Voyage》与“数字幽灵”批评",
+      "id": "entry-063",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-063",
+      "status": "mounted",
+      "urls": [
+        "https://eprints.whiterose.ac.uk/id/eprint/201432/1/Ng_ACCEPTED.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Theater as Data: Computational Journeys into Theater Research",
+      "id": "lit-book-78",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-78",
+      "status": "mounted",
+      "urls": [
+        "https://www.fulcrum.org/ebooks/ww72bd53x/download?locale=en",
+        "https://publish.fid-media.de/server/api/core/bitstreams/3dd09ac8-6ee8-4cef-822c-6c96b4abf78e/content",
+        "https://www.fulcrum.org/concern/monographs/fq977w923"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Sawaddee，“Who Can Replace a Man?”… Robots and AI…，Journal of Arts and Thai Studi",
+      "id": "i-d2c09fc388ab",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-d2c09fc388ab",
+      "status": "mounted",
+      "urls": [
+        "https://so08.tci-thaijo.org/index.php/artssu/article/download/488/348"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "人工智能生成图像与舞美设计（2024）",
+      "id": "entry-271",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-271",
+      "status": "mounted",
+      "urls": [
+        "https://concept.unatcpress.ro/index.php/cpt/article/download/208/192/316",
+        "https://concept.unatcpress.ro/index.php/cpt/article/download/208/192"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Performance Research Methods: Interdisciplinary Methods for Theatre, Dance and P",
+      "id": "supp-27",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#supp-27",
+      "status": "mounted",
+      "urls": [
+        "https://archive.org/download/2da3938d-b94d-4013-97e9-fc36302abce6/2da3938d-b94d-4013-97e9-fc36302abce6.pdf",
+        "https://archive.org/download/2da3938d-b94d-4013-97e9-fc36302abce6/2da3938d-b94d-4013-97e9-fc36302abce6.pdf#page=1"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "IFTR 2025 Performing Carnival!（含 From Archive to AI 联合分会）",
+      "id": "lit-conf-0",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-conf-0",
+      "status": "mounted",
+      "urls": [
+        "https://eprints.lancs.ac.uk/id/eprint/230584/1/dpf_iftr_2025_ppt.pdf",
+        "https://zenodo.org/records/18694626"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "V-JEPA",
+      "id": "entry-023",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-023",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2404.08471"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "BEASTS: Dual Perspectives on Virtual Puppetry through Theatrical Expression and ",
+      "id": "supp-8",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#supp-8",
+      "status": "mounted",
+      "urls": [
+        "https://vhil.stanford.edu/sites/g/files/sbiybj29011/files/media/file/kim-siggraph.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Contemporary Theatre Review",
+      "id": "lit-journal-2",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-journal-2",
+      "status": "mounted",
+      "urls": [
+        "https://crco.cssd.ac.uk/id/eprint/1775/3/Kings%20%20Queens%20%20Monsters%20%20and%20Things%20%20Digital%20Drag%20Performance%20and%20Queer%20Moves%20in%20Artificial%20Intelligence%20%20AI%20.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "人工智能是否具基本主体性",
+      "id": "entry-115",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-115",
+      "status": "mounted",
+      "urls": [
+        "https://static1.squarespace.com/static/528facb6e4b0a18b7e9cde91/t/65eaab56af9c6c660111a3d8/1709878106334/Does+artificial+intelligence+exhibit+basic+fundamental+subjectivity+A+neurophilosophical+argument.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Teatro e mondo digitale. Attori, scena e pubblico",
+      "id": "lit-book-21",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-21",
+      "status": "mounted",
+      "urls": [
+        "https://web.archive.org/web/20250618170644/https://www.cirma.unito.it/pizzo/Pizzo%20-%20Teatro%20e%20Mondo%20Digitale%20(draft).pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "佛罗里达大学：AI、数据与表演的身体",
+      "id": "i-ccab82f19674",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-ccab82f19674",
+      "status": "mounted",
+      "urls": [
+        "https://archive.syllabus.ufl.edu/2024-Spring-TPA%204930%20-%20Special%20Topics%20in%20Theatre%20Production-AI,%20Data%20&%20the%20Performing%20Body-231387.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "访客为博物馆 AI 服务付出的适应劳动",
+      "id": "entry-243",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-243",
+      "status": "mounted",
+      "urls": [
+        "https://mdpi-res.com/d_attachment/sustainability/sustainability-18-12263/article_deploy/sustainability-18-12263.pdf?version=1796128755"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Robots and Art: Exploring an Unlikely Symbiosis",
+      "id": "lit-book-54",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-54",
+      "status": "mounted",
+      "urls": [
+        "https://goldberg.berkeley.edu/pubs/Jochum-Goldberg-Cultivating-the-Uncanny.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Flat Earth Theatre《R.U.R.》“A defiant robot”，2009",
+      "id": "i-cf5c45303c6f",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-cf5c45303c6f",
+      "status": "mounted",
+      "urls": [
+        "https://commons.wikimedia.org/wiki/File:A_defiant_robot_(5411013827).jpg"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Your Robot Will Feel You Now: Empathy in Robots and Embodied Agents",
+      "id": "supp-25",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#supp-25",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2603.20200",
+        "https://arxiv.org/pdf/2603.20200#page=3"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Actor’s Note：不替演员写，只按剧本、角色和排练阶段提问",
+      "id": "entry-298",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-298",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/html/2603.01314v1"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "AI4Narratives 2020论文集（CEUR Vol-2794）",
+      "id": "i-a2efa39502ad",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-a2efa39502ad",
+      "status": "mounted",
+      "urls": [
+        "https://ceur-ws.org/Vol-2794/paper2.pdf",
+        "https://ceur-ws.org/Vol-2794/paper3.pdf",
+        "https://ceur-ws.org/Vol-2794/keynote1.pdf",
+        "https://ceur-ws.org/Vol-2794/keynote2.pdf",
+        "https://ceur-ws.org/Vol-2794/paper1.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Theatres of Artificial Intelligence and the Overlooked Performances of Computing",
+      "id": "lit-paper-57",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-paper-57",
+      "status": "mounted",
+      "urls": [
+        "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/0409090a-a40f-5b13-8594-82225b7394be/content",
+        "https://hdl.handle.net/11343/290614"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "La performance virtuale del sé nelle arti digitali dal vivo. Prospettive millenn",
+      "id": "cont1210-paper-04",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#cont1210-paper-04",
+      "status": "mounted",
+      "urls": [
+        "https://antropologiaeteatro.unibo.it/article/view/20971/18898",
+        "https://antropologiaeteatro.unibo.it/article/view/20971",
+        "https://doi.org/10.6092/issn.2039-2281/20971"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Interaction Design in Digital Theatre: Experiences and Technologies",
+      "id": "lit-paper-28",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-paper-28",
+      "status": "mounted",
+      "urls": [
+        "https://revue.univ-oran2.dz/Revue/Passerelle/index.php/Passerelle/article/download/441/425",
+        "https://revue.univ-oran2.dz/Revue/Passerelle/index.php/Passerelle/article/view/441/425"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Acting the Part",
+      "id": "pkg2-4",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#pkg2-4",
+      "status": "mounted",
+      "urls": [
+        "https://press.umich.edu/content/download/528882/6493870/version/1/file/9780472077717.jpg",
+        "https://www.fulcrum.org/concern/file_sets/8s45qc84w?locale=en"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "تھیٹر پلے «وی جین، ایرر 404 ناٹ فاؤنڈ»（V Gen - Error 404: Not Found）",
+      "id": "i-207434304421",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-207434304421",
+      "status": "mounted",
+      "urls": [
+        "https://www.geo.tv/latest/567198-world-culture-festival-italian-puppetry-sci-fi-satire-spellbind-karachiites-on-8th-day",
+        "https://www.artscouncil.org.pk/wp-content/uploads/2024/09/Updated-Schedule-of-World-Culture-Festival-2024.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "ロボット漫才自動生成システム",
+      "id": "i-57818aff330c",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-57818aff330c",
+      "status": "mounted",
+      "urls": [
+        "https://www.jstage.jst.go.jp/article/jjske/15/1/15_TJSKE-D-15-00023/_pdf/-char/ja"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Transformationen der Theaterlandschaft: Zur Fördersituation der Freien Darstelle",
+      "id": "lit-book-82",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-82",
+      "status": "mounted",
+      "urls": [
+        "https://www.transcript-verlag.de/shopMedia/openaccess/pdf/oa9783839464465.pdf",
+        "https://www.ssoar.info/ssoar/bitstream/handle/document/83634/ssoar-2022-schneider-Transformationen_der_Theaterlandschaft_Zur_Fordersituation.pdf?sequence=1&isAllowed=y&lnkname=ssoar-2022-schneider-Transformationen_der_Theaterlandschaft_Zur_Fordersituation.pdf",
+        "https://www.inlibra.com/document/download/pdf/uuid/26ec600b-537a-3080-8482-24fd12eb82c9",
+        "https://www.inlibra.com/document/download/pdf/uuid/317531a3-40b3-381e-848f-1d54221abac3",
+        "https://www.inlibra.com/document/download/pdf/uuid/13fb7bfe-7560-3c10-a791-14d69a676e41"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Bodies in Commotion: Disability and Performance",
+      "id": "lit-book-22",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-22",
+      "status": "mounted",
+      "urls": [
+        "https://press.umich.edu/pdf/0472098918-intro.pdf",
+        "https://press.umich.edu/pdf/0472098918-toc.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Captioning and Subtitling for d/Deaf and Hard of Hearing Audiences",
+      "id": "lit-book-73",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-73",
+      "status": "mounted",
+      "urls": [
+        "https://library.oapen.org/bitstream/20.500.12657/51813/1/9781787357105.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Theatre and Cognitive Neuroscience",
+      "id": "lit-book-55",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-55",
+      "status": "mounted",
+      "urls": [
+        "https://toc.library.ethz.ch/objects/pdf03/z01_978-1-4725-8478-6_01.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Kocsis，Animatronika – bábművészet és technológia，Theatron 15(3)，2021",
+      "id": "i-2ba76f44b2b8",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-2ba76f44b2b8",
+      "status": "mounted",
+      "urls": [
+        "http://real.mtak.hu/147091/1/Theatron-2021.3.13-Kocsis.pdf",
+        "https://theatron.hu/wp-content/uploads/2021/11/Theatron-2021.3.13-Kocsis.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Vajdíková，From Homunculus to Cybernetics…，The Slovak Theatre 74(3)，2026",
+      "id": "i-24213702a5a3",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-24213702a5a3",
+      "status": "mounted",
+      "urls": [
+        "https://www.sav.sk/journals/uploads/10020924SD_3-2026_strany_vajdikova.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "ACuTe Peripheries of Performing Arts &amp; New Technologies",
+      "id": "lit-conf-6",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-conf-6",
+      "status": "mounted",
+      "urls": [
+        "https://preazkunazentroa.azkunazentroa.eus/wp-content/uploads/sites/3/2025/05/folleto_acute_web.pdf#page=9"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Cultural Technologies: Robots and Artificial Intelligence in the Performing Arts",
+      "id": "lit-book-102",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-102",
+      "status": "mounted",
+      "urls": [
+        "https://library.oapen.org/bitstream/handle/20.500.12657/104305/9781003475972_10.4324_9781003475972-9.pdf?isAllowed=y&sequence=1"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Performing the Digital: Performativity and Performance Studies in Digital Cultur",
+      "id": "lit-book-59",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-59",
+      "status": "mounted",
+      "urls": [
+        "https://library.oapen.org/bitstream/20.500.12657/31479/1/627661.pdf",
+        "https://www.inlibra.com/document/download/pdf/uuid/0073776c-e7df-327d-9c67-a338d325eef4"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "A Hierarchical Latent Vector Model for Learning Long-Term Structure in Music",
+      "id": "i-564e3d6ce9ce",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-564e3d6ce9ce",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/1803.05428v1"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Da poco concluso il laboratorio di scrittura con Piero Maccarinelli",
+      "id": "i-0b10aabacbac",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-0b10aabacbac",
+      "status": "mounted",
+      "urls": [
+        "https://accademiasilviodamico.b-cdn.net/wp-content/uploads/2018/08/28032018115935_ita37280320181158120.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Rimini Protokoll《Uncanny Valley》中的 Thomas Melle 机器人替身，Vidy 剧院，2019",
+      "id": "i-7e7b523af2c7",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-7e7b523af2c7",
+      "status": "mounted",
+      "urls": [
+        "https://commons.wikimedia.org/wiki/File:Robot_Thomas_Melle_01_4.jpg",
+        "https://commons.wikimedia.org/wiki/File:Robot_Thomas_Melle_01.jpg",
+        "https://commons.wikimedia.org/wiki/File:Robot_Thomas_Melle_01_2.jpg",
+        "https://commons.wikimedia.org/wiki/File:Robot_Thomas_Melle_01_3.jpg"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "If the archive can’t consent: Reimagining motion data and AI ethics for dance’s ",
+      "id": "supp-18",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#supp-18",
+      "status": "mounted",
+      "urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/0983EA5231006B0863F7D16ED080B6C2/S303337252510009Xa.pdf/if-the-archive-cant-consent-reimagining-motion-data-and-ai-ethics-for-dances-embodied-histories.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Gareth White《论沉浸式戏剧》（On Immersive Theatre，2012）",
+      "id": "entry-169",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-169",
+      "status": "mounted",
+      "urls": [
+        "https://repository.cssd.ac.uk/143/1/On_immersive_Theatre_white.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Literatura, teatro e inteligencia artificial",
+      "id": "lit-book-103",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-103",
+      "status": "mounted",
+      "urls": [
+        "https://reunir.unir.net/bitstream/handle/123456789/18367/CAP%c3%8dTULO.pdf?sequence=1&isAllowed=y",
+        "https://reunir.unir.net/server/api/core/bitstreams/a8a630cb-43a1-4867-ac69-18efa7b46ddb/content"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Interactive storytelling. Teorie e pratiche del racconto dagli ipertesti all&#x2",
+      "id": "lit-book-75",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-75",
+      "status": "mounted",
+      "urls": [
+        "https://www.audinoeditore.it/download.php?id=VTJGc2RHVmtYMTg2VG0xOFNHOWFPTXZ6aTBRMUp6TisyQjhKSThTNG1mZz0="
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "NeRF",
+      "id": "entry-003",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-003",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2003.08934"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Japanese Robot Culture: Performance, Imagination, and Modernity",
+      "id": "lit-book-57",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-57",
+      "status": "mounted",
+      "urls": [
+        "https://link.springer.com/content/pdf/bfm:978-1-137-52527-7/1.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Digital theatre studies: crossing perspective and methods with cognitive science",
+      "id": "lit-paper-22",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-paper-22",
+      "status": "mounted",
+      "urls": [
+        "https://shs.hal.science/halshs-05140991v1/file/THEATRALIA_COLLOQUE.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "CO-OPERA: A Human-AI Collaborative Playwriting Tool to Support Creative Storytel",
+      "id": "lit-paper-13",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-paper-13",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2506.00791v1",
+        "https://arxiv.org/pdf/2506.00791",
+        "https://arxiv.org/html/2506.00791v1/figures/figure1.jpg"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "DramaChain Bench: An End-to-End Benchmark for Short-Drama Generation",
+      "id": "i-302ba1986926",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-302ba1986926",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2609.00646",
+        "https://arxiv.org/html/2609.00646v2"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "THEaiTRE: Generating Theatre Play Scripts using Artificial Intelligence",
+      "id": "i-fbfc42aabfa4",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-fbfc42aabfa4",
+      "status": "mounted",
+      "urls": [
+        "https://ufal.mff.cuni.cz/books/preview/2022-schmidtova_full.pdf",
+        "https://phaidra.ustp.at/api/object/o:7820/download#page=16"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Theatrical Language Processing: Exploring AI-Augmented Improvisational Acting an",
+      "id": "lit-paper-10",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-paper-10",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2505.04890v2",
+        "https://arxiv.org/pdf/2505.04890",
+        "https://arxiv.org/pdf/2505.04890#page=1"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "HERB《Sure Thing》快速戏剧系统",
+      "id": "entry-050",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-050",
+      "status": "mounted",
+      "urls": [
+        "https://publications.ri.cmu.edu/storage/publications/pub_files/2014/9/ARSO2014-Drama.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "《舞台上的数据：一种新的艺术材料》",
+      "id": "i-899732ec8df4",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-899732ec8df4",
+      "status": "mounted",
+      "urls": [
+        "https://zenodo.org/records/24472200/files/ODD%203%20-%20TD.pdf?download=1"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Audience Amplified：人工智能虚拟观众",
+      "id": "entry-098",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-098",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/html/2511.02807",
+        "https://arxiv.org/pdf/2511.02807",
+        "https://arxiv.org/html/2511.02807v1/img/0000.jpg"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Roboter, Künstliche Intelligenz und Transhumanismus in Literatur, Film und ander",
+      "id": "lit-book-77",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-77",
+      "status": "mounted",
+      "urls": [
+        "https://www.winter-verlag.de/de/assets/public/9783825372057/Inhalt.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Geminoid Studies: Science and Technologies for Humanlike Teleoperated Androids",
+      "id": "lit-book-61",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-61",
+      "status": "mounted",
+      "urls": [
+        "http://www.bartneck.de/publications/2018/android-persuasion/bartneckOgawa2018",
+        "https://link.springer.com/content/pdf/bfm%3A978-981-10-8702-8%2F1.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Speech and Language Processing（第 3 版稿）",
+      "id": "ai-front-13",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#ai-front-13",
+      "status": "mounted",
+      "urls": [
+        "https://web.stanford.edu/~jurafsky/slp3/1.pdf",
+        "https://web.stanford.edu/~jurafsky/slp3/ed3book_aug26.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "OpenDance: Multimodal Controllable 3D Dance Generation with Large-scale Internet",
+      "id": "supp-6",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#supp-6",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2506.07565",
+        "https://arxiv.org/html/2506.07565v2/teaser2_2.png"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "人在回路策选",
+      "id": "i-e99f29738471",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-e99f29738471",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/html/2405.07111v1"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Rixon &amp; Brumpton，〈Co-designing digital scenographies with Artificial Intelli",
+      "id": "i-5ed7e371e087",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-5ed7e371e087",
+      "status": "mounted",
+      "urls": [
+        "https://eprints.qut.edu.au/252965/1/Rixon_Brumpton_Codesigning_with_Articifial_intelligence_v2.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "RT-2：视觉—语言—行动模型",
+      "id": "ai-node-19",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#ai-node-19",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2307.15818"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "International Journal of Performance Arts and Digital Media",
+      "id": "lit-journal-0",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-journal-0",
+      "status": "mounted",
+      "urls": [
+        "https://pure.uva.nl/ws/files/330572172/Using_AI_in_documentation_working_with_ChatGPT-3.5_on_the_Lynn_Hershman_Leeson_archive.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "ControlNet",
+      "id": "entry-010",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-010",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2302.05543"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "OPEN-THEATRE：大型语言模型互动戏剧开源工具",
+      "id": "entry-049",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-049",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/html/2509.16713v1/combined.png"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "The Arts and Computational Culture: Real and Virtual Worlds",
+      "id": "lit-book-99",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-99",
+      "status": "mounted",
+      "urls": [
+        "https://gala.gre.ac.uk/id/eprint/45636/7/45636_WEINEL_The_senses_beyond_New_directions_in_game_engine_experiences.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Creative AI for Live Interactive Performances: First International Workshop, CLI",
+      "id": "lit-book-109",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-109",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2602.06915"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "The Routledge Companion to Theatre, Performance and Cognitive Science",
+      "id": "lit-book-63",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-63",
+      "status": "mounted",
+      "urls": [
+        "https://estherpascual.com/wp-content/uploads/2015/07/AbrantesPascual.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Codec Avatars通用面部编码",
+      "id": "entry-018",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-018",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2407.13038v1",
+        "https://arxiv.org/pdf/2407.13038"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Trusting Performance: A Cognitive Approach to Embodiment in Drama",
+      "id": "lit-book-40",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-40",
+      "status": "mounted",
+      "urls": [
+        "https://link.springer.com/content/pdf/bfm:978-0-230-37075-3/1.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "仿生机器人版《三姐妹》",
+      "id": "i-8342d49e1f02",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-8342d49e1f02",
+      "status": "mounted",
+      "urls": [
+        "https://md.jpf.go.jp/userfiles/file/JPN_Three_Sisters_Android.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Co-evoluzione nel rapporto tra creazione artistica e intelligenza artificiale. S",
+      "id": "cont1210-paper-03",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#cont1210-paper-03",
+      "status": "mounted",
+      "urls": [
+        "https://antropologiaeteatro.unibo.it/article/view/20972/18902",
+        "https://antropologiaeteatro.unibo.it/article/view/20972",
+        "https://doi.org/10.6092/issn.2039-2281/20972"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "The 2025 AI Index Report",
+      "id": "ai-front-9",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#ai-front-9",
+      "status": "mounted",
+      "urls": [
+        "https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf?v=1763403967"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "VR 戏剧与服务不足观众",
+      "id": "entry-263",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-263",
+      "status": "mounted",
+      "urls": [
+        "https://repository.essex.ac.uk/35905/1/2024-56230-001.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "注意力就是你所需要的",
+      "id": "ai-node-13",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#ai-node-13",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/1706.03762"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Creative Robotics Theatre (UAL Creative Computing Institute)",
+      "id": "d-d-k-12",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#d-d-k-12",
+      "status": "mounted",
+      "urls": [
+        "https://ualresearchonline.arts.ac.uk/id/eprint/22245/1/88f29acc-5b75-4f90-bcac-d188562bfe28.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "ロボットは井戸端会議に入れるか 日常会話の演劇的創作場面におけるフィールドワーク",
+      "id": "i-b5af3a44be9a",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-b5af3a44be9a",
+      "status": "mounted",
+      "urls": [
+        "https://www.jstage.jst.go.jp/article/jcss/22/1/22_9/_pdf",
+        "https://www.jcss.gr.jp/meetings/jcss2015/proceedings/pdf/JCSS2015_OS12-6.pdf",
+        "https://www.jstage.jst.go.jp/article/jcss/22/1/22_9/_pdf/-char/ja"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Improbotics：即兴戏剧中的模仿游戏",
+      "id": "entry-042",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-042",
+      "status": "mounted",
+      "urls": [
+        "https://ar5iv.labs.arxiv.org/html/1809.01807",
+        "https://arxiv.org/abs/1809.01807",
+        "https://arxiv.org/pdf/1809.01807",
+        "https://arxiv.org/html/1809.01807v1/P1090971.JPG"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "MYCIN：基于计算机的医疗咨询",
+      "id": "ai-node-7",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#ai-node-7",
+      "status": "mounted",
+      "urls": [
+        "https://www.shortliffe.net/Shortliffe-1976/MYCIN-Chapter%201.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Interconnected virtual space and Theater. Practice as research on theater stage ",
+      "id": "lit-paper-7",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-paper-7",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2407.11989v1",
+        "https://arxiv.org/pdf/2407.11989",
+        "https://arxiv.org/pdf/2407.11989#page=2"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "MEGADance: Mixture-of-Experts Architecture for Genre-Aware 3D Dance Generation",
+      "id": "supp-5",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#supp-5",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2505.17543v1",
+        "https://arxiv.org/html/2505.17543v3/fig/teaser.png"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "A Blueprint for Affective Computing: A Sourcebook and Manual",
+      "id": "lit-book-31",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-31",
+      "status": "mounted",
+      "urls": [
+        "https://www.unige.ch/cisa/application/files/9414/6721/0689/Scherer_and_Banziger-2010-On_the_use_of_actor_portrayals_in_research_on_emotional_expression.pdf",
+        "https://archive.org/details/isbn_9780199566709"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "\"I Fregi del Ceppo\" : when artificial intelligence and geomatics meet in theatre",
+      "id": "lit-paper-44",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-paper-44",
+      "status": "mounted",
+      "urls": [
+        "https://zenodo.org/records/15016900",
+        "https://zenodo.org/records/15016900/preview/I%20Fregi%20del%20Ceppo%20when%20artificial%20intelligence%20and%20geomatics%20meet%20theatre.pdf",
+        "https://zenodo.org/records/15016900/files/I%20Fregi%20del%20Ceppo%20when%20artificial%20intelligence%20and%20geomatics%20meet%20theatre.pdf?download=1"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Kinesthetic Empathy in Creative and Cultural Practices",
+      "id": "lit-book-44",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-44",
+      "status": "mounted",
+      "urls": [
+        "https://eprints.whiterose.ac.uk/77415/11/Empathy%20and%20exchange_with_coversheet.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Creating Digitally: Shifting Boundaries: Arts and Technologies—Contemporary Appl",
+      "id": "lit-book-86",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-86",
+      "status": "mounted",
+      "urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-031-31360-8_7",
+        "https://link.springer.com/content/pdf/10.1007/978-3-031-31360-8_7.pdf?pdf=inline%20link"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Spy on Me #5 – Enter: AI (Festivalzeitung)",
+      "id": "i-f28ee5d2234c",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-f28ee5d2234c",
+      "status": "mounted",
+      "urls": [
+        "https://www.hebbel-am-ufer.de/fileadmin/Hau/HAU3000/Publikationen/Spy_on_Me_5_Zeitung-3.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "人工即兴者",
+      "id": "i-4f1714cd6e0a",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-4f1714cd6e0a",
+      "status": "mounted",
+      "urls": [
+        "https://ar5iv.labs.arxiv.org/html/1809.01807",
+        "https://arxiv.org/pdf/1809.01807"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Improbotics 影像档案：从即兴机器人到 RoboTales",
+      "id": "entry-321",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-321",
+      "status": "mounted",
+      "urls": [
+        "https://improbotics.org/wp-content/uploads/2022/09/ellensmith_2022_thesis_aposthumanperformance.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Body, Space &amp; Technology",
+      "id": "lit-journal-7",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-journal-7",
+      "status": "mounted",
+      "urls": [
+        "https://www.bstjournal.com/article/id/26204/download/pdf/"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "WPA 联邦剧院 Marionette Theatre《R.U.R.》海报",
+      "id": "i-ef9af94ccb4f",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-ef9af94ccb4f",
+      "status": "mounted",
+      "urls": [
+        "https://commons.wikimedia.org/wiki/File:Marionette_Theatre_Presents_RUR,_WPA_Poster_(LOC_3c17506).svg"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "动态服装的实时投影",
+      "id": "entry-083",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-083",
+      "status": "mounted",
+      "urls": [
+        "https://mdpi-res.com/d_attachment/symmetry/symmetry-07-00182/article_deploy/symmetry-07-00182.pdf?version=1425046975",
+        "https://mdpi-res.com/d_attachment/symmetry/symmetry-07-00182/article_deploy/symmetry-07-00182.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Performance and Cognition: Theatre Studies and the Cognitive Turn",
+      "id": "lit-book-23",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-23",
+      "status": "mounted",
+      "urls": [
+        "https://toc.library.ethz.ch/objects/pdf/z01_978-0-415-76384-4_01.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Sophia Robot: Post Human Being",
+      "id": "lit-book-98",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-98",
+      "status": "mounted",
+      "urls": [
+        "https://static1.squarespace.com/static/592709a4ebbd1adfd985c6de/t/67747e52ca914c1a582ad0e4/1735687784832/Sophia%2BRobot_Post%2BHuman%2BBeing.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Invisible Strings: Deriving Puppetry Principles and their Hidden Connections to ",
+      "id": "lit-paper-6",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-paper-6",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2607.03289v1",
+        "https://arxiv.org/pdf/2607.03289",
+        "https://arxiv.org/html/2607.03289v1/puppetbreath.jpg"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Category: Uncanny valley — Wikimedia Commons",
+      "id": "pkg2-31",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#pkg2-31",
+      "status": "mounted",
+      "urls": [
+        "https://commons.wikimedia.org/wiki/File:Mori_Uncanny_Valley.svg"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "仿生演员与人工作者",
+      "id": "entry-123",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-123",
+      "status": "mounted",
+      "urls": [
+        "https://icla.openjournals.ge/index.php/icla/article/download/5653/5763"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Emergence and Artificial Intelligence in the Performing Arts",
+      "id": "i-f6030aa68c2e",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-f6030aa68c2e",
+      "status": "mounted",
+      "urls": [
+        "https://artes-teatru.ro/pdf/12-1/09_paper.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "黄翊與KUKA",
+      "id": "entry-059",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-059",
+      "status": "mounted",
+      "urls": [
+        "https://academic.tnua.edu.tw/upload/files/31-1(1).pdf",
+        "https://photos.ars.electronica.art/plugins/download_by_size/action.php?id=65&part=e&download&size=small"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Extending Digital Narrative with AI, Games, Chatbots, and XR: How Experimental C",
+      "id": "supp-28",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#supp-28",
+      "status": "mounted",
+      "urls": [
+        "https://mdpi-res.com/humanities/humanities-15-00017/article_deploy/html/images/humanities-15-00017-g001-550.jpg"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Personal and Ubiquitous Computing",
+      "id": "lit-journal-15",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-journal-15",
+      "status": "mounted",
+      "urls": [
+        "https://link.springer.com/content/pdf/10.1007/s00779-014-0819-7.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Leggere uno spettacolo multimediale. La nuova scena tra video mapping, interacti",
+      "id": "lit-book-69",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-69",
+      "status": "mounted",
+      "urls": [
+        "https://riviste.unimi.it/index.php/connessioniremote/issue/download/1557/PDF%20Fascicolo%20completo"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "European Journal of Theatre and Performance",
+      "id": "lit-journal-8",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-journal-8",
+      "status": "mounted",
+      "urls": [
+        "https://ejtp.eu/article/download/41785/40071#page=7",
+        "https://ejtp.eu/article/download/41785/40071"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "从角色扮演到戏剧互动：叙事链、Auto-Drama 与戏剧大模型",
+      "id": "entry-306",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-306",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2405.14231",
+        "https://arxiv.org/html/2405.14231v1",
+        "https://arxiv.org/html/2405.14231v1/figure/dramaLLM.png"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Challenging Disability and Interaction Norms in XR: Cooling Down the Empathy Mac",
+      "id": "i-26ad79f083cf",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-26ad79f083cf",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2507.15481",
+        "https://spectrum.library.concordia.ca/id/eprint/996691/1/jain_duarte_2025.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "算法戏剧",
+      "id": "i-b205cdd998ef",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-b205cdd998ef",
+      "status": "mounted",
+      "urls": [
+        "https://onassiswebdata.blob.core.windows.net/prod/documents/on_algorithmic_theatre.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "三、具身：会说话，不等于会走路、会递杯子",
+      "id": "ai-future-2",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#ai-future-2",
+      "status": "mounted",
+      "urls": [
+        "https://dn721809.ca.archive.org/0/items/a-path-towards-autonomous-machine-intelligence/Yann%20LeCun%20-%20A%20Path%20Towards%20Autonomous%20Machine%20Intelligence%20Version%200.9.2,%202022-06-27.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "四、劳动：是抢走整份工作，还是改掉工作里的几件事",
+      "id": "ai-future-3",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#ai-future-3",
+      "status": "mounted",
+      "urls": [
+        "https://prod.economic-policy.org/wp-content/uploads/2024/04/EcPol-2024-016_Proof_hi_Acemoglu.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "从阿维尼翁节目单到知识图谱：视觉语言模型与戏剧史",
+      "id": "entry-307",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-307",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2512.07452v1"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "AuraLuxMuse：音乐与专家引导的舞台灯光",
+      "id": "entry-075",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-075",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2610.11792",
+        "https://arxiv.org/html/2610.11792v1",
+        "https://arxiv.org/html/2610.11792v1/fig/teaser.png"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Collaborative Storytelling with Human Actors and AI Narrators",
+      "id": "lit-paper-4",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-paper-4",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2109.14728v1",
+        "https://arxiv.org/pdf/2109.14728",
+        "https://arxiv.org/html/2109.14728v1/PXL_20210619_122030316.jpg"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "机器中的戏剧构作",
+      "id": "entry-126",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-126",
+      "status": "mounted",
+      "urls": [
+        "https://ijcmr.online/2/article/download/183/190",
+        "https://ijcmr.online/2/article/download/183/190/1415"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "互联网、戏剧与时间",
+      "id": "entry-131",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-131",
+      "status": "mounted",
+      "urls": [
+        "https://wrap.warwick.ac.uk/id/eprint/93831/3/WRAP-internet-theatre-time-transmediating-theatron-Lavender-2017.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "欧洲剧院公约参与欧盟文化部门人工智能战略咨询",
+      "id": "i-18344403e709",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-18344403e709",
+      "status": "mounted",
+      "urls": [
+        "https://www.europeantheatre.eu/download-attached/18s80IaKYtGezcuuPHwPvo1TdIUYzC8PiQRKyFkV16jHHafskk"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "导演空间：可解释的人工智能排练建筑",
+      "id": "entry-048",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-048",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2602.06915#page=2"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Applied Theatre: International Case Studies and Challenges for Practice",
+      "id": "lit-book-29",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-29",
+      "status": "mounted",
+      "urls": [
+        "https://archive.org/details/appliedtheatrein0000unse",
+        "https://archive.org/details/appliedtheatrein0000unse_c8y1"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "ACM Transactions on Human-Robot Interaction",
+      "id": "lit-journal-13",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-journal-13",
+      "status": "mounted",
+      "urls": [
+        "https://pure.tudelft.nl/ws/portalfiles/portal/237582889/3678186.pdf",
+        "https://dspace.library.uu.nl/bitstreams/1723c49f-fa2d-47d8-a35c-cd64220f647b/download#page=11",
+        "https://dspace.library.uu.nl/bitstreams/1723c49f-fa2d-47d8-a35c-cd64220f647b/download"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Model Card: Grok 4.6（2026-08-12）",
+      "id": "i-cc56e9806e44",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-cc56e9806e44",
+      "status": "mounted",
+      "urls": [
+        "https://media.x.ai/v1/website/card-4p6-4cd2dc57.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "人工智能表演中的再现、表达与模拟",
+      "id": "entry-117",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-117",
+      "status": "mounted",
+      "urls": [
+        "https://koreascience.or.kr/article/JAKO202535232417468.pdf",
+        "https://www.koreascience.kr/article/JAKO202535232417468.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "酒店与旅游数字孪生的本体和治理缺口",
+      "id": "entry-248",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-248",
+      "status": "mounted",
+      "urls": [
+        "https://mdpi-res.com/d_attachment/sensors/sensors-26-02764/article_deploy/sensors-26-02764.pdf?version=1777461732"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "人はアンドロイドとどのような相互行為を行いうるか：アンドロイド演劇『三人姉妹』のマルチモーダル分析",
+      "id": "supp-22",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#supp-22",
+      "status": "mounted",
+      "urls": [
+        "https://www.jstage.jst.go.jp/article/tjsai/29/1/29_60/_pdf/-char/en#page=3"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Influential Machines: The Rhetoric of Computational Performance",
+      "id": "lit-book-88",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-88",
+      "status": "mounted",
+      "urls": [
+        "https://muse.jhu.edu/book/143471/pdf/download"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Performing Illusions: Cinema, Special Effects, and the Virtual Actor",
+      "id": "lit-book-25",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-25",
+      "status": "mounted",
+      "urls": [
+        "https://archive.org/details/performingillusi0000dann"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "人工智能：总体评述（莱特希尔报告）",
+      "id": "ai-node-6",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#ai-node-6",
+      "status": "mounted",
+      "urls": [
+        "https://rodsmith.nz/wp-content/uploads/Lighthill_1973_Report.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Live Performance and Video Games: Inspirations, Appropriations and Mutual Transf",
+      "id": "lit-book-96",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-96",
+      "status": "mounted",
+      "urls": [
+        "https://www.inlibra.com/document/download/pdf/uuid/1de5f66a-327b-3648-852f-13d62ba43aec"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Digital Creativity",
+      "id": "lit-journal-10",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-journal-10",
+      "status": "mounted",
+      "urls": [
+        "https://www.tandfonline.com/doi/full/10.1080/14626268.2025.2491471",
+        "https://www.utupub.fi/bitstreams/00046746-ecd3-460e-9b60-b645d758ce87/download#page=5",
+        "https://www.utupub.fi/bitstreams/00046746-ecd3-460e-9b60-b645d758ce87/download"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Dramaturge：协作式大语言模型智能体的剧本迭代修订",
+      "id": "i-4322f9e6feb3",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-4322f9e6feb3",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/html/2510.05188v4"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Jean-Marc Côté，“France in XXI Century. Robot orchestra”，1899",
+      "id": "i-7e3d66ec5a85",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-7e3d66ec5a85",
+      "status": "mounted",
+      "urls": [
+        "https://commons.wikimedia.org/wiki/File:France_in_XXI_Century._Robot_orchestra.jpg"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Acting and Performance in Moving Image Culture: Bodies, Screens, Renderings",
+      "id": "lit-book-41",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-41",
+      "status": "mounted",
+      "urls": [
+        "https://www.transcript-publishing.com/media/pdf/af/25/62/tstw1648_1fQzCbLjMKBpJu.pdf",
+        "https://www.inlibra.com/document/download/pdf/uuid/2dad1ba0-1820-32ac-80e0-e60753525282",
+        "https://www.inlibra.com/document/download/pdf/uuid/8297820e-0a29-3c45-8c84-f806ad131346"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "AI 시대 공연예술 제작 연구",
+      "id": "i-f895e4dff91b",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-f895e4dff91b",
+      "status": "mounted",
+      "urls": [
+        "https://koreascience.kr/article/JAKO202528757635564.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "从自然语言监督学习可迁移的视觉模型",
+      "id": "ai-node-16",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#ai-node-16",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2103.00020"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "纽约沉浸式戏剧劳动案例",
+      "id": "entry-260",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-260",
+      "status": "mounted",
+      "urls": [
+        "https://www.ilr.cornell.edu/sites/default/files-d8/ImmersiveTheater_0.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "AKN_Regie: bridging digital and performing arts",
+      "id": "lit-paper-11",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-paper-11",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2401.03761v1",
+        "https://arxiv.org/pdf/2401.03761",
+        "https://arxiv.org/pdf/2401.03761#page=3"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "操偶式控制现场机器人舞台演员的混合系统",
+      "id": "i-262d7c8fb512",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-262d7c8fb512",
+      "status": "mounted",
+      "urls": [
+        "https://hrc2.io/assets/pdfs/papers/HoffmanetalROMAN08.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Reinforcement Learning: An Introduction（第 2 版）",
+      "id": "ai-front-12",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#ai-front-12",
+      "status": "mounted",
+      "urls": [
+        "http://incompleteideas.net/book/RLbook2020.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "《Artificial Intelligence and Creativity》2022 论文集目录（CEUR Vol-3278）",
+      "id": "i-32a1478c6b98",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-32a1478c6b98",
+      "status": "mounted",
+      "urls": [
+        "https://ceur-ws.org/Vol-3278/paper1.pdf",
+        "https://ceur-ws.org/Vol-3278/paper2.pdf",
+        "https://ceur-ws.org/Vol-3278/paper3.pdf",
+        "https://ceur-ws.org/Vol-3278/paper4.pdf",
+        "https://ceur-ws.org/Vol-3278/paper5.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "ISDrama: Immersive Spatial Drama Generation through Multimodal Prompting",
+      "id": "i-f26a9d36520d",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-f26a9d36520d",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2504.20630"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "PERFORMING ARTS AND NEUROSCIENCE: BODY AND MIRRORS IN THEATRICAL EXPRESSIVITY",
+      "id": "lit-paper-33",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-paper-33",
+      "status": "mounted",
+      "urls": [
+        "https://renpress.it/index.php/gsdj/article/download/429/374"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Towards Enhanced Immersion and Agency for LLM-based Interactive Drama",
+      "id": "lit-paper-15",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-paper-15",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2502.17878v2",
+        "https://arxiv.org/pdf/2502.17878",
+        "https://arxiv.org/html/2502.17878v2/drama.png"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "潜在扩散模型",
+      "id": "entry-007",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-007",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2112.10752v2",
+        "https://arxiv.org/pdf/2112.10752"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Roboscopie：真人与PR2",
+      "id": "entry-051",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-051",
+      "status": "mounted",
+      "urls": [
+        "https://www.openrobots.org/wiki/roboscopie?action=AttachFile&do=view&target=conduite.pdf",
+        "https://www.openrobots.org/wiki/roboscopie?action=AttachFile&do=get&target=conduite.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "VASA-1",
+      "id": "entry-015",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-015",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2404.10667v2",
+        "https://arxiv.org/pdf/2404.10667"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Robust Speech Recognition via Large-Scale Weak Supervision（Whisper）",
+      "id": "ai-front-6",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#ai-front-6",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2212.04356"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Creating Hybrid Interactive Narrative Systems with LLM: From Formal Description ",
+      "id": "supp-1",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#supp-1",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2611.02807#page=3"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Improvised Comedy as a Turing Test",
+      "id": "lit-paper-3",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-paper-3",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/1711.08819v2",
+        "https://arxiv.org/pdf/1711.08819",
+        "https://arxiv.org/html/1711.08819v2/images/System.png"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "戏剧与技术：算法创造力与伦理（西文）",
+      "id": "entry-129",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-129",
+      "status": "mounted",
+      "urls": [
+        "https://revistaapuntes.uc.cl/index.php/RAT/article/download/87302/74220"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Experiential AI 启发式评估模型（2022）",
+      "id": "entry-280",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-280",
+      "status": "mounted",
+      "urls": [
+        "https://dl.designresearchsociety.org/cgi/viewcontent.cgi?article=3109&context=drs-conference-papers",
+        "https://rke.abertay.ac.uk/ws/files/42313507/Zeilinger_TwardsAHeuristicModelForExperientialAI_Published_2022.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Technologien des Performativen. Das Theater und seine Techniken",
+      "id": "lit-book-70",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-70",
+      "status": "mounted",
+      "urls": [
+        "https://www.inlibra.com/document/download/pdf/uuid/918e11f4-d1fe-3c0f-8312-52bbaf94ec9c",
+        "https://www.inlibra.com/document/download/pdf/uuid/554bd5ef-2ae8-3470-93cc-0491139f7030"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "TDR: The Drama Review",
+      "id": "lit-journal-1",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-journal-1",
+      "status": "mounted",
+      "urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1E803B4DF035406EE53C2356A13704C8/S1054204323000515a.pdf/training-humans-not-machines-artificial-intelligence-and-the-performance-culture-of-its-critique.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Engineered Arts SociBot，Innorobo 2015",
+      "id": "i-f6326b9810b2",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-f6326b9810b2",
+      "status": "mounted",
+      "urls": [
+        "https://commons.wikimedia.org/wiki/File:Innorobo_2015_engineered_arts_socibot_02.jpg",
+        "https://commons.wikimedia.org/wiki/File:Innorobo_2015_engineered_arts_socibot_03.jpg",
+        "https://commons.wikimedia.org/wiki/File:Innorobo_2015_engineered_arts_socibot_04.jpg"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Interrobang《Chatbot Challenge》：把身体借给聊天机器人",
+      "id": "entry-285",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-285",
+      "status": "mounted",
+      "urls": [
+        "https://www.interrobang-performance.com/wp-content/uploads/2025/06/Dossier-Chatbot-Challenge.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Simon Kroll 与 Fernando Sanz-Lázaro，〈Ritmo e inteligencia artificial: nuevas pers",
+      "id": "i-3dd06d9bbb49",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-3dd06d9bbb49",
+      "status": "mounted",
+      "urls": [
+        "https://revistes.uab.cat/anuariolopedevega/article/download/v29-kroll-sanz-lazaro/491-pdf-es"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "802 份观众问卷：人主导的人工智能辅助，还是无真人演出",
+      "id": "entry-308",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-308",
+      "status": "mounted",
+      "urls": [
+        "https://koreascience.or.kr/article/JAKO202627539840708.pdf",
+        "https://koreascience.kr/article/JAKO202627539840708.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "HAMLET：多智能体从题目生成蓝图，再在线即兴并改变道具",
+      "id": "entry-305",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-305",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2507.15518v4"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "IFTR 2026 What Theatre Does?（舞美工作组）",
+      "id": "lit-conf-1",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-conf-1",
+      "status": "mounted",
+      "urls": [
+        "https://iftr.org/wp-content/uploads/2026/07/IFTR2026-What-Theatre-Does-Conference-Program.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Creating robot theater for building a more preferable robot",
+      "id": "i-034080ab0c48",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-034080ab0c48",
+      "status": "mounted",
+      "urls": [
+        "https://kaken.nii.ac.jp/file/KAKENHI-PROJECT-23240027/23240027seika.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Five Years after the First Theatre Play Generated by GPT-2",
+      "id": "supp-0",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#supp-0",
+      "status": "mounted",
+      "urls": [
+        "https://phaidra.ustp.at/api/object/o:7820/download#page=6"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "THEaiTRE 1.0：交互生成剧本",
+      "id": "entry-033",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-033",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2102.08892"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Traversing Emotional Landscapes and Linguistic Patterns in Bernard-Marie Koltès&",
+      "id": "i-d7bdab846f58",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-d7bdab846f58",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2410.09609"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "GPT-2人在回路剧本生成",
+      "id": "entry-034",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-034",
+      "status": "mounted",
+      "urls": [
+        "https://aclanthology.org/2022.wnu-1.4.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "From the Lab to the Theater: An Unconventional Field Robotics Journey",
+      "id": "lit-paper-8",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-paper-8",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2404.07795v2",
+        "https://arxiv.org/pdf/2404.07795",
+        "https://arxiv.org/html/2404.07795v2/figures/firework/11.png"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Towards an Embodied Signature of Improvisation Skills",
+      "id": "lit-paper-42",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-paper-42",
+      "status": "mounted",
+      "urls": [
+        "https://doi.org/10.3389/fpsyg.2019.02441",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6839434/pdf/fpsyg-10-02441.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "中国的后人类舞台：机器人、虚拟现实与戏曲数字形象",
+      "id": "entry-071",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-071",
+      "status": "mounted",
+      "urls": [
+        "https://ir.uitm.edu.my/id/eprint/148427/1/148427.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Algorithmen des Theaters: Ein Arbeitsbuch",
+      "id": "lit-book-68",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-book-68",
+      "status": "mounted",
+      "urls": [
+        "https://www.alexander-verlag.com/images/verlag/medien/470-9783895815287-lp.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Can AI read the room?: Attuning machines to the affective atmospheres of stand-u",
+      "id": "lit-paper-58",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#lit-paper-58",
+      "status": "mounted",
+      "urls": [
+        "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/b28e09e9-888e-437e-a9cb-ea7e6ad3f1a4/content",
+        "https://hdl.handle.net/11343/357698"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Flat Earth Theatre《R.U.R.》：Alquist 与机器人 Helena，2009",
+      "id": "i-07be742902b8",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-07be742902b8",
+      "status": "mounted",
+      "urls": [
+        "https://commons.wikimedia.org/wiki/File:Alquist_and_the_robot_Helena_(5411027325).jpg"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Intertextualidad en Inteligencia artificial, de Steven Spielberg，Tópicos del Sem",
+      "id": "i-b3f5763bbc74",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#i-b3f5763bbc74",
+      "status": "mounted",
+      "urls": [
+        "https://www.redalyc.org/journal/594/59454193008/59454193008.pdf",
+        "https://www.topicosdelseminario.buap.mx/index.php/topsem/article/download/510/464"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "孟加拉语 ThetreStageAI：结构化戏剧制作计划（2026 预印本）",
+      "id": "entry-269",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-269",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/pdf/2610.23618",
+        "https://arxiv.org/html/2610.23618v1"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "表演后人类世",
+      "id": "entry-124",
+      "source": "ai-theatre/index.html card public full-text links (synced) + HTTP verify of sample PDFs",
+      "page": "collection/t8-1-1.html#entry-124",
+      "status": "mounted",
+      "urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B9DE2559209DA4FFED282EED03E73620/S1054204323000448a.pdf/performing-the-post-anthropocene-ai-when-a-robot-writes-a-play.pdf",
+        "https://kclpure.kcl.ac.uk/ws/files/274711814/performing-the-post-anthropocene-ai-when-a-robot-writes-a-play.pdf"
+      ],
+      "verify": "synced from verified AI theatre page; sample PDFs HTTP 200 %PDF"
+    },
+    {
+      "section": "戏剧理论、美学与跨学科研究",
+      "item": "Aristotle《诗学》（Butcher）",
+      "id": "i-batch4-poetics-gutenberg-1974",
+      "source": "https://www.gutenberg.org/files/1974/1974-h/1974-h.htm",
+      "page": "collection/t9-1-1.html#i-batch4-poetics-gutenberg-1974",
+      "status": "mounted",
+      "verify": "HTTP 200 HTML full text opened"
+    },
+    {
+      "section": "戏剧理论、美学与跨学科研究",
+      "item": "Craig《On the Art of the Theatre》1912",
+      "id": "i-batch4-craig-on-theatre-1912",
+      "source": "https://archive.org/details/cu31924081270328",
+      "page": "collection/t9-1-1.html#i-batch4-craig-on-theatre-1912",
+      "status": "mounted",
+      "verify": "HTTP 200 archive.org details page"
+    },
+    {
+      "section": "亚洲传统戏剧",
+      "item": "《舞论》第一卷 Ghosh 1950",
+      "id": "i-batch4-natyasastra-ghosh-1950",
+      "source": "https://archive.org/details/dli.csl.6367",
+      "page": "collection/t5-1-2.html#i-batch4-natyasastra-ghosh-1950",
+      "status": "mounted",
+      "verify": "HTTP 200 archive.org details"
+    },
+    {
+      "section": "康斯坦丁·斯坦尼斯拉夫斯基",
+      "item": "My Life in Art 1924 DLI scan",
+      "id": "i-old-data-houseA-A12",
+      "source": "https://archive.org/details/in.ernet.dli.2015.176177",
+      "page": "collection/t1-1-1.html#i-old-data-houseA-A12",
+      "status": "mounted",
+      "verify": "HTTP 200 archive.org; attached to existing card"
+    },
+    {
+      "section": "偶剧与物件剧场",
+      "item": "Kleist《论木偶戏》",
+      "id": "i-batch4-kleist-marionettentheater",
+      "source": "https://de.wikisource.org/wiki/Über_das_Marionettentheater",
+      "page": "collection/t5-2-1.html#i-batch4-kleist-marionettentheater",
+      "status": "mounted",
+      "verify": "HTTP 200 HTML wikisource"
+    },
+    {
+      "section": "Day of AI双语课程",
+      "item": "2024 年影响报告",
+      "id": "i-fe23209ea9f7",
+      "source": "https://raise.mit.edu/wp-content/uploads/2025/08/2024-Day-of-AI-Impact-Report-2025-03-27-7pm.pdf",
+      "page": "collection/t0.html#i-fe23209ea9f7",
+      "status": "missing/unverified",
+      "verify": "HTTP 403 Forbidden this session; kept main-mounted raise.mit.edu link with 本轮未核实 note"
+    },
+    {
+      "section": "贝托尔特·布莱希特",
+      "item": "BrAIcht（arXiv 2504.20552）",
+      "id": "i-8fbe9282679b",
+      "source": "https://arxiv.org/pdf/2504.20552",
+      "page": "collection/t1-2-1.html#i-8fbe9282679b",
+      "status": "mounted",
+      "verify": "HTTP 200 application/pdf %PDF"
+    },
+    {
+      "section": "亚洲其他地区戏剧",
+      "item": "ডাকঘর（《邮局》，Tagore）",
+      "id": "record:b130-037c23487eac",
+      "source": "bn.wikisource",
+      "page": "collection/t3-1-2.html#record:b130-037c23487eac",
+      "status": "mounted",
+      "verify": "HTTP 200 HTML wikisource"
+    },
+    {
+      "section": "AI戏剧前沿研究",
+      "item": "Experiential AI 启发式评估模型（2022）",
+      "id": "entry-280",
+      "source": "DRS CGI + Abertay PDF",
+      "page": "ai-theatre/index.html#entry-280",
+      "status": "partial (Abertay PDF present; DRS 403)",
+      "verify": "DRS HTTP 403; Abertay PDF already on AI card"
+    },
+    {
+      "section": "世界经典剧本公开全文",
+      "item": "俄狄浦斯王",
+      "id": "lib-b4-plays-001",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t3-2-1.html#lib-b4-plays-001",
+      "status": "mounted",
+      "urls": [
+        "https://classics.mit.edu/Sophocles/oedipus.html"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "世界经典剧本公开全文",
+      "item": "美狄亚（欧里庇得斯）",
+      "id": "lib-b4-plays-002",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t3-2-1.html#lib-b4-plays-002",
+      "status": "mounted",
+      "urls": [
+        "https://classics.mit.edu/Euripides/medea.html"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "世界经典剧本公开全文",
+      "item": "俄狄浦斯王（珀尔修斯语文学版）",
+      "id": "lib-b4-plays-003",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t3-2-1.html#lib-b4-plays-003",
+      "status": "mounted",
+      "urls": [
+        "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg004.potter1788-eng1:513/"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "世界经典剧本公开全文",
+      "item": "美狄亚（塞涅卡拉丁原文）",
+      "id": "lib-b4-plays-004",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t3-2-1.html#lib-b4-plays-004",
+      "status": "mounted",
+      "urls": [
+        "https://www.thelatinlibrary.com/sen/sen.medea.shtml"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "世界经典剧本公开全文",
+      "item": "不可儿戏",
+      "id": "lib-b4-plays-006",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t4-1-1.html#lib-b4-plays-006",
+      "status": "mounted",
+      "urls": [
+        "https://www.gutenberg.org/cache/epub/844/pg844.txt"
+      ],
+      "verify": "HTTP 200 text/plain; charset=utf-8"
+    },
+    {
+      "section": "世界经典剧本公开全文",
+      "item": "唐璜（附《爱情医生》《厌世者》，法语原文）",
+      "id": "lib-b4-plays-007",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t4-1-1.html#lib-b4-plays-007",
+      "status": "mounted",
+      "urls": [
+        "https://www.gutenberg.org/cache/epub/50173/pg50173-images.html"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "世界经典剧本公开全文",
+      "item": "浮士德（第一部，德语原文）",
+      "id": "lib-b4-plays-008",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t4-1-1.html#lib-b4-plays-008",
+      "status": "mounted",
+      "urls": [
+        "https://www.gutenberg.org/cache/epub/2229/pg2229-images.html"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "世界经典剧本公开全文",
+      "item": "海鸥（俄语原文·第一幕及全剧入口）",
+      "id": "lib-b4-plays-009",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t4-1-1.html#lib-b4-plays-009",
+      "status": "mounted",
+      "urls": [
+        "https://ilibrary.ru/text/971/p.1/index.html"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "世界经典剧本公开全文",
+      "item": "海鸥（英译全四幕）",
+      "id": "lib-b4-plays-010",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t4-1-1.html#lib-b4-plays-010",
+      "status": "mounted",
+      "urls": [
+        "https://www.gutenberg.org/cache/epub/1754/pg1754-images.html"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "世界经典剧本公开全文",
+      "item": "女店主（意大利语原文）",
+      "id": "lib-b4-plays-011",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t4-1-1.html#lib-b4-plays-011",
+      "status": "mounted",
+      "urls": [
+        "http://www.bibliotecaitaliana.it/testo/bibit001280"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "世界经典剧本公开全文",
+      "item": "曼陀罗（意大利语原文）",
+      "id": "lib-b4-plays-012",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t4-1-1.html#lib-b4-plays-012",
+      "status": "mounted",
+      "urls": [
+        "http://www.bibliotecaitaliana.it/testo/bibit001126"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "世界经典剧本公开全文",
+      "item": "人生如梦（西班牙语原文）",
+      "id": "lib-b4-plays-013",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t4-1-1.html#lib-b4-plays-013",
+      "status": "missing/unverified",
+      "urls": [
+        "https://www.cervantesvirtual.com/obra-visor/la-vida-es-sueno--0/html/fedc73fa-82b1-11df-acc7-002185ce6064_2.html"
+      ],
+      "verify": "HTTP None error FAIL: HTTP Error 403: Forbidden"
+    },
+    {
+      "section": "世界经典剧本公开全文",
+      "item": "朱莉小姐（瑞典语原文及影印）",
+      "id": "lib-b4-plays-014",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t4-1-1.html#lib-b4-plays-014",
+      "status": "mounted",
+      "urls": [
+        "https://runeberg.org/strindbg/natusorg/0129.html"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "世界经典剧本公开全文",
+      "item": "纸气球（一幕剧，日语原文）",
+      "id": "lib-b4-plays-015",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t4-1-1.html#lib-b4-plays-015",
+      "status": "mounted",
+      "urls": [
+        "https://www.aozora.gr.jp/cards/001154/files/52082_45850.html"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "世界经典剧本公开全文",
+      "item": "牡丹亭（题词及第一至十八出含《惊梦》）",
+      "id": "lib-b4-plays-016",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t4-1-1.html#lib-b4-plays-016",
+      "status": "mounted",
+      "urls": [
+        "https://ctext.org/wiki.pl?if=gb&chapter=335412"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "世界经典剧本公开全文",
+      "item": "窦娥冤（元杂剧全本）",
+      "id": "lib-b4-plays-017",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t4-1-1.html#lib-b4-plays-017",
+      "status": "mounted",
+      "urls": [
+        "https://www.gutenberg.org/cache/epub/52276/pg52276.html"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "表演与导演原典理论公开全文",
+      "item": "《舞论·第一章：戏剧的起源》",
+      "id": "lib-b4-theory-003",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t9-1-1.html#lib-b4-theory-003",
+      "status": "mounted",
+      "urls": [
+        "https://www.wisdomlib.org/hinduism/book/the-natyashastra/d/doc202329.html"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "表演与导演原典理论公开全文",
+      "item": "《闲情偶寄·词曲部》（繁体全本）",
+      "id": "lib-b4-theory-004",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t9-1-1.html#lib-b4-theory-004",
+      "status": "mounted",
+      "urls": [
+        "https://ctext.org/wiki.pl?if=gb&chapter=420727"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "表演与导演原典理论公开全文",
+      "item": "《面具还是面孔？》合刊《演员悖论》",
+      "id": "lib-b4-theory-008",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t9-1-1.html#lib-b4-theory-008",
+      "status": "mounted",
+      "urls": [
+        "https://ia801407.us.archive.org/1/items/in.ernet.dli.2015.127858/2015.127858.The-Paradox-Of-Acting_text.pdf"
+      ],
+      "verify": "HTTP 200 pdf"
+    },
+    {
+      "section": "表演与导演原典理论公开全文",
+      "item": "《演员的自我修养（第一部）：在体验创作过程中的自我修养》",
+      "id": "lib-b4-theory-010",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t1-1-1.html#lib-b4-theory-010",
+      "status": "mounted",
+      "urls": [
+        "http://teatr-lib.ru/Library/Stanislavsky/selfwork/"
+      ],
+      "verify": "HTTP 200 retry"
+    },
+    {
+      "section": "表演与导演原典理论公开全文",
+      "item": "《文章、书信、演讲与谈话（第一部）》",
+      "id": "lib-b4-theory-011",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t1-1-3.html#lib-b4-theory-011",
+      "status": "mounted",
+      "urls": [
+        "http://teatr-lib.ru/Library/Mejerhold/articl_1/"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "表演与导演原典理论公开全文",
+      "item": "《叶夫根尼·瓦赫坦戈夫（日记、导演笔记与书信集）》",
+      "id": "lib-b4-theory-012",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t1-1-4.html#lib-b4-theory-012",
+      "status": "mounted",
+      "urls": [
+        "http://teatr-lib.ru/Library/Vahtangov/Vahtang/"
+      ],
+      "verify": "HTTP 200 retry"
+    },
+    {
+      "section": "表演与导演原典理论公开全文",
+      "item": "《文学遗产（第二卷）》",
+      "id": "lib-b4-theory-013",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t1-1-2.html#lib-b4-theory-013",
+      "status": "mounted",
+      "urls": [
+        "http://teatr-lib.ru/Library/Chehov_m/Nasled_2/"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "表演与导演原典理论公开全文",
+      "item": "《论剧本与角色的主动分析法》",
+      "id": "lib-b4-theory-014",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t1-1-1.html#lib-b4-theory-014",
+      "status": "mounted",
+      "urls": [
+        "http://teatr-lib.ru/Library/Knebel/Analis/"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "表演与导演原典理论公开全文",
+      "item": "《马克斯·莱因哈特的剧场》",
+      "id": "lib-b4-theory-015",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t9-1-1.html#lib-b4-theory-015",
+      "status": "mounted",
+      "urls": [
+        "https://archive.org/stream/theatremaxreinh00cartgoog/theatremaxreinh00cartgoog_djvu.txt"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "表演与导演原典理论公开全文",
+      "item": "《表演艺术》",
+      "id": "lib-b4-theory-016",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t9-1-1.html#lib-b4-theory-016",
+      "status": "mounted",
+      "urls": [
+        "https://archive.org/stream/in.ernet.dli.2015.18332/2015.18332.The-Art-Of-Acting_djvu.txt"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "表演与导演原典理论公开全文",
+      "item": "《“用头脑演”还是“用灵魂演”？斯坦尼与科克兰、狄德罗的论争》",
+      "id": "lib-b4-theory-017",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t9-1-1.html#lib-b4-theory-017",
+      "status": "mounted",
+      "urls": [
+        "https://books.openedition.org/pup/24997"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "声音台词与身体形体公开全文",
+      "item": "《舞台上的人》",
+      "id": "lib-b4-bodyvoice-004",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t2-2-2.html#lib-b4-bodyvoice-004",
+      "status": "mounted",
+      "urls": [
+        "http://teatr-lib.ru/Library/Volkonsky/Chelovek_na_scene/"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "声音台词与身体形体公开全文",
+      "item": "《言语文化》（评沃尔孔斯基《富有表现力的词》）",
+      "id": "lib-b4-bodyvoice-005",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t2-2-2.html#lib-b4-bodyvoice-005",
+      "status": "mounted",
+      "urls": [
+        "https://ru.wikisource.org/wiki/%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0_%D1%80%D0%B5%D1%87%D0%B8_(%D0%9D%D0%B5%D0%B4%D0%BE%D0%B1%D1%80%D0%BE%D0%B2%D0%BE)"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "声音台词与身体形体公开全文",
+      "item": "《英语诗剧朗诵法》",
+      "id": "lib-b4-bodyvoice-006",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t2-2-2.html#lib-b4-bodyvoice-006",
+      "status": "mounted",
+      "urls": [
+        "https://archive.org/details/bwb_W9-BDS-067"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "声音台词与身体形体公开全文",
+      "item": "《专业戏剧学院声乐与台词训练对学生嗓音的影响》",
+      "id": "lib-b4-bodyvoice-007",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t2-2-2.html#lib-b4-bodyvoice-007",
+      "status": "mounted",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6684147/"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "声音台词与身体形体公开全文",
+      "item": "《表演训练经验对声音情绪表达与识别的影响》",
+      "id": "lib-b4-bodyvoice-008",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t2-2-2.html#lib-b4-bodyvoice-008",
+      "status": "mounted",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4519627/"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "声音台词与身体形体公开全文",
+      "item": "《节奏、音乐与教育》",
+      "id": "lib-b4-bodyvoice-009",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t2-2-1.html#lib-b4-bodyvoice-009",
+      "status": "mounted",
+      "urls": [
+        "https://archive.org/details/rhythmmusiceduca00jaqu"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "声音台词与身体形体公开全文",
+      "item": "《驱动身体的声音：拉班方法在舞台嗓音创作中的剧场意涵》",
+      "id": "lib-b4-bodyvoice-012",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t2-2-1.html#lib-b4-bodyvoice-012",
+      "status": "missing/unverified",
+      "urls": [
+        "https://www.scielo.br/j/rbep/a/LJVBDht94YRWKxLTCb9HvpF/?lang=pt"
+      ],
+      "verify": "HTTP None error FAIL: HTTP Error 403: Forbidden"
+    },
+    {
+      "section": "声音台词与身体形体公开全文",
+      "item": "《有机造型术与剧场人类学：梅耶荷德与巴尔巴》",
+      "id": "lib-b4-bodyvoice-013",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t2-2-1.html#lib-b4-bodyvoice-013",
+      "status": "mounted",
+      "urls": [
+        "http://ve.scielo.org/scielo.php?script=sci_arttext&pid=S0798-11712005000200004"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "声音台词与身体形体公开全文",
+      "item": "《通过拉班动作分析培养情绪韧性的身心动作方法》",
+      "id": "lib-b4-bodyvoice-014",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t2-2-1.html#lib-b4-bodyvoice-014",
+      "status": "mounted",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5594083/"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "声音台词与身体形体公开全文",
+      "item": "《拉班动作分析(LMA)系统的信度实证评估》",
+      "id": "lib-b4-bodyvoice-015",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t2-2-1.html#lib-b4-bodyvoice-015",
+      "status": "mounted",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6564005/"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "声音台词与身体形体公开全文",
+      "item": "《动与被打动：特定拉班动作要素对愉悦情绪体验的具身效应》",
+      "id": "lib-b4-bodyvoice-016",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t2-2-1.html#lib-b4-bodyvoice-016",
+      "status": "mounted",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7874178/"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "声音台词与身体形体公开全文",
+      "item": "《在文化、艺术与大脑演化中统一手势学习与发声学习》",
+      "id": "lib-b4-bodyvoice-017",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t2-2-1.html#lib-b4-bodyvoice-017",
+      "status": "mounted",
+      "urls": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1706986/full"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "木偶、面具与物件戏剧公开全文",
+      "item": "《提线木偶之书》",
+      "id": "lib-b4-specialist-002",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t5-2-1.html#lib-b4-specialist-002",
+      "status": "mounted",
+      "urls": [
+        "https://www.gutenberg.org/files/66391/66391-h/66391-h.htm"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "木偶、面具与物件戏剧公开全文",
+      "item": "《布袋木偶（手套木偶）》",
+      "id": "lib-b4-specialist-003",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t5-2-1.html#lib-b4-specialist-003",
+      "status": "mounted",
+      "urls": [
+        "https://wepa.unima.org/en/glove-puppet/"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "木偶、面具与物件戏剧公开全文",
+      "item": "《物件剧场》",
+      "id": "lib-b4-specialist-004",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t5-2-1.html#lib-b4-specialist-004",
+      "status": "mounted",
+      "urls": [
+        "https://wepa.unima.org/fr/theatre-dobjets/"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "木偶、面具与物件戏剧公开全文",
+      "item": "《皮影戏（光影剧场）》",
+      "id": "lib-b4-specialist-005",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t5-2-1.html#lib-b4-specialist-005",
+      "status": "mounted",
+      "urls": [
+        "https://wepa.unima.org/es/teatro-de-sombras/"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "儿童与青少年戏剧、教育戏剧公开全文",
+      "item": "《过程戏剧在英语作为外语教学中的应用：系统文献综述》",
+      "id": "lib-b4-specialist-007",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t7-1-1.html#lib-b4-specialist-007",
+      "status": "mounted",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11153228/"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "儿童与青少年戏剧、教育戏剧公开全文",
+      "item": "《青少年爱国戏剧与盛装演剧集》",
+      "id": "lib-b4-specialist-009",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t7-1-1.html#lib-b4-specialist-009",
+      "status": "mounted",
+      "urls": [
+        "https://www.gutenberg.org/files/18163/18163-h/18163-h.htm"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "儿童与青少年戏剧、教育戏剧公开全文",
+      "item": "《西班牙儿童戏剧批评史》",
+      "id": "lib-b4-specialist-010",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t7-1-1.html#lib-b4-specialist-010",
+      "status": "missing/unverified",
+      "urls": [
+        "https://www.cervantesvirtual.com/obra-visor/historia-critica-del-teatro-infantil-espanol--1/html/ffbc5ef2-82b1-11df-acc7-002185ce6064_4.html"
+      ],
+      "verify": "HTTP None error FAIL: HTTP Error 403: Forbidden"
+    },
+    {
+      "section": "儿童与青少年戏剧、教育戏剧公开全文",
+      "item": "《校园戏剧：基于维果茨基的思考》",
+      "id": "lib-b4-specialist-011",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t7-1-1.html#lib-b4-specialist-011",
+      "status": "mounted",
+      "urls": [
+        "https://www.scielo.br/j/er/a/hLkXfdZ65VDTfztn8ng75Bd/?lang=pt"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "戏剧疗愈、心理剧与应用戏剧公开全文",
+      "item": "《戏剧治疗干预缓解 8–18 岁儿童青少年情绪困扰的系统综述》",
+      "id": "lib-b4-specialist-012",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t7-2-1.html#lib-b4-specialist-012",
+      "status": "mounted",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10501692/"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "戏剧疗愈、心理剧与应用戏剧公开全文",
+      "item": "《基于中国样本的心理剧心理健康疗效：RCT 系统综述与元分析》",
+      "id": "lib-b4-specialist-013",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t7-2-1.html#lib-b4-specialist-013",
+      "status": "mounted",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11704573/"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "戏剧疗愈、心理剧与应用戏剧公开全文",
+      "item": "《“致敬讲述者”：一人一故事剧场在卫生政策与系统研究中的潜力》",
+      "id": "lib-b4-specialist-014",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t7-2-1.html#lib-b4-specialist-014",
+      "status": "mounted",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12360169/"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "戏剧疗愈、心理剧与应用戏剧公开全文",
+      "item": "《治疗性面具：青少年心理剧中的干预工具》",
+      "id": "lib-b4-specialist-015",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t7-2-1.html#lib-b4-specialist-015",
+      "status": "mounted",
+      "urls": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.588877/full"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "戏剧疗愈、心理剧与应用戏剧公开全文",
+      "item": "《心理剧心理治疗研究的整合性系统综述：趋势与方法学启示》",
+      "id": "lib-b4-specialist-017",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t7-2-1.html#lib-b4-specialist-017",
+      "status": "mounted",
+      "urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0212575"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "世界戏剧史、舞美与百科公开全文",
+      "item": "《建筑十书》（卷五：剧场建筑与声学）",
+      "id": "lib-b4-history-001",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t6-1-2.html#lib-b4-history-001",
+      "status": "mounted",
+      "urls": [
+        "https://www.gutenberg.org/files/20239/20239-h/20239-h.htm"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "世界戏剧史、舞美与百科公开全文",
+      "item": "《建筑十书》卷五（LacusCurtius 校勘英译全本）",
+      "id": "lib-b4-history-005",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t6-1-2.html#lib-b4-history-005",
+      "status": "mounted",
+      "urls": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Vitruvius/5*.html"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "世界戏剧史、舞美与百科公开全文",
+      "item": "《舞台已就绪：世界舞台美术史》",
+      "id": "lib-b4-history-006",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t6-1-1.html#lib-b4-history-006",
+      "status": "mounted",
+      "urls": [
+        "https://archive.org/stream/stageisset00simo_0/stageisset00simo_0_djvu.txt"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "世界戏剧史、舞美与百科公开全文",
+      "item": "《1911年不列颠百科全书》第26卷：“剧场（Theatre）”长条",
+      "id": "lib-b4-history-007",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t9-3-1.html#lib-b4-history-007",
+      "status": "mounted",
+      "urls": [
+        "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Theatre"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "世界戏剧史、舞美与百科公开全文",
+      "item": "《布罗克豪斯与叶夫龙百科辞典》（1901）：“戏剧/剧场”长条",
+      "id": "lib-b4-history-008",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t9-3-1.html#lib-b4-history-008",
+      "status": "mounted",
+      "urls": [
+        "https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%A2%D0%B5%D0%B0%D1%82%D1%80"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "世界戏剧史、舞美与百科公开全文",
+      "item": "狄德罗《百科全书》第一版第4卷：“舞台布景（DÉCORATION）”条目",
+      "id": "lib-b4-history-009",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t9-3-1.html#lib-b4-history-009",
+      "status": "mounted",
+      "urls": [
+        "https://fr.wikisource.org/wiki/L%E2%80%99Encyclop%C3%A9die/1re_%C3%A9dition/D%C3%89CORATION"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "世界戏剧史、舞美与百科公开全文",
+      "item": "狄德罗《百科全书》第一版第16卷：“剧场（THÉATRE）”长条",
+      "id": "lib-b4-history-010",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t9-3-1.html#lib-b4-history-010",
+      "status": "mounted",
+      "urls": [
+        "https://fr.wikisource.org/wiki/L%E2%80%99Encyclop%C3%A9die/1re_%C3%A9dition/TH%C3%89ATRE"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "世界戏剧史、舞美与百科公开全文",
+      "item": "《迈耶百科词典》第4版（1889）：“剧场（Theater）”长条",
+      "id": "lib-b4-history-011",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t9-3-1.html#lib-b4-history-011",
+      "status": "mounted",
+      "urls": [
+        "https://de.wikisource.org/wiki/MKL1888:Theater"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "世界戏剧史、舞美与百科公开全文",
+      "item": "《波兰戏剧百科全书》：“舞台美术（scenografia）”学术长条",
+      "id": "lib-b4-history-012",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t9-3-1.html#lib-b4-history-012",
+      "status": "mounted",
+      "urls": [
+        "https://encyklopediateatru.pl/hasla/64/scenografia"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "世界戏剧史、舞美与百科公开全文",
+      "item": "《荷兰戏剧百科全书》：“剧场空间与舞美设计”条目",
+      "id": "lib-b4-history-013",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t9-3-1.html#lib-b4-history-013",
+      "status": "mounted",
+      "urls": [
+        "https://theaterencyclopedie.nl/wiki/Theatervormgeving"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "世界戏剧史、舞美与百科公开全文",
+      "item": "《荷兰戏剧百科全书》：“剧场建筑”条目",
+      "id": "lib-b4-history-014",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t9-3-1.html#lib-b4-history-014",
+      "status": "mounted",
+      "urls": [
+        "https://theaterencyclopedie.nl/wiki/Theater_(Gebouw)"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "AI戏剧与数字剧场公开全文",
+      "item": "《作为实验室的戏剧舞台：用于现场演出的实时喜剧大语言模型系统综述》",
+      "id": "lib-b4-ai-global-001",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t8-1-1.html#lib-b4-ai-global-001",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/html/2501.08474v1"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "AI戏剧与数字剧场公开全文",
+      "item": "《戏剧机器：利用大语言模型智能体模拟角色发展》",
+      "id": "lib-b4-ai-global-003",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t8-1-1.html#lib-b4-ai-global-003",
+      "status": "mounted",
+      "urls": [
+        "https://arxiv.org/html/2408.01725v1"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "AI戏剧与数字剧场公开全文",
+      "item": "《戏剧教育中的数字媒体技术：符号互动论视角下的教育价值与心理健康赋能》",
+      "id": "lib-b4-ai-global-006",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t8-1-1.html#lib-b4-ai-global-006",
+      "status": "mounted",
+      "urls": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1810918/full"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "全球南方与国际开放获取戏剧全文",
+      "item": "《戏剧史与表演：作为方法的档案起义》",
+      "id": "lib-b4-ai-global-010",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t3-1-8.html#lib-b4-ai-global-010",
+      "status": "missing/unverified",
+      "urls": [
+        "https://www.scielo.br/j/rbep/a/KdMH8WBvM4DwWxgpqvcrGCJ/?lang=pt"
+      ],
+      "verify": "HTTP None error FAIL: HTTP Error 403: Forbidden"
+    },
+    {
+      "section": "全球南方与国际开放获取戏剧全文",
+      "item": "《南非舞台上的涂黑脸表演：早期南非英语戏剧（19至20世纪）》",
+      "id": "lib-b4-ai-global-016",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t3-1-8.html#lib-b4-ai-global-016",
+      "status": "mounted",
+      "urls": [
+        "https://scielo.org.za/scielo.php?script=sci_arttext&pid=S1753-53872023000100012"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "全球南方与国际开放获取戏剧全文",
+      "item": "《表演艺术教育中音乐剧训练的价值：多学科与跨学科范式转向》",
+      "id": "lib-b4-ai-global-017",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t3-1-8.html#lib-b4-ai-global-017",
+      "status": "mounted",
+      "urls": [
+        "https://www.scielo.org.za/j/ijtl/a/p9JKy7zyzvMJVsRWjhKsRpP/?lang=en&ilang=en"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "全球南方与国际开放获取戏剧全文",
+      "item": "《阿根廷当代戏剧中围绕舞台调度与“装置（dispositivo）”概念的导演观念》",
+      "id": "lib-b4-ai-global-018",
+      "source": "TASK-LIBRARY-BATCH4-FULLTEXT + personal HTTP open",
+      "page": "collection/t3-1-8.html#lib-b4-ai-global-018",
+      "status": "mounted",
+      "urls": [
+        "https://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S0185-12762024000100253"
+      ],
+      "verify": "HTTP 200 html"
+    },
+    {
+      "section": "Day of AI双语课程",
+      "item": "2025 年影响报告",
+      "id": "i-8860437ae49e",
+      "source": "https://raise.mit.edu/wp-content/uploads/2025/11/2025-Day-of-AI-Impact-Report-2025-12-02.pdf",
+      "page": "collection/t0.html#i-8860437ae49e",
+      "status": "missing/unverified",
+      "urls": [
+        "https://raise.mit.edu/wp-content/uploads/2025/11/2025-Day-of-AI-Impact-Report-2025-12-02.pdf"
+      ],
+      "verify": "HTTP 403 Forbidden this session; kept main-mounted link with 本轮未核实 note"
+    }
+  ],
+  "batch4_wave2": {
+    "mounted_or_marked": 70,
+    "added_to_report": 70,
+    "unverified_ids": [
+      "lib-b4-plays-013",
+      "lib-b4-bodyvoice-012",
+      "lib-b4-specialist-010",
+      "lib-b4-ai-global-010"
+    ]
+  }
+}
