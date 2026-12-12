@@ -10,14 +10,14 @@
     ],
     [
         "collection",
-        "契诃夫 · 斯坦尼斯拉夫斯基 · 梅耶荷德 · 瓦赫坦戈夫 · 布莱希特",
-        "Chekhov · Stanislavski · Meyerhold · Vakhtangov · Brecht",
+        "迈克尔·契诃夫 · 康斯坦丁·斯坦尼斯拉夫斯基 · 弗谢沃洛德·梅耶荷德 · 叶夫根尼·瓦赫坦戈夫 · 贝托尔特·布莱希特",
+        "Michael Chekhov · Konstantin Stanislavski · Vsevolod Meyerhold · Yevgeny Vakhtangov · Bertolt Brecht",
         "/collection/index.html#five"
     ],
     [
         "collection",
-        "人工智能与戏剧",
-        "Artificial Intelligence and Theatre",
+        "AI戏剧前沿研究",
+        "Frontier AI Theatre Research",
         "/collection/index.html#ai"
     ],
     [
