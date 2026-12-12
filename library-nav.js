@@ -1,4 +1,4 @@
-/* 吴泽涛AI戏剧图书馆 · 各栏目共用的馆级导航，馆前 Day of AI + 九大类 + 人物与搜索（同一份文件）。
+/* 吴泽涛AI戏剧图书馆 · 各栏目共用的馆级导航，Day of AI双语课程 + 九大类 + 人物与搜索（同一份文件）。
    Shared library bar for every open section. Search goes to /collection/search.html. Open sections only. */
 (function () {
   var ST = [
@@ -46,8 +46,8 @@
     ],
     [
         "collection",
-        "馆前 · Day of AI 资料",
-        "Entrance · Day of AI",
+        "Day of AI双语课程资料",
+        "Day of AI course materials",
         "/collection/t0.html"
     ],
     [
@@ -149,7 +149,7 @@
     var form = document.createElement('form'); form.action = '/collection/search.html'; form.method = 'get';
     if (en) { var h = document.createElement('input'); h.type = 'hidden'; h.name = 'lang'; h.value = 'en'; form.appendChild(h); }
     var input = document.createElement('input'); input.type = 'search'; input.name = 'q';
-    input.placeholder = en ? 'Search the library' : '搜索图书馆';
+    input.placeholder = en ? 'Search this catalogue' : '搜索本目录';
     input.setAttribute('aria-label', input.placeholder);
     var btn = document.createElement('button'); btn.type = 'submit'; btn.textContent = en ? 'Search' : '搜索';
     form.appendChild(input); form.appendChild(btn);
