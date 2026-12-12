@@ -2629,7 +2629,7 @@
       "source": "https://raise.mit.edu/wp-content/uploads/2025/08/2024-Day-of-AI-Impact-Report-2025-03-27-7pm.pdf",
       "page": "collection/t0.html#i-fe23209ea9f7",
       "status": "missing/unverified",
-      "verify": "HTTP 403 Forbidden this session"
+      "verify": "HTTP 403 Forbidden this session; kept main-mounted raise.mit.edu link with 本轮未核实 note"
     },
     {
       "section": "贝托尔特·布莱希特",
@@ -3497,6 +3497,18 @@
         "https://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S0185-12762024000100253"
       ],
       "verify": "HTTP 200 html"
+    },
+    {
+      "section": "Day of AI双语课程",
+      "item": "2025 年影响报告",
+      "id": "i-8860437ae49e",
+      "source": "https://raise.mit.edu/wp-content/uploads/2025/11/2025-Day-of-AI-Impact-Report-2025-12-02.pdf",
+      "page": "collection/t0.html#i-8860437ae49e",
+      "status": "missing/unverified",
+      "urls": [
+        "https://raise.mit.edu/wp-content/uploads/2025/11/2025-Day-of-AI-Impact-Report-2025-12-02.pdf"
+      ],
+      "verify": "HTTP 403 Forbidden this session; kept main-mounted link with 本轮未核实 note"
     }
   ],
   "batch4_wave2": {
