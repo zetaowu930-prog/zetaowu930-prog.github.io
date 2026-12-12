@@ -1,0 +1,12 @@
+/id="i-2344b4f041ea"/ { /data-review-id="v8"/! s|</h3>|&<p class="text-check" data-review-id="v8"><strong>已核实 · 导演短文全文</strong>　剧院评论集 PDF 第 193–194 页，结尾谈舞台形式的尝试，后接 Юрий Соболев 的评论。非斯特林堡剧本。</p>|; }
+/id="i-5c7d639002e3"/ { /data-review-id="v10"/! s|</h3>|&<p class="text-check" data-review-id="v10"><strong>全文未核实</strong>　1936 年 Theatre Arts 印刷页 679 仅刊笔记选段，止于大理石和工具的比喻。未核实完整笔记。</p>|; }
+/id="i-9f0e9888d61c"/ { /data-review-id="v13"/! s|</h3>|&<p class="text-check" data-review-id="v13"><strong>全文未核实</strong>　2011 年再刊第 36–38 页可读至雅沙走向公园的末句，附档号 82/Р-4。原打字稿影像与再刊授权未核实。</p>|; }
+/id="i-5c0cba115fe9"/ { /data-review-id="v17"/! s|</h3>|&<p class="text-check" data-review-id="v17"><strong>已核实 · 整书全文</strong>　剧院官网 2016 年评论集，ISBN 978-5-902492-36-8。核对《恶灵》剧评及第 740 幅出版说明，印刷单号 65。</p>|; }
+/id="i-a812d1c3e843"/ { /data-review-id="v19"/! s|</h3>|&<p class="text-check" data-review-id="v19"><strong>已核实 · 演出档案说明全文</strong>　哈比马剧院 1922 年演出记录，5 页，核至末段关于灵魂的引文。非剧本。<a rel="noopener" href="https://archive.habima.co.il/media/1377/the-dybbuk.pdf">阅读演出档案说明全文</a></p>|; }
+/id="i-ff1d2295af41"/ { /data-review-id="v20"/! s|</h3>|&<p class="text-check" data-review-id="v20"><strong>已核实 · 导演短文全文</strong>　剧院评论集 PDF 第 193–194 页，结尾谈舞台形式的尝试，后接 Юрий Соболев 的评论。非斯特林堡剧本。<a rel="noopener" href="https://vakhtangov.ru/uploads/2020/11/Vahtangov-v-kritike-1.pdf#page=193">阅读导演短文全文</a></p>|; }
+/id="i-03c1c90a87bd"/ { /data-review-id="v24"/! s|</h3>|&<p class="text-check" data-review-id="v24"><strong>全文未核实</strong>　1936 年 Theatre Arts 印刷页 679 仅刊笔记选段，止于大理石和工具的比喻。未核实完整笔记。</p>|; }
+/id="i-6735137ebe6f"/ { /data-review-id="v41"/! s|</h3>|&<p class="text-check" data-review-id="v41"><strong>全文未核实</strong>　出版社预览 39 页，第 12–13 页为插图与图版表，不能据此核实整书。</p>|; }
+/id="i-64c07140b20e"/ { /data-review-id="v43"/! s|</h3>|&<p class="text-check" data-review-id="v43"><strong>全文未核实</strong>　出版社预览仅见部分图版及目录，未核实完整图版组。</p>|; }
+/id="restored-vak-item-W-05"/ { /data-review-id="v53"/! s|</h3>|&<p class="text-check" data-review-id="v53"><strong>已核实 · 整书全文</strong>　剧院官网 2016 年评论集，ISBN 978-5-902492-36-8。核对《恶灵》剧评及第 740 幅出版说明，印刷单号 65。</p>|; }
+/id="old-vak-H-069"/ { /data-review-id="v428"/! s|</h3>|&<p class="text-check" data-review-id="v428"><strong>已核实 · 整书全文</strong>　剧院官网 2016 年评论集，ISBN 978-5-902492-36-8。核对《恶灵》剧评及第 740 幅出版说明，印刷单号 65。</p>|; }
+/id="old-vak-X6-05"/ { /data-review-id="v445"/! s|</h3>|&<p class="text-check" data-review-id="v445"><strong>已核实 · 图版所在整书</strong>　剧院官网 2016 年评论集，ISBN 978-5-902492-36-8。核对《恶灵》剧评及第 740 幅出版说明，印刷单号 65。不另行发布图版。</p>|; }
