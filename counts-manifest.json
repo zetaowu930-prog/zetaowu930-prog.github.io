@@ -5,8 +5,8 @@
   "day-of-ai/index.html": "collection/t0.html"
  },
  "search": {
-  "total": 21604,
-  "col": 16833,
+  "total": 21607,
+  "col": 16836,
   "let": 887,
   "am": 2244,
   "e": 1640
@@ -277,7 +277,7 @@
   },
   "collection/search.html": {
    "kind": "search",
-   "count": 21604
+   "count": 21607
   },
   "collection/stanislavski-letters.html": {
    "kind": "counted",
@@ -531,7 +531,7 @@
   },
   "collection/t9-3-3.html": {
    "kind": "counted",
-   "count": 383,
+   "count": 386,
    "sel": "article"
   },
   "collection/t9-3-4.html": {
